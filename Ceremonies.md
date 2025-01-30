@@ -1,7 +1,11 @@
 # Sprint 0
 
-## Weekly 1
-- **Date:** January 30th, 2025
-- **Type:** (Planning, Stand-up or Retrospective)
+## Weekly 1 - Team
+- **Date:** 
+- **Type:** 
 - **Overview:**
 
+## Weekly 1 - Product Owner
+- **Date:** 
+- **Type:**
+- **Overview:**
