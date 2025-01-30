@@ -1,4 +1,7 @@
 # Sprint 0
-# Sprint 1
-# Sprint 2
-# Sprint 3
+
+## Weekly 1
+- **Date:** January 30th, 2025
+- **Type:** (Planning, Stand-up or Retrospective)
+- **Overview:**
+
