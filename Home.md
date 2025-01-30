@@ -4,7 +4,7 @@ Welcome to the SoftServeAnalytics wiki!
 - Name: 
 - Members
 
-# Wiki sections
+# Wiki Sections
 
 ## General
 - Ceremonies
