@@ -1,4 +1,4 @@
-<Sprint 0>
+#Sprint 0
 ## Weekly 1 - Team
 - **Date:** 05/02/2025
 - **Type:** Planning
@@ -44,4 +44,3 @@ During our recent meeting with Leon, our product owner from SoftServe, we discus
 
 #### 5. Conclusion
 The meeting was highly productive, providing us with a clearer direction regarding the database usage, technical approach, and the next steps in our project development.
-</Sprint 0>
