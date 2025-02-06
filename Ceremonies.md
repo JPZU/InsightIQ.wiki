@@ -22,6 +22,26 @@ In our recent team meeting, we focused on laying the groundwork for our LLM-base
 
 
 ## Weekly 1 - Product Owner
-- **Date:** 
-- **Type:**
-- **Overview:**
+- **Date:** 03/02/2025
+- **Type:** Planning
+### Overview
+During our recent meeting with Leon, our product owner from SoftServe, we discussed the project objectives and addressed key questions concerning our upcoming development of an LLM-based intelligent agent. Below is a summary of the key points covered during the meeting.
+
+##### Project Objectives
+- **Reiteration of Goals:** Leon reiterated the primary objectives, which focus on developing an LLM-based intelligent agent that integrates structured data.
+
+##### Database Clarification
+- **Database Use:** Leon recommended using a relational database filled with synthetic data on a topic of our interest. This approach avoids any direct connection to SoftServe’s actual databases at this stage.
+
+##### RAG vs. Fine-Tuning
+- **Research Task:** The team was tasked to explore and understand the differences between Retrieval-Augmented Generation (RAG) and fine-tuning techniques to determine the most suitable approach for our project.
+
+##### Technology Stack
+- **Programming Language:** Python has been confirmed as the programming language of choice.
+- **Framework:** FastAPI will be used as the development framework, supporting our needs for rapid development and performance.
+
+##### Next Steps
+- **Upcoming Meeting:** The next meeting will involve Leon’s colleague, the originator of the project, to finalize the requirements and clarify further expectations.
+
+##### Conclusion
+The meeting was highly productive, providing us with a clearer direction regarding the database usage, technical approach, and the next steps in our project development.
