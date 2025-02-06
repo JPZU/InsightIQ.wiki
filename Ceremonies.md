@@ -1,4 +1,4 @@
-#Sprint 0
+# Sprint 0
 
 ## Weekly 1 - Team
 - **Date:** 05/02/2025
