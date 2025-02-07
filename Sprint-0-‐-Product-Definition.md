@@ -1,7 +1,12 @@
 # Section 1: Project Generalities
 
 ## Problem Description and Software Solution
-A brief description of the problem being addressed, aligned with the challenges discussed in class, along with a summary of the software solution proposed to meet the identified need.
+### Problem Description
+In today’s data-driven world, organizations face significant challenges in managing and extracting value from structured data. Manual processes for generating reports, monitoring data trends, and responding to critical situations are time-consuming, error-prone, and inefficient. Additionally, non-technical users often struggle to interact with complex databases, requiring specialized knowledge of query languages like SQL.
+These challenges align with the broader issues discussed, such as the need for automation, data accessibility, and real-time decision-making. Specifically, the problem we are addressing is the lack of an intuitive and automated system that can:
+1. Generate periodic reports without manual intervention.
+2. Provide real-time alerts for critical situations (e.g., low stock levels).
+3. Allow users to query data in natural language, eliminating the need for technical expertise.
 
 ## Members and Roles
 ### Members and Roles
