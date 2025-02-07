@@ -53,7 +53,6 @@ To address these challenges, we propose the development of an Intelligent Agent 
 A textual description or a flowchart illustrating how each type of user interacts with the system.
 
 ## Glosary
-### Glossary
 
 * **FastAPI**: A modern, fast web framework for building APIs with Python.
 * **Relational Database**: A type of database that stores data in tables with rows and columns.
