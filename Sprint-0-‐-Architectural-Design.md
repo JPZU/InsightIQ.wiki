@@ -5,15 +5,15 @@ The **Minimum Viable Product (MVP)** will focus on delivering the core functiona
 Users can ask questions in natural language (e.g., “What is the current stock level of Product X?”). The system will process these queries using the LLM and retrieve the relevant data from the structured database.
 
 
-**2. Basic Response Generation: **
+**2. Basic Response Generation:**
 The system will generate and display responses to user queries in a clear and understandable format (e.g., “The current stock level of Product X is 50 units”).
 
 
-** 3.Integration with a Relational Database:**
+**3.Integration with a Relational Database:**
 The MVP will integrate with a single relational database (e.g., an inventory management system) to fetch and display data in response to user queries.
 
 
-** 4. Simple User Interface:**
+**4. Simple User Interface:**
 A basic web-based interface will allow users to input their queries and view the system’s responses.
 
 
