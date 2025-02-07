@@ -27,7 +27,22 @@ To address these challenges, we propose the development of an Intelligent Agent 
 | Juan Pablo Zuluaga | jpzuluagap@eafit.edu.co | Product Designer |
 
 ## Target Public and Context
-List and describe the types of users who will interact with the system, as well as the software and hardware environments in which the system will operate.
+### Target Public
+1. **End-Users (Non-Technical Stakeholders):** Employees or managers who need to access data insights but lack technical expertise in querying databases (e.g., inventory managers, sales representatives, or financial analysts). They will interact with the system through a natural language interface to ask questions, view reports, and receive alerts.
+
+
+Example: An inventory manager asking, “What products are low in stock?”
+2. **Technical/System Administrators:** IT staff or data engineers responsible for configuring and maintaining the system. They will set up the system, integrate it with existing databases, configure alert thresholds, and ensure the system runs smoothly.
+
+
+Example: A database administrator connecting the system to the company’s inventory management database.
+3. **Third-Party Companies (Clients of the Company):** External organizations that contract the outsourcing company to develop and implement this solution for their specific needs. They will provide requirements, data sources, and feedback during the development and deployment process.
+
+
+Example: A retail company requesting a custom inventory management solution.
+4. **Data Analysts:** Analyze trends, identify anomalies, and provide insights based on data. They Will use the system to extract specific data points, generate custom reports, and explore data trends through natural language queries.
+
+
 Recommendation: Include a context diagram.
 
 ## Iteration Process Description
