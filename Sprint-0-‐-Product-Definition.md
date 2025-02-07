@@ -36,7 +36,7 @@ To address these challenges, we propose the development of an Intelligent Agent 
 ### Software Enviorment
 **Backend:** The backend will be developed using FastAPI (Python) to handle data processing, integration with LLMs, and communication with the database.
 
-**Frontend:** The frontend will be built using (name of the framework to be defined) to provide an intuitive user interface.
+**Frontend:** The frontend will be built using (framework to be defined) to provide an intuitive user interface.
 
 **Database:** The system will integrate with relational databases (e.g., MySQL, PostgreSQL) where structured data (e.g., inventory, sales) is stored.
 
