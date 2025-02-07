@@ -33,8 +33,17 @@ To address these challenges, we propose the development of an Intelligent Agent 
 3. **Third-Party Companies (Clients of the Company):** External organizations that contract the outsourcing company to develop and implement this solution for their specific needs. They will provide requirements, data sources, and feedback during the development and deployment process. Example: A retail company requesting a custom inventory management solution.
 4. **Data Analysts:** Analyze trends, identify anomalies, and provide insights based on data. They Will use the system to extract specific data points, generate custom reports, and explore data trends through natural language queries.
 
+### Software Enviorment
+**Backend:** The backend will be developed using FastAPI (Python) to handle data processing, integration with LLMs, and communication with the database.
+**Frontend:** The frontend will be built using (name of the framework to be defined) to provide an intuitive user interface.
+**Database:** The system will integrate with relational databases (e.g., MySQL, PostgreSQL) where structured data (e.g., inventory, sales) is stored.
+**LLM Integration:** The system will use a pre-trained Large Language Model (e.g., GPT) with RAG (Retrieval-Augmented Generation) or Fine-Tuning to process natural language queries and generate responses.
+**Deployment:** The system will be deployed in a cloud environment (e.g., AWS, Azure, or Google Cloud) to ensure scalability and accessibility.
+### Hardware Environment:
+**Servers:** The system will run on cloud-based servers, which can be scaled according to the client’s needs.
+**User Devices:** End-users will access the system via web browsers on desktops, laptops, or mobile devices.
+**Database Servers:** The relational databases will be hosted on dedicated servers or cloud-based database services.
 
-Recommendation: Include a context diagram.
 
 ## Iteration Process Description
 A textual description or a flowchart illustrating how each type of user interacts with the system.
