@@ -1,6 +1,6 @@
 # Scope
 ## MVP Scope
-
+## Out of Scope for MVP
 
 # System Dimensions and Non-Functional Requirements
 Describes expected system performance, including response times, number of users, requests per second, and other metrics that clarify the scale of the system’s intended environment. Additionally, includes any relevant non-functional requirements such as security, accessibility, and usability.
