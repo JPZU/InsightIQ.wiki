@@ -53,7 +53,27 @@ To address these challenges, we propose the development of an Intelligent Agent 
 A textual description or a flowchart illustrating how each type of user interacts with the system.
 
 ## Glosary
-Define key concepts, terms, and expressions relevant to the problem being addressed.
+### Glossary
+
+* **FastAPI**: A modern, fast web framework for building APIs with Python.
+* **Relational Database**: A type of database that stores data in tables with rows and columns.
+* **Structured Data**: Data organized in a predefined format, such as tables.
+* **LLM (Large Language Model)**: An AI model trained to understand and generate human-like language.
+* **Fine-Tuning**: Adapting a pre-trained model to a specific task or domain.
+* **RAG (Retrieval-Augmented Generation)**: A framework that combines retrieval and generation for enhanced responses.
+* **API (Application Programming Interface)**: A set of rules for software communication.
+* **Natural Language Processing (NLP)**: A field of AI focused on human-computer language interaction.
+* **Frontend**: The user-facing part of a software application.
+* **Backend**: The server-side part of a software application.
+* **MVP (Minimum Viable Product)**: The most basic version of a product with core features.
+* **User Interface (UI)**: The visual and interactive part of a software application.
+* **User Experience (UX)**: The overall experience of a user interacting with a product.
+* **Synthetic Data**: Artificially generated data that mimics real-world data.
+* **Cloud Computing**: The delivery of computing services over the internet.
+* **ORM (Object-Relational Mapping)**: A technique for interacting with databases using objects.
+* **Endpoint**: A specific URL or URI in an API representing a function or resource.
+* **Alert System**: A mechanism for monitoring and notifying users of specific conditions.
+* **Report Generation**: The process of automatically creating data summaries or analyses.
 
 # Section 2: Needs Determinations
 
