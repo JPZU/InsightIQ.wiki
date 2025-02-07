@@ -7,7 +7,7 @@ These challenges align with the broader issues discussed, such as the need for a
 1. Generate periodic reports without manual intervention.
 2. Provide real-time alerts for critical situations (e.g., low stock levels).
 3. Allow users to query data in natural language, eliminating the need for technical expertise.
-### Software Solution:
+### Software Solution
 To address these challenges, we propose the development of an Intelligent Agent for Tabular Data Management. This software solution leverages Large Language Models (LLMs) to automate data interaction and provide actionable insights. The solution is divided into the following key components:
 1. **Automated Report Generation:** The system will generate periodic reports based on predefined criteria, reducing the time and effort required for manual report creation.
 2. **Real-Time Alerts:** The system will monitor data for critical conditions (e.g., low inventory levels or unusual trends) and emit alerts to relevant stakeholders, enabling quick responses to potential issues.
