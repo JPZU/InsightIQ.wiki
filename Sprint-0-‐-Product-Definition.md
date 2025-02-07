@@ -4,7 +4,15 @@
 A brief description of the problem being addressed, aligned with the challenges discussed in class, along with a summary of the software solution proposed to meet the identified need.
 
 ## Members and Roles
-A table listing the team members, their institutional email addresses, and the role they play in the team.
+### Members and Roles
+
+| Name         | Institutional Email          | Role               |
+|--------------|------------------------------|--------------------|
+| Manuela Castaño | mcastanof1@eafit.edu.co | Tester |
+| Sara Cortes | svcortesm@eafit.edu.co | UX Designer |
+| Santiago Neusa | sneusar@eafit.edu.co | Analyst |
+| Jhonnathan Ocampo | jsocampod@eafit.edu.co | Architect |
+| Juan Pablo Zuluaga | jpzuluagap@eafit.edu.co | Product Designer |
 
 ## Target Public and Context
 List and describe the types of users who will interact with the system, as well as the software and hardware environments in which the system will operate.
