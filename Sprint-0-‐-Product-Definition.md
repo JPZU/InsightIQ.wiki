@@ -53,26 +53,26 @@ To address these challenges, we propose the development of an Intelligent Agent 
 ![p2 drawio (3)](https://github.com/user-attachments/assets/6e130e2b-ea71-4e13-ad69-4e4ee28b9b85)
 
 ## Glosary
-
-* **FastAPI**: A modern, fast web framework for building APIs with Python.
-* **Relational Database**: A type of database that stores data in tables with rows and columns.
-* **Structured Data**: Data organized in a predefined format, such as tables.
-* **LLM (Large Language Model)**: An AI model trained to understand and generate human-like language.
-* **Fine-Tuning**: Adapting a pre-trained model to a specific task or domain.
-* **RAG (Retrieval-Augmented Generation)**: A framework that combines retrieval and generation for enhanced responses.
-* **API (Application Programming Interface)**: A set of rules for software communication.
-* **Natural Language Processing (NLP)**: A field of AI focused on human-computer language interaction.
-* **Frontend**: The user-facing part of a software application.
-* **Backend**: The server-side part of a software application.
-* **MVP (Minimum Viable Product)**: The most basic version of a product with core features.
-* **User Interface (UI)**: The visual and interactive part of a software application.
-* **User Experience (UX)**: The overall experience of a user interacting with a product.
-* **Synthetic Data**: Artificially generated data that mimics real-world data.
-* **Cloud Computing**: The delivery of computing services over the internet.
-* **ORM (Object-Relational Mapping)**: A technique for interacting with databases using objects.
-* **Endpoint**: A specific URL or URI in an API representing a function or resource.
 * **Alert System**: A mechanism for monitoring and notifying users of specific conditions.
+* **API (Application Programming Interface)**: A set of rules for software communication.
+* **Backend**: The server-side part of a software application.
+* **Cloud Computing**: The delivery of computing services over the internet.
+* **Endpoint**: A specific URL or URI in an API representing a function or resource.
+* **FastAPI**: A modern, fast web framework for building APIs with Python.
+* **Fine-Tuning**: Adapting a pre-trained model to a specific task or domain.
+* **Frontend**: The user-facing part of a software application.
+* **LLM (Large Language Model)**: An AI model trained to understand and generate human-like language.
+* **MVP (Minimum Viable Product)**: The most basic version of a product with core features.
+* **Natural Language Processing (NLP)**: A field of AI focused on human-computer language interaction.
+* **ORM (Object-Relational Mapping)**: A technique for interacting with databases using objects.
+* **RAG (Retrieval-Augmented Generation)**: A framework that combines retrieval and generation for enhanced responses.
+* **Relational Database**: A type of database that stores data in tables with rows and columns.
 * **Report Generation**: The process of automatically creating data summaries or analyses.
+* **Request out of scope**: A request that the system cannot fulfill due to limitations in its capabilities or permissions. For example, the system can answer queries and generate reports, but it cannot modify the database directly. When the user makes a request that is out of scope, the system reports that it cannot make the request and explains the reasons.
+* **Structured Data**: Data organized in a predefined format, such as tables.
+* **Synthetic Data**: Artificially generated data that mimics real-world data.
+* **User Experience (UX)**: The overall experience of a user interacting with a product.
+* **User Interface (UI)**: The visual and interactive part of a software application.
 
 # Section 2: Needs Determinations
 
