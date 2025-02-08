@@ -49,8 +49,10 @@ To address these challenges, we propose the development of an Intelligent Agent 
 **Database Servers:** The relational databases will be hosted on dedicated servers or cloud-based database services.
 
 
-## Iteration Process Description
-A textual description or a flowchart illustrating how each type of user interacts with the system.
+## Iteration
+![p2 drawio (2)](https://github.com/user-attachments/assets/a3e3bea0-bf7d-4d31-82ae-768023ac6da0)
+ Process Description
+
 
 ## Glosary
 
