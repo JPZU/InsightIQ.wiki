@@ -2,13 +2,13 @@
 - Name: LLM (Los Leones Melos)
 - Members
 
-| Name                           | Role                         | Email                          |
-|--------------------------------|------------------------------|--------------------------------|
-| Manuela Castaño Franco         | Tester / Developer           | mcastanof1@eafit.edu.co        |
-| Sara Valentina Cortes Manrique | UX Designer / Developer      | svcortesm@eafit.edu.co         |
-| Santiago Neusa Ruiz            | Scrum Master / Developer     | sneusar@eafit.edu.co           |
-| Jhonnathan Stiven Ocampo Diaz  | Architect / Developer        | jsocampod@eafit.edu.co         |
-| Juan Pablo Zuluaga Pelaez      | Product Designer / Developer | jpzuluagap@eafit.edu.co        |
+| Name                           | Email                          | Role                         |
+|--------------------------------|--------------------------------|------------------------------|
+| Manuela Castaño Franco         | mcastanof1@eafit.edu.co        | Tester / Developer           |
+| Sara Valentina Cortes Manrique | svcortesm@eafit.edu.co         | UX Designer / Developer      |
+| Santiago Neusa Ruiz            | sneusar@eafit.edu.co           | Scrum Master / Developer     |
+| Jhonnathan Stiven Ocampo Diaz  | jsocampod@eafit.edu.co         | Architect / Developer        |
+| Juan Pablo Zuluaga Pelaez      | jpzuluagap@eafit.edu.co        | Product Designer / Developer |
 
 # Wiki Sections
 
