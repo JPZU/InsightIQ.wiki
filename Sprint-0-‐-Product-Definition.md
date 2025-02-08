@@ -2,11 +2,15 @@
 
 ## Problem Description and Software Solution
 ### Problem Description
-In today’s data-driven world, organizations face significant challenges in managing and extracting value from structured data. Manual processes for generating reports, monitoring data trends, and responding to critical situations are time-consuming, error-prone, and inefficient. Additionally, non-technical users often struggle to interact with complex databases, requiring specialized knowledge of query languages like SQL.
-These challenges align with the broader issues discussed, such as the need for automation, data accessibility, and real-time decision-making. Specifically, the problem we are addressing is the lack of an intuitive and automated system that can:
-1. Generate periodic reports without manual intervention.
-2. Provide real-time alerts for critical situations (e.g., low stock levels).
-3. Allow users to query data in natural language, eliminating the need for technical expertise.
+In today’s data-driven world, organizations face significant challenges in managing and extracting value from structured data. Manual processes for generating reports, monitoring data trends, and responding to critical situations are time-consuming, error-prone, and inefficient. Additionally, non-technical users often struggle to interact with complex databases, as this typically requires specialized knowledge of query languages like SQL.
+
+These challenges highlight the need for solutions that address automation, data accessibility, and real-time decision-making. Specifically, the problem we are addressing is the lack of an intuitive and automated system that can:
+
+1. Enable users to query data in natural language, eliminating the need for technical expertise in query languages like SQL.
+2. Provide a system that is always available, ensuring users can access data without relying on a subject matter expert.
+3. Automate the generation of periodic reports, reducing manual effort and improving efficiency.
+4. Deliver real-time alerts for critical situations, such as low stock levels, to enable proactive decision-making.
+
 ### Software Solution
 To address these challenges, we propose the development of an Intelligent Agent for Tabular Data Management. This software solution leverages Large Language Models (LLMs) to automate data interaction and provide actionable insights. The solution is divided into the following key components:
 1. **Automated Report Generation:** The system will generate periodic reports based on predefined criteria, reducing the time and effort required for manual report creation.
@@ -16,15 +20,14 @@ To address these challenges, we propose the development of an Intelligent Agent 
 5. **User-Friendly Interface:** A simple user interface (UI) will allow users to configure alerts, view reports, and interact with the system without requiring technical expertise.
 
 ## Members and Roles
-### Members and Roles
 
-| Name         | Institutional Email          | Role               |
-|--------------|------------------------------|--------------------|
-| Manuela Castaño | mcastanof1@eafit.edu.co | Tester |
-| Sara Cortes | svcortesm@eafit.edu.co | UX Designer |
-| Santiago Neusa | sneusar@eafit.edu.co | Analyst |
-| Jhonnathan Ocampo | jsocampod@eafit.edu.co | Architect |
-| Juan Pablo Zuluaga | jpzuluagap@eafit.edu.co | Product Designer |
+| Name                           | Email                          | Role                         |
+|--------------------------------|--------------------------------|------------------------------|
+| Manuela Castaño Franco         | mcastanof1@eafit.edu.co        | Tester / Developer           |
+| Sara Valentina Cortes Manrique | svcortesm@eafit.edu.co         | UX Designer / Developer      |
+| Santiago Neusa Ruiz            | sneusar@eafit.edu.co           | Scrum Master / Developer     |
+| Jhonnathan Stiven Ocampo Diaz  | jsocampod@eafit.edu.co         | Architect / Developer        |
+| Juan Pablo Zuluaga Pelaez      | jpzuluagap@eafit.edu.co        | Product Designer / Developer |
 
 ## Target Public and Context
 ### Target Public
