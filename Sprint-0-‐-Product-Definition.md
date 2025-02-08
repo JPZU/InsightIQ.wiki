@@ -11,13 +11,14 @@ These challenges highlight the need for solutions that address automation, data 
 3. Automate the generation of periodic reports, reducing manual effort and improving efficiency.
 4. Deliver real-time alerts for critical situations, such as low stock levels, to enable proactive decision-making.
 
-### Software Solution
+## Software Solution
 To address these challenges, we propose the development of an Intelligent Agent for Tabular Data Management. This software solution leverages Large Language Models (LLMs) to automate data interaction and provide actionable insights. The solution is divided into the following key components:
-1. **Automated Report Generation:** The system will generate periodic reports based on predefined criteria, reducing the time and effort required for manual report creation.
-2. **Real-Time Alerts:** The system will monitor data for critical conditions (e.g., low inventory levels or unusual trends) and emit alerts to relevant stakeholders, enabling quick responses to potential issues.
-3. **Natural Language Query Interface:** Users will be able to interact with the system using natural language queries (e.g., “What is the current stock level of Product X?”). The system will process these queries, retrieve the relevant data, and provide accurate responses in real time.
-4. **Integration with Structured Data:** The solution will integrate seamlessly with existing relational databases (e.g., inventory management systems) to ensure that the data used for reporting, alerts, and queries is always up-to-date and accurate.
-5. **User-Friendly Interface:** A simple user interface (UI) will allow users to configure alerts, view reports, and interact with the system without requiring technical expertise.
+
+1. **Natural Language Query Interface:** Users will be able to interact with the system using natural language queries (e.g., “What is the current stock level of Product X?”). The system will process these queries, retrieve the relevant data, and provide accurate responses in real time, eliminating the need for technical expertise in query languages like SQL.
+2. **Integration with Structured Data:** The solution will integrate seamlessly with existing relational databases (e.g., inventory management systems) to ensure that the data used for reporting, alerts, and queries is always up-to-date and accurate.
+3. **User-Friendly Interface:** A simple user interface (UI) will allow users to configure alerts, view reports, and interact with the system without requiring technical expertise.
+4. **Automated Report Generation:** The system will generate periodic reports based on predefined criteria, reducing the time and effort required for manual report creation.
+5. **Real-Time Alerts:** The system will monitor data for critical conditions (e.g., low inventory levels or unusual trends) and emit alerts to relevant stakeholders, enabling quick responses to potential issues.
 
 ## Members and Roles
 
@@ -37,15 +38,14 @@ To address these challenges, we propose the development of an Intelligent Agent 
 4. **Data Analysts:** Analyze trends, identify anomalies, and provide insights based on data. They Will use the system to extract specific data points, generate custom reports, and explore data trends through natural language queries.
 
 ### Software Environment
-**Backend:** The backend will be developed using FastAPI (Python) to handle data processing, integration with LLMs, and communication with the database.
+| Service | Technology | Description |
+|---------|------------|-------------|
+| Backend | FastAPI (Python)| The backend will handle data processing, integration with LLMs, and communication with the database. |
+| Frontend | VueJS | The frontend will provide an intuitive user interface for interacting with the system.            |
+| Database | PostgreSQL, Vector DB | The system will integrate with relational databases where structured data (e.g., inventory, sales) is stored. |
+| LLM Integration   | RAG using OpenAI | The system will use a Large Language Model with Retrieval-Augmented Generation to process natural language queries and generate responses. |
+| Deployment        | AWS          | The system will be deployed in a cloud environment to ensure scalability and accessibility.        |
 
-**Frontend:** The frontend will be built using (framework to be defined) to provide an intuitive user interface.
-
-**Database:** The system will integrate with relational databases (e.g., MySQL, PostgreSQL) where structured data (e.g., inventory, sales) is stored.
-
-**LLM Integration:** The system will use a pre-trained Large Language Model (e.g., GPT) with RAG (Retrieval-Augmented Generation) to process natural language queries and generate responses.
-
-**Deployment:** The system will be deployed in a cloud environment (e.g., AWS, Azure, or Google Cloud) to ensure scalability and accessibility.
 ### Hardware Environment:
 **Servers:** The system will run on cloud-based servers, which can be scaled according to the client’s needs.
 **User Devices:** End-users will access the system via web browsers on desktops, laptops, or mobile devices.
