@@ -40,7 +40,7 @@ To address these challenges, we propose the development of an Intelligent Agent 
 
 **Database:** The system will integrate with relational databases (e.g., MySQL, PostgreSQL) where structured data (e.g., inventory, sales) is stored.
 
-**LLM Integration:** The system will use a pre-trained Large Language Model (e.g., GPT) with RAG (Retrieval-Augmented Generation) or Fine-Tuning to process natural language queries and generate responses.
+**LLM Integration:** The system will use a pre-trained Large Language Model (e.g., GPT) with RAG (Retrieval-Augmented Generation) to process natural language queries and generate responses.
 
 **Deployment:** The system will be deployed in a cloud environment (e.g., AWS, Azure, or Google Cloud) to ensure scalability and accessibility.
 ### Hardware Environment:
