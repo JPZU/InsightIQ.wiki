@@ -33,7 +33,7 @@ To address these challenges, we propose the development of an Intelligent Agent 
 3. **Third-Party Companies (Clients of the Company):** External organizations that contract the outsourcing company to develop and implement this solution for their specific needs. They will provide requirements, data sources, and feedback during the development and deployment process. Example: A retail company requesting a custom inventory management solution.
 4. **Data Analysts:** Analyze trends, identify anomalies, and provide insights based on data. They Will use the system to extract specific data points, generate custom reports, and explore data trends through natural language queries.
 
-### Software Enviorment
+### Software Environment
 **Backend:** The backend will be developed using FastAPI (Python) to handle data processing, integration with LLMs, and communication with the database.
 
 **Frontend:** The frontend will be built using (framework to be defined) to provide an intuitive user interface.
