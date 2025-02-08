@@ -50,8 +50,7 @@ To address these challenges, we propose the development of an Intelligent Agent 
 
 
 ## Iteration Process Description
-![p2 drawio (2)](https://github.com/user-attachments/assets/a3e3bea0-bf7d-4d31-82ae-768023ac6da0)
-
+![p2 drawio (3)](https://github.com/user-attachments/assets/6e130e2b-ea71-4e13-ad69-4e4ee28b9b85)
 
 ## Glosary
 
