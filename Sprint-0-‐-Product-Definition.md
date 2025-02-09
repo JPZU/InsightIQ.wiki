@@ -37,6 +37,9 @@ To address these challenges, we propose the development of an Intelligent Agent 
 3. **Third-Party Companies (Clients of the Company):** External organizations that contract the outsourcing company to develop and implement this solution for their specific needs. They will provide requirements, data sources, and feedback during the development and deployment process. Example: A retail company requesting a custom inventory management solution.
 4. **Data Analysts:** Analyze trends, identify anomalies, and provide insights based on data. They Will use the system to extract specific data points, generate custom reports, and explore data trends through natural language queries.
 
+### Context Diagram
+![Context-diagram](https://github.com/user-attachments/assets/cabed074-a386-41d9-a57f-5fa78bcc2cfc)
+
 ### Software Environment
 | Service | Technology | Description |
 |---------|------------|-------------|
