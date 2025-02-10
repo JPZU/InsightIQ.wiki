@@ -35,4 +35,4 @@ Identifies and describes the key entities that make up the business domain and t
 
 
 # System Components Diagram
-![image](https://github.com/user-attachments/assets/f7788322-0952-4121-8472-02bb0a2689e5)
+![image](https://github.com/user-attachments/assets/4ef94eff-23e6-4bb4-9833-283d2b50e292)
