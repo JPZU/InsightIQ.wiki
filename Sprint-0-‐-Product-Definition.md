@@ -89,17 +89,19 @@ The entire process should be documented, including the techniques used, particip
 ## Background Scan
 Currently in the market, there are 3 platforms/applications that are similar to this project.
 
-1. **Claire GPT**: Developed by Informatica, Claire GPT is a GenAI-powered data management assistant, which uses Large Language Models (LLMs) to deliver a natural language-based chat interface that automates complex data management workflows and increase productivity for data teams. It's a personalized assistant, which runs on the business data provided to it. It enables non technical users to access and analyze datasets. It is able to generate monthly reports, and also send relevant notifications.
+1. **Claire GPT**: Developed by Informatica, Claire GPT is a GenAI-powered data management assistant, which uses Large Language Models (LLMs) to deliver a natural language-based chat interface that automates complex data management workflows and increase productivity for data teams. It's a personalized assistant, which runs on the business data provided to it. It enables non technical users to access and analyze datasets. It is able to generate monthly reports, and also send relevant notifications. Available at: https://www.informatica.com/about-us/claire.html 
+![Captura de pantalla 2025-02-09 202711](https://github.com/user-attachments/assets/a755453d-3c60-49a5-98a9-08567422ab95) 
+![Captura de pantalla 2025-02-09 202738](https://github.com/user-attachments/assets/02b23c7c-053e-4d30-903f-bbdb6081733a)
 
-Available at: https://www.informatica.com/about-us/claire.html
 
-2. **CustomGPT.ai**: It’s a no-code platform based on ChatGPT-4 for creating AI agents for a specific business or organization. It is tailored to the business model and needs, since it is able to ingest all the data that you wish to share with it, such as PDF documents, videos, google docs, google drive files, etc. The result is a personalized AI chatbot. It guarantees no “hallucinations” from the resulting AI agent. However, since it runs on ChatGPT-4, it doesn’t generate monthly reports for example, nor send notifications.
+2. **CustomGPT.ai**: It’s a no-code platform based on ChatGPT-4 for creating AI agents for a specific business or organization. It is tailored to the business model and needs, since it is able to ingest all the data that you wish to share with it, such as PDF documents, videos, google docs, google drive files, etc. The result is a personalized AI chatbot. It guarantees no “hallucinations” from the resulting AI agent. However, since it runs on ChatGPT-4, it doesn’t generate monthly reports for example, nor send notifications. Available at: https://customgpt.ai/ 
+![Captura de pantalla 2025-02-09 204940](https://github.com/user-attachments/assets/e2ea5b2a-7d65-4291-8b79-c6cc1749e99c)
+![Captura de pantalla 2025-02-09 210003](https://github.com/user-attachments/assets/2824a94a-8e6d-4ac0-8192-a409857f88dc)
 
-Available at: https://customgpt.ai/
 
-3. **Watsonx**: Developed by IBM, Watsonx is a comprehensive AI platform designed for enterprise applications. It offers tools for building, training, and deploying custom LLMs, allowing businesses to fine-tune models using their proprietary data while ensuring data privacy and security.
+3. **Watsonx**: Developed by IBM, Watsonx is a comprehensive AI platform designed for enterprise applications. It offers tools for building, training, and deploying custom LLMs, allowing businesses to fine-tune models using their proprietary data while ensuring data privacy and security. Available at: https://www.ibm.com/es-es/watson 
+![Captura de pantalla 2025-02-09 210216](https://github.com/user-attachments/assets/ea43f1e6-4cd8-4ff7-9012-40dfd827620e)
 
-Available at: https://www.ibm.com/es-es/watson
 
 # Section 3: User Story Mapping and Product Backlog
 
