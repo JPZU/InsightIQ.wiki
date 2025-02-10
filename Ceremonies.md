@@ -2,6 +2,8 @@
 ## Weekly 1 - Team
 - **Date:** 05/02/2025
 - **Type:** Planning
+- **Evidence:** Since the meeting took place at the university, no evidence is available.
+
 ### Overview
 In our recent team meeting, we focused on laying the groundwork for our LLM-based intelligent agent project, which leverages structured data. This session was pivotal in aligning our goals and setting the stage for the project's development. Here are the key outcomes:
 
@@ -21,6 +23,11 @@ In our recent team meeting, we focused on laying the groundwork for our LLM-base
 ## Weekly 1 - Product Owner
 - **Date:** 03/02/2025
 - **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/7a14cf5e-6a29-4417-960e-f78ea7b12396)
+![image](https://github.com/user-attachments/assets/f3bed8b5-fd3f-4f71-9ecc-9c3c5a44cbec)
+
+
 ### Overview
 During our recent meeting with Leon, our product owner from SoftServe, we discussed the project objectives and addressed key questions concerning our upcoming development of an LLM-based intelligent agent. Below is a summary of the key points covered during the meeting.
 
@@ -43,9 +50,23 @@ During our recent meeting with Leon, our product owner from SoftServe, we discus
 #### 5. Conclusion
 The meeting was highly productive, providing us with a clearer direction regarding the database usage, technical approach, and the next steps in our project development.
 
+## Weekly 2 - Team
+- **Date:** 05/02/2025
+- **Type:** Stand-up
+- **Evidence:** Since the meeting took place at the university, no evidence is available.
+
+### Overview
+- Division of tasks for the Sprint 0 delivery
+- Assignment of roles in the team
+- Q&A
+
 ## Weekly 2 - Product Owner
 - **Date:** 07/02/2025
-- **Type:** Planning
+- **Type:** Stand-up
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/8c825065-1bc6-41a5-aec3-58e986cd885c)
+
+
 ### Overview
 In this weekly meeting, we reviewed progress, clarified expectations, and discussed next steps for the project. Here’s a summary:
 
