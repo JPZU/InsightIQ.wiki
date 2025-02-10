@@ -41,13 +41,13 @@ To address these challenges, we propose the development of an Intelligent Agent 
 ![Context-diagram](https://github.com/user-attachments/assets/bee6c196-6234-4151-a53f-4801472e24d3)
 
 ### Software Environment
-| Service | Technology | Description |
-|---------|------------|-------------|
-| Backend | FastAPI (Python)| The backend will handle data processing, integration with LLMs, and communication with the database. |
-| Frontend | React | The frontend will provide an intuitive user interface for interacting with the system.            |
-| Database | MySQL | The system will integrate with relational databases where structured data (e.g., inventory, sales) is stored. |
-| LLM Integration   | RAG using OpenAI | The system will use a Large Language Model with Retrieval-Augmented Generation to process natural language queries and generate responses. |
-| Deployment        | AWS          | The system will be deployed in a cloud environment to ensure scalability and accessibility.        |
+| Service           | Technology       | Description |
+|------------------|----------------|-------------|
+| **Backend**      | FastAPI (Python) | The backend will handle data processing, integration with LLMs, and communication with the database. FastAPI provides a lightweight structure and an understandable architecture, allowing us to use only the components we need. It is also an opportunity to work with an unopinionated framework while leveraging Python, a language we are already familiar with. |
+| **Frontend**     | React            | The frontend will provide an intuitive user interface for interacting with the system. React was recommended by the product owner, and since we have previous experience with JavaScript-based frontend frameworks, we decided to use it for this project. |
+| **Database**     | MySQL            | The system will integrate with relational databases where structured data (e.g., inventory, sales) is stored. MySQL is a well-known database that is easy to use. Since the team is exploring new tools on the backend and frontend, we chose a standard database to minimize future inconveniences. |
+| **LLM Integration** | RAG using OpenAI | The system will use a Large Language Model with Retrieval-Augmented Generation to process natural language queries and generate responses. OpenAI was selected for its industry-leading security and compliance standards, aligning with the product owner's concerns, even though alternatives like DeepSeek and other models may appear secure. |
+| **Deployment**   | AWS              | The system will be deployed in a cloud environment to ensure scalability and accessibility. AWS has a strong presence in the market and provides various services that facilitate deployment, making it a natural choice for our infrastructure. |
 
 ### Hardware Environment:
 - **Servers:** The system will run on cloud-based servers, which can be scaled according to the client’s needs.
