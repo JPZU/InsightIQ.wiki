@@ -24,7 +24,15 @@ Describes expected system performance, including response times, number of users
 Identifies and describes the key entities that make up the business domain and the proposed solution. This section should also include diagrams that illustrate how these entities relate and interact, such as class diagrams, entity-relationship diagrams, or bounded context diagrams.
 
 # Component Descriptions
-Lists and describes the components and subsystems of the project’s architecture. A component is understood as a modular, self-contained unit that performs a specific function within the system. Each component has its own functionality and may interact with other components through well-defined interfaces.
+| **Component**      | **Description** |
+|--------------------|----------------|
+| **User's Browser** | The entry point for users to interact with Soft Serve Analytics. The application is designed as a web-based tool, meaning users only need a modern browser (Chrome, Firefox, Edge, Safari) and an internet connection. The browser communicates with the frontend by sending requests and receiving responses. |
+| **Frontend** | Developed using Vue.js, this component provides the graphical user interface (GUI). It is responsible for rendering pages, capturing user input, and sending API requests to the backend. Since the frontend is decoupled from the backend, it allows design flexibility and independent UI updates. |
+| **Backend** | Powered by FastAPI, the backend serves as the system’s core. It handles business logic, processes requests from the frontend, interacts with the database, manages files, and communicates with external services (such as the LLM service). It acts as the intermediary between all system components. |
+| **Database** | A MySQL-based database stores user data, alerts, reports, and other structured information. It ensures data persistence, integrity, and security, allowing each user to have personalized and isolated data storage. |
+| **File System** | Handles file storage for user uploads and metadata management. When a user submits a file for evaluation, this component ensures that the file is securely stored and retrieved when needed. |
+| **LLM Service** | The intelligence layer of the system, provided by OpenAI. It processes natural language queries, performs complex analyses, and enhances user interactions by providing AI-driven insights. The backend communicates with this service via API requests. |
+
 
 # System Components Diagram
-A diagram illustrating the system’s architectural solution. The design should be justified based on the type of application and the prioritized non-functional requirements.
+![image](https://github.com/user-attachments/assets/a0bd2afa-01ea-452c-ba08-50c6061e05ac)
