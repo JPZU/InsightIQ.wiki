@@ -18,7 +18,22 @@ The **Minimum Viable Product (MVP)** will focus on delivering the **Core Feature
 3. Evaluation and Continuous Improvement Pipeline: The MVP will not include a pipeline for continuous evaluation and improvement of the LLM agent, though this is a planned feature for the complete solution.
 
 # System Dimensions and Non-Functional Requirements
-Describes expected system performance, including response times, number of users, requests per second, and other metrics that clarify the scale of the system’s intended environment. Additionally, includes any relevant non-functional requirements such as security, accessibility, and usability.
+## System Dimensions
+The system is designed to handle a low workload, supporting up to 10 concurrent users under normal operating conditions. The system doesn’t prioritize fast responses, but response times shall definitely remain within 90 seconds. The platform's containerized architecture, leveraging Docker, ensures seamless deployment. Additionally, the system shall maintain high availability and accessibility due to its web nature, functioning across various devices and automatically adapting its language to users’ browser settings (English or Spanish) to enhance the user experience.
+
+## Scalability and Scope Limitations
+The system is designed primarily for academic and research purposes rather than enterprise-level deployment; for that reason, the system is not intended to be highly scalable nor efficient when the number of users grow exponentially.
+
+## Non Functional Requirements
+1. The system shall give accurate and precise responses, according to the organization's database, ensuring reliability.
+2. The system shall be accessible via a web-based interface, allowing compatibility across multiple devices, including desktop computers, laptops, tablets, and smartphones.
+3. The system shall be developed following clean code principles and a well-structured architecture to facilitate long-term maintainability and debugging.
+4. The system shall implement robust security measures, including user authentication, and access control mechanisms, to protect sensitive business information and ensure compliance with data protection regulations.
+5. The system shall adhere to relevant legal and regulatory frameworks, ensuring compliance with data protection laws and industry standards.
+6. The system shall leverage containerization technologies, such as Docker, to ensure seamless deployment across different environments, facilitating consistency, scalability, and ease of maintenance.
+7. The platform should ensure that responses are generated within a maximum time of 90 seconds to maintain usability.
+8. The application should provide multilingual support, automatically adjusting between English and Spanish based on the user’s browser settings to enhance usability.
+8. The platform should provide an intuitive and user-friendly interface, ensuring ease of navigation and accessibility to improve user experience.
 
 # Domain Modeling
 Identifies and describes the key entities that make up the business domain and the proposed solution. This section should also include diagrams that illustrate how these entities relate and interact, such as class diagrams, entity-relationship diagrams, or bounded context diagrams.
