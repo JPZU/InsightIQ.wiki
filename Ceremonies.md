@@ -2,10 +2,8 @@
 ## Weekly 1 - Team
 - **Date:** 05/02/2025
 - **Type:** Planning
-## Overview
+### Overview
 In our recent team meeting, we focused on laying the groundwork for our LLM-based intelligent agent project, which leverages structured data. This session was pivotal in aligning our goals and setting the stage for the project's development. Here are the key outcomes:
-
-### Key Points
 
 #### 1. Roles & Tasks
 - **Assignment:** Each team member has been assigned specific responsibilities tailored to their expertise to maximize project efficiency and output.
@@ -23,7 +21,7 @@ In our recent team meeting, we focused on laying the groundwork for our LLM-base
 ## Weekly 1 - Product Owner
 - **Date:** 03/02/2025
 - **Type:** Planning
-## Overview
+### Overview
 During our recent meeting with Leon, our product owner from SoftServe, we discussed the project objectives and addressed key questions concerning our upcoming development of an LLM-based intelligent agent. Below is a summary of the key points covered during the meeting.
 
 ### Project Objectives
@@ -48,10 +46,8 @@ The meeting was highly productive, providing us with a clearer direction regardi
 ## Weekly 2 - Product Owner
 - **Date:** 07/02/2025
 - **Type:** Planning
-## Overview
+### Overview
 In this weekly meeting, we reviewed progress, clarified expectations, and discussed next steps for the project. Here’s a summary:
-
-### Key Points
 
 #### 1. Project Expectations Recap:
 - **Core Deliverables:** Synthetic data generation, user interface development, integration with an LLM, natural language query handling.
