@@ -27,7 +27,7 @@ Identifies and describes the key entities that make up the business domain and t
 | **Component**      | **Description** |
 |--------------------|----------------|
 | **User's Browser** | The entry point for users to interact with Soft Serve Analytics. The application is designed as a web-based tool, meaning users only need a modern browser (Chrome, Firefox, Edge, Safari) and an internet connection. The browser communicates with the frontend by sending requests and receiving responses. |
-| **Frontend** | Developed using Vue.js, this component provides the graphical user interface (GUI). It is responsible for rendering pages, capturing user input, and sending API requests to the backend. Since the frontend is decoupled from the backend, it allows design flexibility and independent UI updates. |
+| **Frontend** | Developed using React.js, this component provides the graphical user interface (GUI). It is responsible for rendering pages, capturing user input, and sending API requests to the backend. Since the frontend is decoupled from the backend, it allows design flexibility and independent UI updates. |
 | **Backend** | Powered by FastAPI, the backend serves as the system’s core. It handles business logic, processes requests from the frontend, interacts with the database, manages files, and communicates with external services (such as the LLM service). It acts as the intermediary between all system components. |
 | **Database** | A MySQL-based database stores user data, alerts, reports, and other structured information. It ensures data persistence, integrity, and security, allowing each user to have personalized and isolated data storage. |
 | **File System** | Handles file storage for user uploads and metadata management. When a user submits a file for evaluation, this component ensures that the file is securely stored and retrieved when needed. |
@@ -35,4 +35,4 @@ Identifies and describes the key entities that make up the business domain and t
 
 
 # System Components Diagram
-![image](https://github.com/user-attachments/assets/a0bd2afa-01ea-452c-ba08-50c6061e05ac)
+![image](https://github.com/user-attachments/assets/f7788322-0952-4121-8472-02bb0a2689e5)
