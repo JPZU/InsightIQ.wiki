@@ -44,3 +44,33 @@ During our recent meeting with Leon, our product owner from SoftServe, we discus
 
 #### 5. Conclusion
 The meeting was highly productive, providing us with a clearer direction regarding the database usage, technical approach, and the next steps in our project development.
+
+## Weekly 2 - Product Owner
+- **Date:** 07/02/2025
+- **Type:** Planning
+## Overview
+In this weekly meeting, we reviewed progress, clarified expectations, and discussed next steps for the project. Here’s a summary:
+
+### Key Points
+
+#### 1. Project Expectations Recap:
+- **Core Deliverables:** Synthetic data generation, user interface development, integration with an LLM, natural language query handling.
+
+#### 2. Extra Features
+- Report generation, automated alerts.
+
+#### 3. Progress on Synthetic Data Tools
+- We shared updates on our research into tools for generating synthetic data.
+
+#### 4. RAG vs. Fine-Tuning Discussion
+- The product owners explained the concept of Retrieval-Augmented Generation (RAG) and its impact on the industry.
+- It was agreed that RAG is the preferred approach for our solution, as Fine-Tuning could be more resource-intensive (both financially and academically).
+
+#### 5. Technical Recommendations
+- **Use of Lambdas:** It was recommended to use AWS Lambdas (or similar serverless functions) to handle the conversion of queries into vectors. These Lambdas can transform natural language inputs into numerical representations for processing.
+- **Logging Interactions:** All user interactions with the system must be logged and stored for future analysis, model improvement, and auditing purposes.
+
+#### 6. Next Steps
+- Continue researching synthetic data tools.
+- Finalize task assignments and begin execution.
+- Focus on implementing RAG as the core technique for our LLM integration.
