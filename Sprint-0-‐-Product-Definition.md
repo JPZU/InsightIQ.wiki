@@ -44,8 +44,8 @@ To address these challenges, we propose the development of an Intelligent Agent 
 | Service | Technology | Description |
 |---------|------------|-------------|
 | Backend | FastAPI (Python)| The backend will handle data processing, integration with LLMs, and communication with the database. |
-| Frontend | VueJS | The frontend will provide an intuitive user interface for interacting with the system.            |
-| Database | PostgreSQL, Vector DB | The system will integrate with relational databases where structured data (e.g., inventory, sales) is stored. |
+| Frontend | React | The frontend will provide an intuitive user interface for interacting with the system.            |
+| Database | MySQL | The system will integrate with relational databases where structured data (e.g., inventory, sales) is stored. |
 | LLM Integration   | RAG using OpenAI | The system will use a Large Language Model with Retrieval-Augmented Generation to process natural language queries and generate responses. |
 | Deployment        | AWS          | The system will be deployed in a cloud environment to ensure scalability and accessibility.        |
 
