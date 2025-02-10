@@ -50,9 +50,9 @@ To address these challenges, we propose the development of an Intelligent Agent 
 | Deployment        | AWS          | The system will be deployed in a cloud environment to ensure scalability and accessibility.        |
 
 ### Hardware Environment:
-**Servers:** The system will run on cloud-based servers, which can be scaled according to the client’s needs.
-**User Devices:** End-users will access the system via web browsers on desktops, laptops, or mobile devices.
-**Database Servers:** The relational databases will be hosted on dedicated servers or cloud-based database services.
+- **Servers:** The system will run on cloud-based servers, which can be scaled according to the client’s needs.
+- **User Devices:** End-users will access the system via web browsers on desktops, laptops, or mobile devices.
+- **Database Servers:** The relational databases will be hosted on dedicated servers or cloud-based database services.
 
 
 ## Iteration Process Description
