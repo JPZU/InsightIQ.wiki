@@ -120,3 +120,26 @@ The product owner provided guidance on the non-functional requirements, emphasiz
 - **Localization:** Support at least Spanish and English (lang).
 - **Regulatory Compliance:** Be aware of legal and regulatory constraints regarding what can and cannot be used.
 
+## Weekly 3 - Team
+- **Date:** 10/02/2025
+- **Type:** Planning
+- **Evidence:**
+![meeting-team](https://github.com/user-attachments/assets/f6ac1d65-cf59-4fa2-9619-4751f581d702)
+
+### Key Points
+
+#### 1. Refinement of Functional Requirements:
+- Updated requirements based on discussions with Leon.
+- Documented changes for clarity and alignment.
+
+#### 2. Delivery Progress Review:
+- Assessed the current state of the delivery.
+- Identified pending tasks and areas needing completion.
+
+#### 3. User Stories:
+- Defined and detailed each user story.
+- Established clear acceptance criteria for all stories.
+
+#### 4. Mockups Review:
+- Evaluated existing mockups and pinpointed required changes.
+- Added new elements to improve the mockups.
