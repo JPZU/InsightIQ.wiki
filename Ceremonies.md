@@ -96,7 +96,7 @@ In this weekly meeting, we reviewed progress, clarified expectations, and discus
 - **Date:** 10/02/2025
 - **Type:** Planning
 - **Evidence:**
-![meeting-product-owner](https://github.com/user-attachments/assets/4b9e6812-93d3-4385-84d1-a3a7b765bf2a)
+![meeting-product-owner](https://github.com/user-attachments/assets/c246f34b-223d-4695-ad9a-55a77ff4626d)
 
 ### Overview
 We held another meeting with the product owner to discuss progress and clarify key aspects of the project. Here’s a summary of what was discussed:
