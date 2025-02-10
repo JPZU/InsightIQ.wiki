@@ -87,12 +87,19 @@ Use requirement elicitation techniques to determine the key functional requireme
 The entire process should be documented, including the techniques used, participants involved, and the date of execution. Evidence should be attached.
 
 ## Background Scan
-Identify at least three applications with similar functionalities to those planned for the project.
-For each identified application, provide:
+Currently in the market, there are 3 platforms/applications that are similar to this project.
 
-- A link to access it
-- Screenshots of the application
-- A brief description of its distinguishing factors compared to the system being developed
+1. **Claire GPT**: Developed by Informatica, Claire GPT is a GenAI-powered data management assistant, which uses Large Language Models (LLMs) to deliver a natural language-based chat interface that automates complex data management workflows and increase productivity for data teams. It's a personalized assistant, which runs on the business data provided to it. It enables non technical users to access and analyze datasets. It is able to generate monthly reports, and also send relevant notifications.
+
+Available at: https://www.informatica.com/about-us/claire.html
+
+2. **CustomGPT.ai**: It’s a no-code platform based on ChatGPT-4 for creating AI agents for a specific business or organization. It is tailored to the business model and needs, since it is able to ingest all the data that you wish to share with it, such as PDF documents, videos, google docs, google drive files, etc. The result is a personalized AI chatbot. It guarantees no “hallucinations” from the resulting AI agent. However, since it runs on ChatGPT-4, it doesn’t generate monthly reports for example, nor send notifications.
+
+Available at: https://customgpt.ai/
+
+3. **Watsonx**: Developed by IBM, Watsonx is a comprehensive AI platform designed for enterprise applications. It offers tools for building, training, and deploying custom LLMs, allowing businesses to fine-tune models using their proprietary data while ensuring data privacy and security.
+
+Available at: https://www.ibm.com/es-es/watson
 
 # Section 3: User Story Mapping and Product Backlog
 
