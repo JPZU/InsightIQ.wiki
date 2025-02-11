@@ -33,7 +33,8 @@ The system is designed primarily for academic and research purposes rather than 
 6. The system shall leverage containerization technologies, such as Docker, to ensure seamless deployment across different environments, facilitating consistency, scalability, and ease of maintenance.
 7. The platform should ensure that responses are generated within a maximum time of 90 seconds to maintain usability.
 8. The application should provide multilingual support, automatically adjusting between English and Spanish based on the user’s browser settings to enhance usability.
-8. The platform should provide an intuitive and user-friendly interface, ensuring ease of navigation and accessibility to improve user experience.
+9. The platform should provide an intuitive and user-friendly interface, ensuring ease of navigation and accessibility to improve user experience.
+10. The system should provide real-time visual feedback, such as a loading indicator, within 1 second of receiving user input to enhance usability.
 
 # Domain Modeling
 Identifies and describes the key entities that make up the business domain and the proposed solution. This section should also include diagrams that illustrate how these entities relate and interact, such as class diagrams, entity-relationship diagrams, or bounded context diagrams.
