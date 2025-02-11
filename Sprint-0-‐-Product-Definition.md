@@ -81,10 +81,21 @@ To address these challenges, we propose the development of an Intelligent Agent 
 * **User Interface (UI)**: The visual and interactive part of a software application.
 
 # Section 2: Needs Determinations
+To define the key functionalities of this development, we considered the inputs obtained from our Product Owner meeting, as well as the specification document available at the following link: .
 
+Based on this information, we followed the structure presented in the following image to write the requirements: 
+![image](https://github.com/user-attachments/assets/ced44394-5a70-48be-be0e-28d0af67dd1f)
+
+As a result of this analysis, the following functional requirements (FR) were identified and defined:
 ## Functional Requirements
-Use requirement elicitation techniques to determine the key functional requirements.
-The entire process should be documented, including the techniques used, participants involved, and the date of execution. Evidence should be attached.
+- FR1: The system shall provide the user with the ability to ask questions in natural language through the chat.
+- FR2: After the user submits a new message in the chat, the system shall interpret the content and generate the corresponding response.
+- FR3: If the user requests a visual resource along with the response, the system should display a plot or table with the corresponding data.
+- FR4: The system could provide users with the ability to export answers in different formats such as **CSV** or **Excel**.
+- FR5: If the user is logged in, the system should allow them to create personalized alerts for the data uploaded to the platform.
+- FR6: In case the user attempts to modify information in the uploaded database, the system should display an error message stating that to make changes, it is mandatory to upload a new database.
+- FR7: The system shall provide the user with the ability to create an account and insert a relational database.
+- FR8: The system shall be able to maintain a chat history.
 
 ## Background Scan
 Currently in the market, there are 3 platforms/applications that are similar to this project.
