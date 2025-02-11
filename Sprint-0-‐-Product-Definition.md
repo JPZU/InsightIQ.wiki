@@ -38,7 +38,7 @@ To address these challenges, we propose the development of an Intelligent Agent 
 4. **Data Analysts:** Analyze trends, identify anomalies, and provide insights based on data. They will use the system to extract specific data points, generate custom reports, and explore data trends through natural language queries.
 
 ### Context Diagram
-![Context-diagram](https://github.com/user-attachments/assets/bee6c196-6234-4151-a53f-4801472e24d3)
+![Context-diagram](https://github.com/user-attachments/assets/f1873a61-b85f-4ba8-9eb8-a3aa389fd326)
 
 ### Software Environment
 | Service           | Technology       | Description |
