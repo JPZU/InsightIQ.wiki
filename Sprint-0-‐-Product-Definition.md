@@ -92,10 +92,12 @@ As a result of this analysis, the following functional requirements (FR) were id
 - FR2: After the user submits a new message in the chat, the system shall interpret the content and generate the corresponding response.
 - FR3: If the user requests a visual resource along with the response, the system should display a plot or table with the corresponding data.
 - FR4: The system could provide users with the ability to export answers in different formats such as **CSV** or **Excel**.
-- FR5: If the user is logged in, the system should allow them to create personalized alerts for the data uploaded to the platform.
-- FR6: In case the user attempts to modify information in the uploaded database, the system should display an error message stating that to make changes, it is mandatory to upload a new database.
-- FR7: The system shall provide the user with the ability to create an account and insert a relational database.
-- FR8: The system shall be able to maintain a chat history.
+- FR5: if the user isn't registered, the system shall allow it to create an account.
+- FR6: If the user is logged in, the system should allow them to create personalized alerts for the data uploaded to the platform.
+- FR7: In case the user attempts to modify information in the uploaded database, the system should display an error message stating that to make changes, it is mandatory to upload a new database.
+- FR8: The system shall provide the user with the ability to create an account and insert a relational database.
+- FR9: The system shall be able to maintain a chat history.
+
 
 ## Background Scan
 Currently in the market, there are 3 platforms/applications that are similar to this project.
