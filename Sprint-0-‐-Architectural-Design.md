@@ -37,7 +37,7 @@ The system is designed primarily for academic and research purposes rather than 
 10. The system should provide real-time visual feedback, such as a loading indicator, within 1 second of receiving user input to enhance usability.
 
 # Domain Modeling
-Identifies and describes the key entities that make up the business domain and the proposed solution. This section should also include diagrams that illustrate how these entities relate and interact, such as class diagrams, entity-relationship diagrams, or bounded context diagrams.
+![image](https://github.com/user-attachments/assets/c7c2c269-3e58-4d8b-8c33-837ad696e5ec)
 
 # Component Descriptions
 | **Component**      | **Description** |
