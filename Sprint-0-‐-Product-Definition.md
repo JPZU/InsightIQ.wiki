@@ -122,17 +122,12 @@ Currently in the market, there are 3 platforms/applications that are similar to 
 # Section 3: User Story Mapping and Product Backlog
 
 ## Story Mapping
-Create a Story Mapping for the system under development.
-This can be done using external tools like Canva or Miro.
+This is the preview of the board build on Miro. To view in detail please access to this [**link**](https://miro.com/welcomeonboard/OXJwSTdYb0tMRzNOTmpaQ1JxK3piTk9MZzV4bWZJb0tJbFFJdnp0ZlVBeGRjbDVZa1FMK1IrQnZZbkdXY2VRRGpIQ0hqUVEyV1NCeVBQcVdYYWZCdkViV0JsSVNLdW9CSGk1UGU1MmgvdENtQ1ZyMjRJc0pNNklMSEpjV2x5ZU5BS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=767695780752).
+
+![image](https://github.com/user-attachments/assets/17410266-7d2a-47ca-ac94-5f8ecfd53e91)
 
 ## Backlog
-Complete the product backlog in the project management platform and include a link in the wiki.
-The backlog must contain at least 20 user stories, grouped into epics.
+[The backlog](https://github.com/users/JPZU/projects/2/views/1) contains 21 user stories, divided on 3 sprints. The platform used is GitHub Projects.
 
 ## Sprint 1 Planning
-Detail the user stories assigned for Sprint 1, ensuring that each includes:
-
-- A list of tasks to be completed
-- Acceptance criteria
-- Effort estimation
-- Assigned team member
+[Here](https://github.com/users/JPZU/projects/2/views/7?filterQuery=iteration%3A%22Iteration+1%22+-status%3ABacklog) you can see the stories for the Sprint 1, each one with its own acceptance criteria and corresponding labels.
