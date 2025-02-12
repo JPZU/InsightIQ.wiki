@@ -124,14 +124,13 @@ Currently in the market, there are 3 platforms/applications that are similar to 
 ## Story Mapping
 This is the preview of the board build on Miro. To view in detail please access to this [**link**](https://miro.com/welcomeonboard/OXJwSTdYb0tMRzNOTmpaQ1JxK3piTk9MZzV4bWZJb0tJbFFJdnp0ZlVBeGRjbDVZa1FMK1IrQnZZbkdXY2VRRGpIQ0hqUVEyV1NCeVBQcVdYYWZCdkViV0JsSVNLdW9CSGk1UGU1MmgvdENtQ1ZyMjRJc0pNNklMSEpjV2x5ZU5BS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=767695780752).
 
-![image](https://github.com/user-attachments/assets/17410266-7d2a-47ca-ac94-5f8ecfd53e91)
-
+![image](https://github.com/user-attachments/assets/d95068a7-48b2-4d3e-ac6a-93549b8de1c3)
 ## Backlog
 [The backlog](https://github.com/users/JPZU/projects/2/views/4) contains 21 user stories, divided on 3 sprints. The platform used is GitHub Projects.
 
-![image](https://github.com/user-attachments/assets/3761c9d1-6b41-42dd-a46c-8a01c5a7786c)
+![image](https://github.com/user-attachments/assets/21266fc1-050d-4839-95ba-224eb58d8774)
 
 ## Sprint 1 Planning
-[Here](https://github.com/users/JPZU/projects/2/views/7?filterQuery=iteration%3A%40current) you can see the stories for the Sprint 1, each one with its own acceptance criteria and corresponding labels.
+[Here](https://github.com/users/JPZU/projects/2/views/7) you can see the stories for the Sprint 1, each one with its own acceptance criteria and corresponding labels.
 
-![image](https://github.com/user-attachments/assets/eaa9e0ed-d8ba-4d46-ad80-e2fa4d8e7d60)
+![image](https://github.com/user-attachments/assets/4e707a5a-b1ab-4d20-b6c3-1c7f683b0e52)
