@@ -119,6 +119,10 @@ Currently in the market, there are 3 platforms/applications that are similar to 
 
 ![Captura de pantalla 2025-02-09 210216](https://github.com/user-attachments/assets/ea43f1e6-4cd8-4ff7-9012-40dfd827620e)
 
+Our AI is designed for ease of use. No overwhelming options, no need to adjust tones or styles—just a simple, intuitive tool that works right out of the box. Whether you’re a business owner, a manager, or an employee, this AI fits seamlessly into your workflow, helping you focus on what matters most: making smarter, faster, and more informed decisions.
+
+Motto: “AI that feels like part of the team
+
 # Section 3: User Story Mapping and Product Backlog
 
 ## Story Mapping
