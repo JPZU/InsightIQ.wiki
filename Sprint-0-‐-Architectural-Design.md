@@ -45,16 +45,6 @@ The system is designed primarily for academic and research purposes rather than 
 ### Description:
 Represents system users who can interact with the chat, upload databases, and manage alerts.
 
-### Attributes:
-- `id: int` → Unique user identifier.
-- `name: String` → User's name.
-- `email: String` → User's email address.
-- `password: String` → Encrypted user password.
-- `createdAt: Date` / `updatedAt: Date` → User creation and last update dates.
-- `database: Database` → **1-to-1 relationship**, a user has a single database.
-- `chats: Chats[]` → **1-to-many relationship**, a user can have multiple chat sessions.
-- `alerts: Alerts[]` → **1-to-many relationship**, a user can configure multiple alerts.
-
 ### Methods:
 - `CRUD()` → Methods for **creating, reading, updating, and deleting** users.
 - `createAccount()` → Allows a new user to register.
@@ -64,14 +54,6 @@ Represents system users who can interact with the chat, upload databases, and ma
 ### Description:
 Represents a conversation session with AI, where the user can ask multiple questions.
 
-### Attributes:
-- `id: int` → Unique chat identifier.
-- `name: String` → Chat session name.
-- `createdAt: Date` / `updatedAt: Date` → Chat creation and update dates.
-- `user: User` → **1-to-many relationship**, a user can have multiple active chat sessions.
-- `questions: Questions[]` → **1-to-many relationship**, a chat contains multiple questions.
-- `responses: Responses[]` → **1-to-many relationship**, each question generates a response.
-
 ### Methods:
 - `CRUD()` → Basic methods for managing chat sessions.
 - `sendMessage()` → Sends a message in the chat for AI processing.
@@ -80,27 +62,12 @@ Represents a conversation session with AI, where the user can ask multiple quest
 ### Description:
 Represents each question submitted by the user within a chat.
 
-### Attributes:
-- `id: int` → Unique question identifier.
-- `content: String` → Question text.
-- `createdAt: datetime` / `updatedAt: datetime` → Question creation and update timestamps.
-- `response: Response` → **1-to-1 relationship**, each question has a single response.
-- `chat: Chat` → **1-to-many relationship**, a chat contains multiple questions.
-
 ### Methods:
 - `CRUD()` → Methods for managing questions.
 
 ## 4. Response
 ### Description:
 Stores the AI-generated response for a specific question.
-
-### Attributes:
-- `id: int` → Unique response identifier.
-- `content: String` → Response text.
-- `createdAt: datetime` / `updatedAt: datetime` → Response creation and update timestamps.
-- `question: Question` → **1-to-1 relationship**, each response is linked to a single question.
-- `chat: Chat` → **1-to-many relationship**, a chat can contain multiple responses.
-- `visualResources: VisualResources[]` → **1-to-many relationship**, a response can include multiple visual resources.
 
 ### Methods:
 - `CRUD()` → Methods for managing responses.
@@ -110,24 +77,12 @@ Stores the AI-generated response for a specific question.
 ### Description:
 Represents an additional visual resource, such as graphs or tables, generated along with a response.
 
-### Attributes:
-- `id: int` → Unique identifier.
-- `type: String (plot, table)` → Type of resource (e.g., "graph" or "table").
-- `createdAt: datetime` / `updatedAt: datetime` → Resource creation and update timestamps.
-- `response: Response` → **1-to-1 relationship**, a visual resource is linked to a single response.
-
 ### Methods:
 - `CRUD()` → Methods for managing visual resources.
 
-## 6. Database
+## 6. DataSet
 ### Description:
 Represents a database uploaded by the user for analysis within the chat.
-
-### Attributes:
-- `id: int` → Database identifier.
-- `file: String` → File path or name of the uploaded database.
-- `createdAt: Date` / `updatedAt: Date` → Database creation and update timestamps.
-- `user: User` → **1-to-1 relationship**, a user can manage only one database at a time.
 
 ### Methods:
 - `CRUD()` → Methods for managing databases.
@@ -137,18 +92,12 @@ Represents a database uploaded by the user for analysis within the chat.
 ### Description:
 Allows users to create personalized alerts based on their data within the system.
 
-### Attributes:
-- `id: int` → Alert identifier.
-- `condition: String` → Condition that triggers the alert (e.g., "If sales drop by 10%").
-- `createdAt: Date` / `updatedAt: Date` → Alert creation and update timestamps.
-- `user: User` → **1-to-many relationship**, a user can have multiple active alerts.
-
 ### Methods:
 - `CRUD()` → Methods for managing alerts.
 - `notifyUser()` → Notifies the user when the specified condition is met.
 
 ## Key Relationships Summary
-1. A `User` has multiple `Chats` and `Alerts` but only one `Database`.
+1. A `User` has multiple `Chats` and `Alerts` but only one `DataSet`.
 2. A `Chat` has multiple `Questions` and `Responses`.
 3. Each `Question` has a single `Response`.
 4. Each `Response` can include multiple `VisualResources`.
