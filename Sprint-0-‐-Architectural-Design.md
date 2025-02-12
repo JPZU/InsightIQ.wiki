@@ -117,3 +117,70 @@ Allows users to create personalized alerts based on their data within the system
 
 # System Components Diagram
 ![Components Diagram - CP2](https://github.com/user-attachments/assets/e257238c-b764-4b84-9cf7-280e60dce342)
+
+# System Architecture Overview
+
+This diagram represents the architecture of a web system composed of a **frontend**, **backend**, **file system**, **database**, and interaction with **external components** (OpenAI). Below is a detailed description of its main components:
+
+## **1. Frontend (React)**
+The frontend is developed using **React** and is responsible for handling the user interface. It includes various sections and components:
+
+- **Router**: Manages navigation and routing within the application.
+- **Admin**:
+  - **Simulations Manager**: Manages simulations.
+  - **Datasets Manager**: Handles dataset management.
+  - **Roles Manager**: Manages user roles.
+- **Auth**:
+  - **Log In**: Interface for user authentication.
+  - **Sign In**: Interface for new user registration.
+- **Chats**: Handles chat interactions within the system.
+- **Reports System**: Generates and displays reports.
+- **Alerts System**: Manages alerts and notifications.
+- **Profile**: Manages user profile details.
+- **Services**: Facilitates communication between internal frontend components.
+
+## **2. Backend (FastAPI)**
+The backend is built using **FastAPI** and is responsible for data processing, authentication, and request handling:
+
+- **Router**: Handles incoming requests and routes them to the appropriate controllers.
+- **Admin**:
+  - **Simulations Manager**: Manages simulations at the backend level.
+  - **Datasets Manager**: Handles dataset operations.
+  - **Roles Manager**: Manages user roles.
+- **Auth**:
+  - **Log In**: Endpoint for user authentication.
+  - **Sign In**: Handles user registration.
+- **Chats**: Service for managing chat interactions.
+- **Reports System**: Handles report generation and storage.
+- **Alerts System**: Manages notifications and alerts.
+- **Profile**: Handles user profile management.
+- **Utils**: Auxiliary functions and utilities.
+- **Support Resources**: Backend support resources.
+- **Files System**: Interacts with the file storage system.
+- **LLM**: Interface for communication with language models (such as OpenAI).
+
+## **3. File System**
+The backend interacts with a file storage system that manages different types of data formats, including:
+
+- **Excel (.xlsx)**
+- **CSV (.csv)**
+- **SQLite (.sqlite)**
+
+These files can be processed and used within the system.
+
+## **4. Database (MySQL)**
+The **MySQL** database stores structured system data. It communicates with the backend via **LangChain**, indicating that natural language processing (NLP) might be applied to stored data.
+
+## **5. External Component: OpenAI**
+The system interacts with **OpenAI**, meaning that the backend sends requests and receives responses from OpenAI’s API, likely for AI-based text generation or natural language processing.
+
+## **6. Communication Flow**
+The diagram illustrates different types of communication:
+
+- **Request/Response** (black arrows): Communication between the user, frontend, backend, and OpenAI.
+- **Inter Process Communication (IPC)** (yellow arrows): Communication between the backend and the database/file system.
+- **References** (gray lines): Indicate relationships between internal components.
+
+## **Summary**
+This system is a **web application** with a **React frontend**, a **FastAPI backend**, data storage in **MySQL**, and a **file system** for managing structured data. Additionally, it integrates **OpenAI** to provide AI-powered functionalities, likely leveraging **LLMs (Large Language Models)**.
+
