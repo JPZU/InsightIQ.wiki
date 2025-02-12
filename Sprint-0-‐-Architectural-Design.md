@@ -116,4 +116,4 @@ Allows users to create personalized alerts based on their data within the system
 
 
 # System Components Diagram
-![image](https://github.com/user-attachments/assets/0e7f81de-0e85-42e4-b4bc-f8a658e0350f)
+![Components Diagram - CP2](https://github.com/user-attachments/assets/e257238c-b764-4b84-9cf7-280e60dce342)
