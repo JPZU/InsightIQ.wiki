@@ -35,8 +35,10 @@ The system is designed primarily for academic and research purposes rather than 
 8. The application should provide multilingual support, automatically adjusting between English and Spanish based on the user’s browser settings to enhance usability.
 9. The platform should provide an intuitive and user-friendly interface, ensuring ease of navigation and accessibility to improve user experience.
 10. The system should provide real-time visual feedback, such as a loading indicator, within 1 second of receiving user input to enhance usability.
+# Domain Descriptions
 
-# Domain Modeling
+
+# Domain Diagram
 ![image](https://github.com/user-attachments/assets/c7c2c269-3e58-4d8b-8c33-837ad696e5ec)
 
 # Component Descriptions
