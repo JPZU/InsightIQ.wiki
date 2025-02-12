@@ -37,7 +37,7 @@ The system is designed primarily for academic and research purposes rather than 
 10. The system should provide real-time visual feedback, such as a loading indicator, within 1 second of receiving user input to enhance usability.
 
 # Class Diagram
-![Class diagram](https://github.com/user-attachments/assets/3036e2e7-b932-4e63-92d0-1306ded845b5)
+![Diagrama en blanco (14)](https://github.com/user-attachments/assets/64c12378-2546-472b-8d78-2a423b4f04bc)
 
 # Class Diagram Explanation
 
