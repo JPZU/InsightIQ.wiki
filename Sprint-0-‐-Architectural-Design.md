@@ -37,13 +37,14 @@ The system is designed primarily for academic and research purposes rather than 
 10. The system should provide real-time visual feedback, such as a loading indicator, within 1 second of receiving user input to enhance usability.
 
 # Class Diagram
-![image](https://github.com/user-attachments/assets/c7c2c269-3e58-4d8b-8c33-837ad696e5ec)
+![Class diagram](https://github.com/user-attachments/assets/3036e2e7-b932-4e63-92d0-1306ded845b5)
 
 # Class Diagram Explanation
 
 ## 1. User
+
 ### Description:
-Represents system users who can interact with the chat, upload databases, and manage alerts.
+Represents system users who can interact with the chat, upload dataSet, and manage alerts.
 
 ### Methods:
 - `CRUD()` → Methods for **creating, reading, updating, and deleting** users.
@@ -85,8 +86,8 @@ Represents an additional visual resource, such as graphs or tables, generated al
 Represents a database uploaded by the user for analysis within the chat.
 
 ### Methods:
-- `CRUD()` → Methods for managing databases.
-- `uploadDatabase()` → Allows a user to upload a new database.
+- `CRUD()` → Methods for managing dataSet.
+- `uploadDataSet()` → Allows a user to upload a new dataSet.
 
 ## 7. Alert
 ### Description:
