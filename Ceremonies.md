@@ -96,6 +96,7 @@ In this weekly meeting, we reviewed progress, clarified expectations, and discus
 - **Date:** 10/02/2025
 - **Type:** Planning
 - **Evidence:**
+- https://www.youtube.com/watch?v=v05etLi75F0&ab_channel=SantiagoRuiz
 ![meeting-product-owner](https://github.com/user-attachments/assets/c246f34b-223d-4695-ad9a-55a77ff4626d)
 
 ### Overview
