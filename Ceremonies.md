@@ -151,6 +151,7 @@ The product owner provided guidance on the non-functional requirements, emphasiz
 - **Type:** Retrospective & Planning
 - **Evidence:**
 ![p2-week1sprint1](https://github.com/user-attachments/assets/7ccd26a1-33a8-400a-be1b-ec9038bc1d6b)
+After presenting our delivery, we held a retrospective meeting with the product owner to review progress and identify areas for improvement. Here are the key points discussed:
 ### Key Points
 
 #### 1. Alert Creation via LLM:
