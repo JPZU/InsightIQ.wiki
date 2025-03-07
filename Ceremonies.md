@@ -144,3 +144,20 @@ The product owner provided guidance on the non-functional requirements, emphasiz
 #### 4. Mockups Review:
 - Evaluated existing mockups and pinpointed required changes.
 - Added new elements to improve the mockups.
+
+# Sprint 1
+## Weekly 1 - Product Owner
+- **Date:** 17/02/2025
+- **Type:** Retrospective & Planning
+- **Evidence:**
+![p2-week1sprint1](https://github.com/user-attachments/assets/7ccd26a1-33a8-400a-be1b-ec9038bc1d6b)
+### Key Points
+
+#### 1. Alert Creation via LLM:
+- Instead of using a form, alerts should be created through the LLM (Large Language Model) to streamline the process.
+
+#### 2. Backlog Reorganization:
+- The "To Do" section should be renamed and restructured into Product Backlog and Sprint Backlog for better clarity and organization.
+
+#### 3. Limit on User Stories in Progress:
+- A maximum limit should be set for the number of user stories in progress to avoid bottlenecks and ensure focus.
