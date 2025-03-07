@@ -162,3 +162,14 @@ After presenting our delivery, we held a retrospective meeting with the product 
 
 #### 3. Limit on User Stories in Progress:
 - A maximum limit should be set for the number of user stories in progress to avoid bottlenecks and ensure focus.
+
+## Weekly 1 - Team
+- **Date:** 19/02/2025
+- **Type:** Retrospective & Planning
+- **Evidence:**
+![week1-team1](https://github.com/user-attachments/assets/24898ab8-8fc2-4cc9-ba86-36a95aca4296)
+After the retrospective, we held a meeting to review Sprint 1 requirements and clarify doubts about the project documentation.
+### Key Points
+
+#### 1. Sprint 1 Requirements:
+- Reviewed deliverables and tasks for Sprint 1.
