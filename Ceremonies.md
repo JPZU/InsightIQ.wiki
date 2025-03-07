@@ -186,3 +186,19 @@ We presented the progress made so far. Here’s a summary of what was demonstrat
 - Chat Functionality: The chat now supports asking questions using custom data (our own dataset), marking a significant milestone in integrating the LLM with structured data.
 - Dashboard Development: A functional dashboard was showcased, which includes basic analytics for the custom data. This provides initial insights and visualizations of the data.
 
+## Weekly 2 - Team
+- **Date:** 26/02/2025
+- **Type:** Planning
+In the team meeting, we discussed the new proposed structure for the project, which includes significant changes to improve organization and scalability. Here’s a summary of the key points:
+### Key Points
+
+#### 1. Backend Restructuring:
+- The backend will now be split into services to enhance modularity, maintainability, and scalability.
+- Each service will handle a specific functionality, making the system more robust and easier to manage.
+
+#### 2. Frontend with Vue.js:
+- We reviewed how Vue.js works and its role in the project.
+- The team discussed best practices for integrating Vue.js with the restructured backend services.
+
+
+
