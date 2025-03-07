@@ -173,3 +173,16 @@ After the retrospective, we held a meeting to review Sprint 1 requirements and c
 
 #### 1. Sprint 1 Requirements:
 - Reviewed deliverables and tasks for Sprint 1.
+
+## Weekly 2 - Product Owner
+- **Date:** 24/02/2025
+- **Type:** Planning
+- **Evidence:**
+![week2-product-ow](https://github.com/user-attachments/assets/52b684e1-bd07-4480-8cf4-8fdcec9dd6c5)
+We presented the progress made so far. Here’s a summary of what was demonstrated and discussed:
+### Key Points
+
+#### 1. Key Advancements:
+- Chat Functionality: The chat now supports asking questions using custom data (our own dataset), marking a significant milestone in integrating the LLM with structured data.
+- Dashboard Development: A functional dashboard was showcased, which includes basic analytics for the custom data. This provides initial insights and visualizations of the data.
+
