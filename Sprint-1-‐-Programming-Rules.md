@@ -18,6 +18,12 @@ The Cloudflare Web Application Firewall (WAF) helps protect against Prompt Injec
 
 Additionally, Cloudflare WAF helps prevent System Prompt Leakage by detecting and blocking unauthorized API requests attempting to extract system instructions or prompt engineering techniques that could compromise security. By integrating machine learning-based anomaly detection, Cloudflare ensures real-time response to evolving threats.
 
+2. **Nightfall AI – Mitigating Sensitive Information Disclosure & Inadequate Output Handling:** 
+
+Nightfall AI is a Data Loss Prevention (DLP) tool that specializes in preventing Sensitive Information Disclosure within LLM-generated responses. Since LLMs may inadvertently expose confidential data (such as credentials, PII, or business secrets), Nightfall AI automatically scans and redacts sensitive data before it reaches end users.
+
+Moreover, Nightfall AI also addresses Inadequate Output Handling by ensuring AI-generated responses do not contain offensive, unethical, or unsafe content. Its automated content moderation detects anomalies in text output, blocking inappropriate or harmful responses before they are delivered to users.
+
 # Branching Strategy
 
 ## Feature Branch Workflow
