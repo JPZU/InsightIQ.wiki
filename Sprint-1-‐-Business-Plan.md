@@ -173,7 +173,7 @@ Cost: The platform may be expensive for SMEs, limiting its adoption in smaller o
 - Identificación clara de recursos necesarios
 - ¿Se justifica adecuadamente cada recurso
 
-## Risks and contingencies
+# Risks and contingencies
 When integrating a Large Language Model (LLM) into a system, various challenges and obstacles may arise. Addressing these challenges early on is crucial to avoid undesired responses and ensure reliability. Given that LLMs are often perceived as "black boxes" due to their complex and non-transparent decision-making processes, it is essential to analyze its risks and take action accordingly.
 ## Risk analysis
 There are various risks associated with working with an LLM.
