@@ -217,7 +217,6 @@ The proposed schedule is realistic and detailed, as it divides the project into 
 - **Justification:** AWS provides a scalable and widely adopted cloud infrastructure for hosting applications, managing databases, and executing MLOps pipelines.
 
 #### OpenAI API
-- **Estimated Budget:** $500 - $1000 per month (depending on usage).
 - **Justification:** OpenAI API is a critical component for natural language processing and response generation, aligning with the project's core functionalities.
 
 #### Software Licenses
