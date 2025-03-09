@@ -159,19 +159,80 @@ Cost: The platform may be expensive for SMEs, limiting its adoption in smaller o
 - Comprensión del ciclo de vida del producto/servicio
 - ¿Se proponen estrategias para cada etapa del ciclo de vida?
 
-# Implementación
+# Implementation
 
-## Cronograma
-- Realismo y detalle del cronograma
-- ¿Se identifican hitos clave y se asignan plazos realistas?
+## Project Timeline
 
-## Hitos clave
-- Importancia y coherencia de los hitos clave
-- ¿Son medibles y alcanzables?
+The product is designed as an application that facilitates data analytics through artificial intelligence. The initial development consists of three sprints, focusing on a specific segment of the product. However, to create a full version with additional user-requested features, two additional sprints have been planned, bringing the total to five sprints.
 
-## Recursos necesarios
-- Identificación clara de recursos necesarios
-- ¿Se justifica adecuadamente cada recurso
+Below is the proposed schedule:
+
+| Sprint | Tasks | Date |
+|--------|------------------------------------------------|----------------|
+| 1 | Natural language question formulation, efficient response times, response enhancement with tables and graphs, synthetic data generation, dataset management, and dashboard visualization. | Feb 12 - Mar 12 |
+| 2 | Conversation history, bilingual support, export of supplementary resources, user authentication and registration, user experience improvements. | Mar 12 - Apr 23 |
+| 3 | Handling limitations of language models (LLM), response satisfaction rating, alert management, role management, report generation. | Apr 24 - May 21 |
+| **— End of the first phase of the project. —** |
+| 4 | Automation of alerts and reports, MLOps pipeline implementation, email and notification app integration. | May 22 - Jun 24 |
+| 5 | Production deployment, creation of customizable templates for users, question-and-answer (Q&A) system. | Jun 25 - Jul 23 |
+
+Each sprint is built around user stories, which include a component called story points. This component helps define the difficulty of each task in terms of time and expertise required. It ensures realistic project structuring and allows for identifying key details for each phase.
+
+## Timeline Analysis
+
+### Realism and Detail
+The proposed schedule is realistic and detailed, as it divides the project into manageable sprints with specific tasks and deadlines. Each sprint has a reasonable duration (4-5 weeks), and the tasks are well-prioritized, allowing for progressive and measurable progress.
+
+### Key Milestones
+
+#### MVP Completion (Sprint 3)
+- **Importance:** This milestone marks the completion of the Minimum Viable Product (MVP), including basic functionalities such as natural language interaction, data visualization, and user management.
+- **Measurable:** It is measurable through the delivery of all planned functionalities within the first three sprints.
+- **Achievable:** Given the detailed planning and resource allocation, this milestone is attainable within the established timeframe.
+
+#### Automation & Deployment (Sprint 5)
+- **Importance:** This milestone represents the completion of the full product, including process automation and production deployment.
+- **Measurable:** It can be measured by delivering the final functionalities and launching the application.
+- **Achievable:** With the assigned resources and time, this milestone is realistic and feasible.
+
+## Required Resources
+
+### Human Resources
+
+#### Backend Developers (2)
+- **Responsibilities:** Implement server-side logic using FastAPI, integrate with MySQL databases and OpenAI APIs.
+- **Justification:** Backend developers with Python expertise and FastAPI framework experience are essential for building a robust and scalable backend.
+
+#### Frontend Developers (2)
+- **Responsibilities:** Develop the user interface using Vue.js, integrate with the backend, and create interactive dashboards.
+- **Justification:** Vue.js is a widely used and efficient technology for building dynamic and responsive user interfaces.
+
+#### AI/ML Specialist (1)
+- **Responsibilities:** Configure and optimize language models (LLM) using LangChain, integrate with OpenAI, and manage synthetic data.
+- **Justification:** AI is a core component of the project, requiring an expert to ensure optimal performance.
+
+#### DevOps Engineer (1)
+- **Responsibilities:** Configure AWS infrastructure, implement MLOps pipelines, and manage production deployment.
+- **Justification:** AWS provides a scalable and reliable platform for hosting applications, and a DevOps expert is essential for an efficient deployment process.
+
+### Infrastructure and Services
+
+#### AWS (IaaS)
+- **Justification:** AWS provides a scalable and widely adopted cloud infrastructure for hosting applications, managing databases, and executing MLOps pipelines.
+
+#### OpenAI API
+- **Estimated Budget:** $500 - $1000 per month (depending on usage).
+- **Justification:** OpenAI API is a critical component for natural language processing and response generation, aligning with the project's core functionalities.
+
+#### Software Licenses
+- **Justification:** Development tools (e.g., PyCharm, Visual Studio Code) and project management software (e.g., Jira) are necessary for efficient collaboration and development.
+
+#### MySQL Database
+- **Justification:** MySQL is a widely used and reliable relational database for managing structured data efficiently.
+
+#### Monitoring & Alert Tools
+- **Justification:** Tools like AWS CloudWatch or Datadog are necessary for monitoring application performance and managing alerts to ensure stability and uptime.
+
 
 # Risks and contingencies
 When integrating a Large Language Model (LLM) into a system, various challenges and obstacles may arise. Addressing these challenges early on is crucial to avoid undesired responses and ensure reliability. Given that LLMs are often perceived as "black boxes" due to their complex and non-transparent decision-making processes, it is essential to analyze its risks and take action accordingly.
