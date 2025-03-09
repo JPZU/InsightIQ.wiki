@@ -173,16 +173,42 @@ Cost: The platform may be expensive for SMEs, limiting its adoption in smaller o
 - Identificación clara de recursos necesarios
 - ¿Se justifica adecuadamente cada recurso
 
-## Riesgos y contingencias
+## Risks and contingencies
+When integrating a Large Language Model (LLM) into a system, various challenges and obstacles may arise. Addressing these challenges early on is crucial to avoid undesired responses and ensure reliability. Given that LLMs are often perceived as "black boxes" due to their complex and non-transparent decision-making processes, it is essential to analyze its risks and take action accordingly.
+## Risk analysis
+There are various risks associated with working with an LLM.
+1. Hallucinations: LLMs have the potential to generate false or misleading information while maintaining a high degree of coherence and grammatical accuracy. These outputs may include incorrect statistics, fictitious sources, or made-up facts, all of which minimizes its credibility. This problem is very common, present in all kinds of conversations.
 
-## Análisis de riesgos
-- Identificación exhaustiva de posibles riesgos
-- ¿Se evalúa la probabilidad e impacto de cada riesgo?
+2. Bias: AI models are inherently biased due to the data they were trained on and the environments in which they are developed. Since LLMs learn from vast datasets, biases in these datasets, whether cultural, political, or social, can influence the outputs, potentially leading to discriminatory results. This bias is hard to mitigate, since it’s a problem that would need to be erradicated from the root. In the context of this project, it’s not as concerning since we’re not dealing directly with people or communities, but rather enterprise data.
 
-## Estrategias de contingencia
-- Pertinencia y efectividad de las estrategias propuestas
-- ¿Se muestran planes de acción concretos para mitigar los riesgos identificados?
+3. Language Barrier: The quality and accuracy of an LLM's output are heavily influenced by the language of the input prompt. LLMs operate based on probabilistic language generation, so their knowledge is very dependent on the language of the conversation. Differences in phrasing, ambiguity, or language-specific limitations can impact the precision of the responses. This language barrier is one of the most impactful risks in this project, since the enterprise datasets or prompts could be in any language, posing a concern in terms of the results it could generate.
 
+4. Parameter Sensitivity: The behavior and output of an LLM can vary significantly depending on the parameters used, such as temperature settings, token limits, or prompt engineering techniques. Inappropiate configurations can lead to inconsistent or unhelpful results. This sensitivity is not too big of a concern due to the nature of this project, since the data the LLM can generate is harnessed by a very strict structure, and is not as free and unpredictable as a plain text.
+
+5. Generation of Inappropiate content: There is a risk that the LLM could produce content that is offensive, discriminatory, or inappropriate for a certain public. Measures must be taken to address ethical concerns. In the context of this project, this is not as concerning since the data that is fed to and asked from the LLM is very specific to the enterprise dataset, without taking into account sensitive political or cultural issues ongoing in the world.
+
+6. Exposure to sensitive or confidential data: This project involves passing enterprise datasets to the LLM, some of which may contain sensitive or classified information. This results in serious privacy and security risks. This risk is one of the most important in this list, since the application feeds the LLM data from the companies that use our service.
+
+7. Job displacement: The adoption of LLMs in data analysis, data generation, and decision-making processes may lead to conflicts in workforce dynamics. While automation can enhance efficiency, it may also reduce the demand for certain roles, raising ethical and economic considerations regarding employee displacement. This is not a huge risk since our project is intended to be a tool the company team can use to enhance their performance.
+
+## Contingency strategies
+There are several strategies to address the risks stated above.
+
+**Addressing the First Five Risks**
+
+One of the most critical strategies for reducing issues such as hallucinations, bias, language dependence, parameter sensitivity, and generation of inappropiate data is the use of enterprise datasets and sample data. By providing the LLM with structured, relevant datasets, the model gains a more accurate representation of the data's structure, patterns, and expected outputs. This approach minimizes the probability of generating misleading information and enhances the reliability of its analytical and interpretative capabilities. Additionally, it allows the model to process prompts in multiple languages while maintaining a consistent understanding of the dataset’s inherent structure and relationships.
+
+Another crucial strategy involves optimizing the LLM’s response generation by tuning its parameters. Specifically, a moderate temperature setting is employed to balance creativity and accuracy, reducing the risk of hallucinations while still allowing meaningful insights. Moreover, prompt engineering plays a crucial role in guiding the model’s outputs. Prompts are meticulously written to adhere to standards and ensure structured responses that align with the project goals.
+
+Lastly, to avoid potential errors in synthetic data generation, requests are segmented into batches, sending one at a time, rather than prompting the model to generate large datasets in one single request. This approach helps maintain data integrity and reduces the risk of inconsistencies or differences from expected patterns.
+
+**Addressing the Risk of Sensitive Data Exposure**
+
+To guarantee data privacy, the project uses an API key to securely connect to OpenAI’s services. OpenAI explicitly states that data transmitted via their API is treated with strict confidentiality and is not used to train their models. As a result, enterprise data processed within this project remains within the company’s work environment, ensuring compliance with data protection policies and minimizing the risk of data exposure.
+
+**Addressing the Risk of Job Displacement**
+
+It is important to emphasize that this project is not intended to replace existing roles within an organization. It is designed to act as a tool that enhances team performance. The LLM functions as an analytical assistant, supporting decision-making and improving efficiency without fully automating tasks traditionally performed by human employees. The goal of this project is to use this application as a complementary resource rather than a substitute for human workforce.
 
 
 
