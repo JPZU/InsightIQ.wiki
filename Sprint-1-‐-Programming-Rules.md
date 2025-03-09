@@ -24,6 +24,20 @@ Nightfall AI is a Data Loss Prevention (DLP) tool that specializes in preventing
 
 Moreover, Nightfall AI also addresses Inadequate Output Handling by ensuring AI-generated responses do not contain offensive, unethical, or unsafe content. Its automated content moderation detects anomalies in text output, blocking inappropriate or harmful responses before they are delivered to users.
 
+3. **Cloudflare API Gateway – Mitigating Data and Model Poisoning:** 
+
+Cloudflare API Gateway enhances API security by automatically discovering endpoints and filtering traffic using machine learning and heuristics. It blocks OWASP's top API vulnerabilities, including unauthorized access, data leaks, and DDoS attacks. With mutual TLS authentication and JWT validation, it ensures only legitimate clients interact with the system. Additionally, it enforces strict adherence to OpenAPI schemas, preventing malformed requests and anomalous traffic. By detecting abuse patterns and monitoring responses for sensitive data exposure, Cloudflare API Gateway effectively mitigates Data and Model Poisoning, ensuring data integrity and safeguarding against malicious manipulation.
+
+4. **Google Perspective API – Mitigating Inadequate Output Handling:** 
+
+Google's Perspective API, developed by Jigsaw (a subsidiary of Google), is designed to analyze and filter harmful or toxic content in text. It helps prevent models from generating offensive, inappropriate, or biased responses by scoring text based on toxicity levels. This allows developers to implement content moderation filters in real-time, reducing the risk of harmful or misleading outputs.
+
+5. **Imperva API Security – Comprehensive API Protection:**
+
+Imperva API Security provides an automated positive security model that detects vulnerabilities in applications and protects them from exploitation. By leveraging predefined security rules tailored to APIs, Imperva ensures comprehensive coverage against the OWASP API Top 10 vulnerabilities, preventing threats such as Injection attacks, Broken Authentication, Excessive Data Exposure, and Improper Asset Management.
+
+Beyond OWASP’s API Top 10, Imperva extends its security capabilities with advanced bot protection, DDoS mitigation with a 3-second SLA, cloud-based WAF to block application-layer attacks, and credential stuffing prevention. These additional layers of security help safeguard APIs from automated threats, malicious traffic, and unauthorized access attempts, making Imperva API Security a robust and cost-effective solution for securing AI-driven applications.
+
 # Branching Strategy
 
 ## Feature Branch Workflow
