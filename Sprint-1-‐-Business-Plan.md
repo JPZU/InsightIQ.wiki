@@ -71,7 +71,7 @@ Large enterprises typically handle vast amounts of structured and unstructured d
 2. **Small and Medium Enterprises (SMEs):**
 SMEs typically have fewer resources and require cost-effective solutions that can automate data management tasks and provide quick insights without the need for extensive technical expertise. Key characteristics of this segment include:
 
-*Limited Resources: SMEs often operate with smaller budgets and fewer IT staff, making affordability and ease of use critical factors.
+* Limited Resources: SMEs often operate with smaller budgets and fewer IT staff, making affordability and ease of use critical factors.
 * Data Accessibility: They need tools that allow non-technical users to access and analyze data without requiring specialized training.
 * Automation: SMEs benefit significantly from automation, as it reduces the time and effort spent on manual data processing tasks.
 *Flexibility: Solutions must be adaptable to the specific needs of SMEs, which may vary widely across industries.
@@ -101,7 +101,7 @@ Non-technical stakeholders, such as employees or managers, need to access data i
 2. Technical/System Administrators
 Technical/system administrators, such as IT staff or data engineers, play a critical role in the successful implementation and maintenance of data management systems. These users possess the technical expertise required to manage complex data infrastructures, ensure data quality, and configure systems to meet organizational needs. They are responsible for tasks such as data integration, system customization, and ensuring that the platform operates smoothly for end-users.
 
-**Technical Expertise:** Administrators have a deep understanding of database management, data integration, and system configuration. They are skilled in handling data systems and ensuring that data flows seamlessly across platforms.
+* **Technical Expertise:** Administrators have a deep understanding of database management, data integration, and system configuration. They are skilled in handling data systems and ensuring that data flows seamlessly across platforms.
 
 **Needs:** Robust tools for data integration, quality management, system configuration, and customization.
 
@@ -109,39 +109,36 @@ Technical/system administrators, such as IT staff or data engineers, play a crit
 1. Claire GPT (Informatica):
 Claire GPT is a data management copilot developed by Informatica, built on advanced AI and integrated with GPT (Generative Pre-trained Transformer) technology. It is designed to automate complex data management workflows and provide personalized assistance to users.
 
-GPT, desarrollado por OpenAI, es un modelo de lenguaje capaz de generar contenido que suene natural, comprender el contexto y realizar análisis avanzados. La combinación de estas capacidades con el rico conjunto de funciones de CLAIRE crea una herramienta de gestión de datos única.
-Strong in automation and personalized assistance but may lack flexibility and affordability.
-
-Strengths:
+**Strengths:**
 * Natural Language Interface: Claire GPT offers a natural language-based chat interface, making it easy for non-technical users to interact with data.
 * Automation: It automates complex data management workflows, reducing the need for manual intervention.
 * Personalized Assistance: Claire GPT provides personalized assistance, helping users navigate data management tasks more efficiently.
 
-Weaknesses:
+**Weaknesses:**
 * Customization: Claire GPT may require significant customization to meet the specific needs of different industries, which can be time-consuming and costly.
 * Cost: The solution may be expensive for small and medium enterprises (SMEs), limiting its accessibility.
 
 2. CustomGPT.ai
 CustomGPT.ai is a no-code platform based on ChatGPT-4, designed to create custom AI agents tailored to specific business needs. It allows users to upload documents and knowledge bases to create intelligent assistants that can handle support and research questions.
 
-Strengths:
+**Strengths:**
 * No-Code Platform: CustomGPT.ai is easy to use and does not require coding skills, making it accessible to non-technical users.
 * Seamless Data Ingestion: It supports over 1400 file formats and integrates with various platforms, including Google Drive, Wix, and Shopify.
 * Flexible Deployment: CustomGPT.ai can be deployed across multiple environments, including mobile, desktop, and cloud.
 
-Weaknesses:
+**Weaknesses:**
 * Limited Reporting: CustomGPT.ai has limited capabilities in generating periodic reports and sending notifications, which are crucial for real-time data management.
 * Advanced Features: The platform may lack advanced features required by large enterprises or data-intensive industries.
 
 3. Watsonx:
 Watsonx is IBM's comprehensive AI platform designed for enterprise applications. It offers tools for building, training, and deploying custom large language models (LLMs), ensuring data privacy and security.
 
-Strengths:
+**Strengths:**
 * Enterprise-Grade Security: Watsonx ensures data privacy and security, making it suitable for highly regulated industries.
 * Custom LLMs: It allows businesses to fine-tune models using proprietary data, providing tailored solutions for specific needs.
 * Advanced Analytics: Watsonx offers advanced analytics capabilities, including real-time data processing and retrieval-augmented generation (RAG).
 
-Weaknesses:
+**Weaknesses:**
 * Complexity: Watsonx may be complex to implement and require significant technical expertise, making it less accessible for non-technical users.
 Cost: The platform may be expensive for SMEs, limiting its adoption in smaller organizations.
 
