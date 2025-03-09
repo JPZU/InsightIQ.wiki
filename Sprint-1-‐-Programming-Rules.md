@@ -4,9 +4,11 @@
 
 # Security and Vulnerability Analysis Tools
 According to the OWASP Top 10 vulnerabilities for Large Language Models (LLM), the five most critical security risks that could compromise data integrity in our project are:
-- **Prompt Injection** – Manipulation of input prompts to alter the model’s behavior.
-- **Sensitive Information Disclosure** – Unintentional exposure of confidential data in LLM responses.
-- **Data and Model Poisoning** – Malicious modification of training data to influence the model’s outputs.
+- **Prompt Injection:** Manipulation of input prompts to alter the model’s behavior.
+- **Sensitive Information Disclosure:** Unintentional exposure of confidential data in LLM responses.
+- **Data and Model Poisoning:** Malicious modification of training data to influence the model’s outputs.
+- **Inadequate Output Handling:** Generation of responses that may be offensive, inaccurate, or insecure.
+- **System Prompt Leakage:** Exposure of internal system prompts, making them vulnerable to exploitation.
 
 # Branching Strategy
 
