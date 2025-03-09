@@ -10,10 +10,7 @@ According to the OWASP Top 10 vulnerabilities for Large Language Models (LLM), t
 - **Inadequate Output Handling:** Generation of responses that may be offensive, inaccurate, or insecure.
 - **System Prompt Leakage:** Exposure of internal system prompts, making them vulnerable to exploitation.
 To mitigate these risks and enhance system security, we analyzed security tools that offer the best cost-effectiveness ratio and effectively address the identified vulnerabilities.
-1. Cloudflare WAF – Mitigating Prompt Injection & System Prompt Leakage
-
-The Cloudflare Web Application Firewall (WAF) helps protect against Prompt Injection attacks by filtering and analyzing incoming traffic for malicious payloads. Since Prompt Injection often involves adversarial inputs designed to manipulate LLM behavior, Cloudflare WAF’s adaptive filtering and rule-based detection can effectively block unauthorized input patterns before they reach the model.
-
+1. **Cloudflare WAF – Mitigating Prompt Injection & System Prompt Leakage:** The Cloudflare Web Application Firewall (WAF) helps protect against Prompt Injection attacks by filtering and analyzing incoming traffic for malicious payloads. Since Prompt Injection often involves adversarial inputs designed to manipulate LLM behavior, Cloudflare WAF’s adaptive filtering and rule-based detection can effectively block unauthorized input patterns before they reach the model.
 Additionally, Cloudflare WAF helps prevent System Prompt Leakage by detecting and blocking unauthorized API requests attempting to extract system instructions or prompt engineering techniques that could compromise security. By integrating machine learning-based anomaly detection, Cloudflare ensures real-time response to evolving threats.
 
 # Branching Strategy
