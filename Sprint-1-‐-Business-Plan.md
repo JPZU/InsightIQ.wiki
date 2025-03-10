@@ -154,6 +154,11 @@ Watsonx is IBM’s comprehensive AI platform designed for enterprise application
 ## Product or Service Description
 The Intelligent Agent for Tabular Data Management named InsightIQ is a software solution designed to optimize how organizations interact with and manage structured data. Built on advanced Large Language Models (LLMs), this intelligent agent enables users to query, analyze, and monitor structured data (e.g., inventory, sales, financial records) using natural language. The system integrates seamlessly with relational databases, providing a straightforward interface that bridges the gap between technical and non-technical users. The core features include:
 
+* Natural Language Query Interface: Users can ask questions in plain language (e.g., "What is the current stock level of Product X?") and receive accurate, real-time responses without needing technical expertise in query languages like SQL.
+* Data Integration and Synthetic Data Generation: The system integrates with existing relational databases and can generate synthetic data for testing and validation purposes.
+* Automated Reporting: The system generates periodic reports (e.g., daily, weekly) based on predefined criteria, reducing the time and effort required for manual report creation.
+* Real-Time Alerts: The agent monitors data for critical conditions (e.g., low inventory levels, unusual trends) and sends automated alerts to relevant stakeholders, enabling proactive decision-making.
+
 ## Propuesta de valor
 - Claridad en la propuesta de valor única
 - ¿Se muestra cómo el producto o servicio resuelve el problema del cliente?
