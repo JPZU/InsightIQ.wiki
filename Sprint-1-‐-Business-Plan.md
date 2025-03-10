@@ -98,7 +98,8 @@ Non-technical stakeholders, such as employees or managers, need to access data i
 
 **Needs:** Intuitive interfaces, NLP capabilities, and quick access to data insights without requiring technical expertise.
 
-### **Technical/System Administrators:** Technical/system administrators, such as IT staff or data engineers, play a critical role in the successful implementation and maintenance of data management systems. These users possess the technical expertise required to manage complex data infrastructures, ensure data quality, and configure systems to meet organizational needs. They are responsible for tasks such as data integration, system customization, and ensuring that the platform operates smoothly for end-users.
+### **Technical/System Administrators:**
+Technical/system administrators, such as IT staff or data engineers, play a critical role in the successful implementation and maintenance of data management systems. These users possess the technical expertise required to manage complex data infrastructures, ensure data quality, and configure systems to meet organizational needs. They are responsible for tasks such as data integration, system customization, and ensuring that the platform operates smoothly for end-users.
 
 * **Technical Expertise:** Administrators have a deep understanding of database management, data integration, and system configuration. They are skilled in handling data systems and ensuring that data flows seamlessly across platforms.
 
