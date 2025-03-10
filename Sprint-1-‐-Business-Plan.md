@@ -105,7 +105,7 @@ Non-technical stakeholders, such as employees or managers, need to access data i
 **Needs:** Robust tools for data integration, quality management, system configuration, and customization.
 
 ## Competitive Analysis
-1. Claire GPT (Informatica):
+###Claire GPT (Informatica):
 Claire GPT is a cutting-edge data management copilot developed by Informatica, a leader in enterprise cloud data management. Built on advanced AI and integrated with GPT (Generative Pre-trained Transformer) technology, Claire GPT is designed to automate complex data management workflows and provide personalized assistance to users. It leverages CLAIRE (Cognitive Learning for AI and Real-time Enterprise), Informatica’s proprietary AI engine, to deliver intelligent data management solutions.
 
 **Strengths:**
@@ -119,7 +119,7 @@ Claire GPT is a cutting-edge data management copilot developed by Informatica, a
 * The solution is geared toward large enterprises, and its pricing may be prohibitive for small and medium-sized enterprises (SMEs). The high cost of implementation and licensing could limit its accessibility for smaller organizations.
 * Claire GPT’s full potential is realized when used within Informatica’s ecosystem. Organizations that do not already use Informatica’s tools may face challenges integrating Claire GPT into their existing infrastructure.
 
-2. CustomGPT.ai
+### CustomGPT.ai
 CustomGPT.ai is a no-code platform based on ChatGPT-4, designed to create custom AI agents tailored to specific business needs. It allows users to upload documents, knowledge bases, and other data sources to build intelligent assistants that can handle support, research, and data-related queries. The platform is particularly popular among businesses looking to deploy AI chatbots without requiring extensive technical expertise.
 
 **Strengths:**
@@ -134,7 +134,7 @@ CustomGPT.ai is a no-code platform based on ChatGPT-4, designed to create custom
 * While the platform is user-friendly, it may lack advanced features required by large enterprises or data-intensive industries. For example, it may not support complex data analytics or integration with enterprise-grade data warehouses.
 * CustomGPT.ai is primarily designed for small to medium-sized businesses. As organizations grow and their data management needs become more complex, the platform may struggle to scale effectively.
 
-3. Watsonx:
+### Watsonx:
 Watsonx is IBM’s comprehensive AI platform designed for enterprise applications. It offers a suite of tools for building, training, and deploying custom large language models (LLMs), ensuring data privacy and security. Watsonx is particularly well-suited for organizations in highly regulated industries, such as finance, healthcare, and government, where data security and compliance are critical.
 
 **Strengths:**
