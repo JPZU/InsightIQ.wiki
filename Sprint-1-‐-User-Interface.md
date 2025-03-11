@@ -1,1 +1,2 @@
-si
+# Introduction
+This prototype represents the implementation of key user stories for the project, focusing on user interaction, data visualization, and dataset management. The goal is to provide an interactive and intuitive interface that allows users to ask questions in natural language, visualize data effectively, and manage datasets efficiently.
