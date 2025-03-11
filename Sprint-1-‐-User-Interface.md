@@ -16,3 +16,16 @@ This prototype is designed with a user-centered approach, focusing on usability,
 3. Processing the Question: The user enters a query in natural language, for example: "How many people survived?". Then, the system processes the query and translates it into an SQL statement. Finally, the query is executed on the database to extract relevant information.
 
 4. Displaying the Answer: The system returns a well-formatted response showing input, output and the query executed.
+
+## 2. Database Management Interface
+
+The Database Management Interface allows users to upload datasets (CSV or Excel files) and convert them into database tables, which can later be queried using natural language.
+
+1. Accessing the Feature: Click on File Manager in the left sidebar.
+
+2. Select the File to Upload: Click the Upload button and choose a CSV or Excel file from your computer.
+
+3. Assign a Table Name: After selecting the file, user will be prompted to enter a name for the table in the database, this name will be used to reference the dataset in future queries.
+
+Once the file is uploaded, the system will parse its contents and create a corresponding table in the database. After the process is complete, a confirmation message will appear.
+
