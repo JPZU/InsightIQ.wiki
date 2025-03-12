@@ -49,3 +49,25 @@ The Synthetic Data Handling feature allows users to generate synthetic datasets 
 
 Once the file is uploaded, the system will parse its contents and create a corresponding table in the database. After the process is complete, a confirmation message will appear.
 
+## 4. Data Visualization in Charts and Tables
+
+1. Access the Chat: Users can access the "Asking Questions in Natural Language" functionality in two ways:
+ - Via the sidebar: Clicking on the "Chat" option.
+ - From the homepage: Clicking on the "Natural Language Queries" card.
+
+2. Send a Categorical Query: The user must submit a query involving categorical or comparative data. Example query: "Show me the amount of women and men?"
+
+3. View Response: The system processes the request and retrieves the relevant data. The response includes both textual information and an option for data visualization. The user is presented with two options:
+ - Charts (default view)
+ - Table
+
+4. Select Visualization Format:
+ A. Viewing as a Chart:
+  - Click on the Charts tab.
+  - A dropdown menu appears, allowing the user to select a visualization type: Bar Chart or Pie Chart
+  - The system generates the selected chart and displays it alongside the textual response.
+ B. Viewing as a Table:
+  - Click on the Table tab.
+  - The system presents the data in a structured table format with proper labels and values.
+
+
