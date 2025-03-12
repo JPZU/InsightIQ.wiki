@@ -45,7 +45,7 @@ The Synthetic Data Handling feature allows users to generate synthetic datasets 
 
 5. Generate the Data: Click the Generate Data button. The system will retrieve the schema of the selected table and create synthetic data that adheres to it (correct column names and data types). If the requested number of rows exceeds the batch limit, data will be generated in multiple iterations.
 
-6. Review and Add Data to the Database: The generated synthetic data is displayed in a table format. Click Add Data to ‘table_name’ to insert the generated data into the database for further analysis.
+6. Review and Add Data to the Database: The generated synthetic data is displayed in a table format for review. In a future sprint, functionality will be added to allow users to click "Add Data to ‘table_name’" to insert the generated data into the database for further analysis.
 
 Once the file is uploaded, the system will parse its contents and create a corresponding table in the database. After the process is complete, a confirmation message will appear.
 
