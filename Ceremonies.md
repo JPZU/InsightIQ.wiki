@@ -205,8 +205,8 @@ In the team meeting, we discussed the new proposed structure for the project, wh
 - **Date:** 03/03/2025
 - **Type:** Planning
 - **Evidence:**
-![image](https://github.com/user-attachments/assets/0113b154-e78c-4dcb-9164-a38909cc4728)
 
+![image](https://github.com/user-attachments/assets/0113b154-e78c-4dcb-9164-a38909cc4728)
 We presented the latest progress on the project and received valuable feedback. Here’s a summary of what was discussed:
 ### Key Points
 
