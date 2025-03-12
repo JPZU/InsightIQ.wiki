@@ -62,11 +62,11 @@ Once the file is uploaded, the system will parse its contents and create a corre
  - Table
 
 4. Select Visualization Format:
- - Viewing as a Chart:
+Viewing as a Chart:
   - Click on the Charts tab.
   - A dropdown menu appears, allowing the user to select a visualization type: Bar Chart or Pie Chart
   - The system generates the selected chart and displays it alongside the textual response.
- - Viewing as a Table:
+Viewing as a Table:
   - Click on the Table tab.
   - The system presents the data in a structured table format with proper labels and values.
 
