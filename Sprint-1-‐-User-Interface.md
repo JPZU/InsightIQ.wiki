@@ -91,6 +91,8 @@ Once the file is uploaded, the system will parse its contents and create a corre
 2. View the Dataset Schema: 
 - The system loads the schema of the most recently uploaded dataset.
 - A table appears displaying the column names and their data types.
+![image](https://github.com/user-attachments/assets/6a896701-b701-4749-9720-95bb5d1656eb)
 
 3. View Descriptive Statistics and Charts:
 - Below the schema table, the user sees: Descriptive statistics for numerical columns (mean, standard deviation, count) and a bar chart representing the distribution of numerical values.
+![image](https://github.com/user-attachments/assets/7a9a06b0-c173-4a9d-9c5f-90c7da73ee81)
