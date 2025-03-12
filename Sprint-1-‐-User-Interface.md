@@ -10,10 +10,12 @@ This prototype is designed with a user-centered approach, focusing on usability,
 1. Accessing the Feature: Users can access the "Asking Questions in Natural Language" functionality in two ways:
  - Via the sidebar: Clicking on the "Chat" option.
  - From the homepage: Clicking on the "Natural Language Queries" card.
+![image](https://github.com/user-attachments/assets/a199a6e7-7ca4-4fc3-a52e-3a0e6f48584c)
 
 2. Querying the Data: Once on the query page, users can input questions related to a predefined dataset. By default, the system uses the Titanic dataset, which is loaded as a table in the database.
 
-3. Processing the Question: The user enters a query in natural language, for example: "How many people survived?". Then, the system processes the query and translates it into an SQL statement. Finally, the query is executed on the database to extract relevant information.
+3. Processing the Question: The user enters a query in natural language, for example: "Show me the amount of women and men". Then, the system processes the query and translates it into an SQL statement. Finally, the query is executed on the database to extract relevant information.
+![image](https://github.com/user-attachments/assets/14f943b1-be84-4ec2-a0c3-3eb5d1c15e41)
 
 4. Displaying the Answer: The system returns a well-formatted response showing input, output and the query executed.
 
