@@ -211,3 +211,16 @@ We presented the latest progress on the project and received valuable feedback. 
 #### 1. Key Advancements:
 - Synthetic Data Generation: Demonstrated advancements in generating synthetic data. The product owner recommended implementing a feature in a future sprint to allow the synthetic data to be added to the original CSV file used for its generation. This will help maintain data consistency and provide a more comprehensive dataset.
 - Graphing Functionality: Showcased progress on the graphing functionality, including visualizations and analytics based on the data.
+
+## Weekly 3 - Team
+- **Date:** 08/03/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/9d755fe4-6ea5-474f-a265-eef53c86d62c)
+In the team meeting, we focused on reviewing progress and planning the integration of all components. Here’s a summary of the discussion:
+### Key Points
+
+#### 1. Key Advancements:
+- Progress Review: We discussed the current state of development and the advancements made by each team member.
+- Integration Plan: First, push changes to the development branch. Then, perform merges of completed features into the merge branch. Finally, test the merged code to ensure functionality and identify any issues.
+
