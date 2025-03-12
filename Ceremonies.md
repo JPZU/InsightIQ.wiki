@@ -204,7 +204,6 @@ In the team meeting, we discussed the new proposed structure for the project, wh
 ## Weekly 3 - Product Owner
 - **Date:** 03/03/2025
 - **Type:** Planning
-- **Evidence:**
 We presented the latest progress on the project and received valuable feedback. Here’s a summary of what was discussed:
 ### Key Points
 
@@ -224,3 +223,18 @@ In the team meeting, we focused on reviewing progress and planning the integrati
 - Progress Review: We discussed the current state of development and the advancements made by each team member.
 - Integration Plan: First, push changes to the development branch. Then, perform merges of completed features into the merge branch. Finally, test the merged code to ensure functionality and identify any issues.
 
+
+## Weekly 3 - Product Owner
+- **Date:** 10/03/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/85c6fd49-5dc7-4640-aa77-99009ad34265)
+In the latest meeting with the product owner, we presented progress and discussed key technical and testing aspects. Here’s a summary based on the notes:
+### Key Points
+
+#### 1. Key Advancements:
+- Progress on Synthetic Data Generation: The synthetic data generation feature now displays the generated information in tables, improving readability and usability. Discussed data partitioning to avoid overloading the model, which could lead to inaccuracies or "hallucinations". The product owner suggested determining the optimal data size for processing (e.g., why 40 records?) and ensuring the model handles data efficiently.
+- Data Representation: Showcased the table-based representation of data, which provides a clear and structured view of data.
+- Testing Approach: Discussed how to orient tests to validate functionalities
+ - Acceptance Tests: These can be manual or automated and focus on verifying that features meet requirements.
+ - Unit Tests: Focused on the backend to ensure individual components work as expected.
