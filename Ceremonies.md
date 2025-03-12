@@ -224,7 +224,7 @@ In the team meeting, we focused on reviewing progress and planning the integrati
 - Integration Plan: First, push changes to the development branch. Then, perform merges of completed features into the merge branch. Finally, test the merged code to ensure functionality and identify any issues.
 
 
-## Weekly 3 - Product Owner
+## Weekly 4 - Product Owner
 - **Date:** 10/03/2025
 - **Type:** Planning
 - **Evidence:**
