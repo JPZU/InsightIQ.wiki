@@ -1,29 +1,126 @@
-# Resumen ejecutivo
+# **Executive Summary**  
 
-## Descripción del negocio
-- Claridad y concisión en la descripción del negocio
-- ¿Se comprende la propuesta de valor?
-- ¿Está claro el problema que resuelve el negocio?
+## **Business Description**  
+Our business focuses on providing **artificial intelligence solutions for the management and analysis of tabular data**, particularly for **small and medium enterprises (SMEs)** that lack dedicated data analytics teams due to budget or resource constraints.  
 
-## Equipo de gestión
-- Experiencia relevante del equipo
-- Coherencia y complementariedad de habilidades
+Our flagship product, **InsightIQ**, is an **intelligent agent powered by Large Language Models (LLMs)** that enables users to interact with databases through **natural language queries**, eliminating the need for technical expertise. Additionally, it automates **report generation and alert notifications**, allowing businesses to make **informed strategic decisions** efficiently.  
+ 
+InsightIQ simplifies data analytics for non-technical users by providing an intuitive AI-driven interface, eliminating the need for manual queries, and automating reports and alerts.  
 
-## Producto o Servicio
-- Innovación y diferenciación de los productos/servicios
-- ¿Están alineados con las necesidades del mercado objetivo?
+By leveraging AI, InsightIQ makes **data intelligence accessible** to businesses that lack analytics expertise, improving their **decision-making process and operational efficiency**.  
 
-## Mercado Objetivo
-- Identificación clara del mercado objetivo
-- ¿Se muestran datos demográficos o de segmentaión?
+Many SMEs fail to leverage their business data due to **lack of expertise, time, and costly analytics solutions**. InsightIQ democratizes **data-driven decision-making** by offering an easy-to-use platform for **real-time insights, reporting, and automation**.  
 
-## Competencia
-- Identificación de competidores principales
-- Análisis de fortalezas y debilidades comparativas
+## **Management Team**  
 
-## Objetivos a corto y largo plazo
-- Claridad y realismo de los objetivos establecidos
-- Coherencia entre los objetivos a corto y largo plazo
+Our team consists of **experienced students** with **complementary skill sets**, ensuring a well-rounded approach to AI-powered data management solutions.  
+
+- **Manuela Castaño Franco – Tester / Developer**  
+  *Ensures system reliability, detecting and resolving bugs before deployment.*  
+- **Sara Valentina Cortes Manrique – UX Designer / Developer**  
+  *Optimizes the user experience, making InsightIQ intuitive for non-technical users.*  
+- **Santiago Neusa Ruiz – Scrum Master / Developer**  
+  *Manages agile development, ensuring efficient project execution and collaboration.*  
+- **Jhonnathan Stiven Ocampo Diaz – Architect / Developer**  
+  *Designs the scalable architecture, ensuring robust and secure system performance.*  
+- **Juan Pablo Zuluaga Pelaez – Product Designer / Developer**  
+  *Aligns product features with market needs, focusing on usability and innovation.*  
+  
+Each team member brings **specific expertise** in software development, AI, UX, and project management, ensuring **high-quality, scalable, and user-friendly solutions**.  
+ 
+Our team blends **technical, analytical, and UX/UI expertise**, allowing for **seamless integration** of AI-driven insights into business workflows.  
+
+## **Product or Service**  
+
+**InsightIQ** is an **AI-powered data management platform** that enables businesses to analyze, monitor, and extract insights from structured data **without requiring technical expertise**.  
+
+### **Key Features:**  
+- **Natural Language Querying** – Users can ask business-related questions and receive real-time responses **without coding knowledge**.  
+- **Automated Reports** – Generates **customized reports** on-demand or on a scheduled basis.  
+- **Real-Time Alerts** – Automatically **notifies users of anomalies or key data updates**.  
+- **Data Visualization** – Provides **bar charts, standard deviations, and column-based analytics** to summarize numeric data.  
+- **Scalability & Integration** – Seamlessly connects with **relational databases**, allowing easy adoption for SMEs.  
+
+Unlike existing solutions, InsightIQ combines **LLM-powered AI, automation, and real-time analytics** into a user-friendly platform designed for **SMEs without technical expertise**.  
+ 
+SMEs **lack data science teams** and **manual reporting is time-consuming**. InsightIQ automates these processes, **making data-driven decisions accessible, fast, and cost-effective**.  
+
+## **Target Market**  
+
+### **Primary Audience:**  
+- **Small and Medium Enterprises (SMEs)** lacking data analytics teams.  
+- **Companies needing automated, cost-effective data solutions.**  
+- **Organizations with manual reporting processes looking to improve efficiency.**  
+
+### **Market Research Insights:**  
+- **60-73% of enterprise data is unused for analytics** (Forrester Research, 2016).  
+- **Poor data quality costs organizations $12.9M per year** (Gartner, 2021).  
+- **40% of employees spend 25%+ of their time on repetitive manual tasks** (Smartsheet, 2017).  
+ 
+InsightIQ addresses a **major market gap** by providing an AI-powered solution **tailored for SMEs** that cannot afford **data teams or complex analytics software**.  
+
+### **Demographic and Segmentation Data**  
+- **Industries:** Retail, finance, healthcare, manufacturing.  
+- **User Profiles:** Business managers, non-technical stakeholders, IT system administrators.  
+
+## **Competitive Analysis**  
+
+### **Competitors & Key Differentiators:**  
+
+#### **1. Claire GPT (Informatica)**  
+**Strengths:**  
+- AI-powered data management with **natural language** processing.  
+- Advanced **data governance and integration** features.
+
+**Weaknesses:**  
+- High **cost**, designed for **large enterprises**.  
+- Requires integration into **Informatica’s ecosystem**.  
+
+#### **2. CustomGPT.ai**  
+**Strengths:**  
+- **No-code AI assistant** that ingests custom documents for tailored responses.  
+- Focuses on **data privacy and security**. 
+ 
+**Weaknesses:**  
+- **No automated reporting or real-time alerts**.  
+- **Limited scalability for enterprise analytics**.  
+
+#### **3. IBM Watsonx**  
+**Strengths:**  
+- **Enterprise-grade AI** with strong **security** and **data compliance**.  
+- Customizable **AI models** for large corporations.
+ 
+**Weaknesses:**  
+- **Expensive and complex**, requiring **in-house AI expertise**.  
+- **High implementation costs**, making it inaccessible for SMEs.  
+
+### **Competitive Strengths of InsightIQ:**  
+- **Affordable and accessible AI analytics** for SMEs.  
+- **Automated reports and alerts** missing in **CustomGPT.ai**.  
+- **Simpler and more user-friendly** than **IBM Watsonx and Claire GPT**.  
+
+## **Short and Long-Term Objectives**  
+
+### **Short-Term Objectives (0-12 months):**  
+- **Launch MVP** and conduct pilot programs with SMEs.  
+- **Refine AI accuracy** based on real-user feedback.  
+- **Develop integrations** with common business tools.  
+- **Expand marketing efforts** to increase brand awareness.  
+
+### **Long-Term Objectives (1-5 years):**  
+- **Scale InsightIQ** into new industries (finance, healthcare, logistics).  
+- **Enhance AI capabilities**, integrating **predictive analytics** and **machine learning models**.  
+- **Develop industry-specific AI solutions** (e.g., financial risk modeling, retail inventory tracking).  
+- **Expand internationally**, targeting SMEs in **Latin America and North America**.  
+
+## **Conclusion**  
+
+**InsightIQ** is an **AI-driven data analytics platform** that empowers SMEs to leverage their data **without technical expertise**. By offering a **cost-effective**, **user-friendly**, and **automated** solution, InsightIQ eliminates **barriers to data-driven decision-making**.  
+
+### **Future Vision:**  
+To **redefine how businesses manage data**, making AI-powered insights **accessible, intuitive, and scalable**.  
+
+**"AI that feels like part of the team."**
 
 ---
 
@@ -89,9 +186,6 @@ Our values guide how we **design, develop, and implement** our solutions:
 **Simplicity** is demonstrated through **natural language queries**.  
 **Innovation** is materialized in **integrated artificial intelligence**.  
 **Efficiency** is achieved by **automating reports and alerts**.  
-
-## **"AI that feels like part of the team."**  
-This motto summarizes our vision: **an AI solution that seamlessly integrates into business operations, providing real decision-making support.**
 
 ---
 
