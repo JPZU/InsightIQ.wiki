@@ -75,5 +75,11 @@ Once the file is uploaded, the system will parse its contents and create a corre
 
 ## 5. Inventory Status Dashboard
 
+1. Accessing the Dashboard: On the left sidebar, the user locates and clicks on the "Dashboard" section.
 
-1. Accessing the Dashboard
+2. View the Dataset Schema: 
+- The system loads the schema of the most recently uploaded dataset.
+- A table appears displaying the column names and their data types.
+
+3. View Descriptive Statistics and Charts:
+- Below the schema table, the user sees: Descriptive statistics for numerical columns (mean, standard deviation, count) and a bar chart representing the distribution of numerical values.
