@@ -74,7 +74,7 @@ Once the file is uploaded, the system will parse its contents and create a corre
 2. A dropdown menu appears, allowing the user to select a visualization type:  
    - **Bar Chart**  
    - **Pie Chart**  
-![image](https://github.com/user-attachments/assets/766d020f-0518-4c98-a55b-0694a4ae49dc)
+![image](https://github.com/user-attachments/assets/253d0699-ecb7-4f39-bb44-05ed670bf173)
 ![image](https://github.com/user-attachments/assets/fc195258-196f-4218-bb16-ac8e15521bb6)
 
 3. The system generates the selected chart and displays it alongside the textual response.
