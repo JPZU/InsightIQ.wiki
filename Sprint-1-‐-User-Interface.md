@@ -29,3 +29,23 @@ The Database Management Interface allows users to upload datasets (CSV or Excel 
 
 Once the file is uploaded, the system will parse its contents and create a corresponding table in the database. After the process is complete, a confirmation message will appear.
 
+## 3. Synthetic Data Handling
+
+The Synthetic Data Handling feature allows users to generate synthetic datasets based on existing database tables. This is useful for testing the LLM’s analytical capabilities and contextual responses without using real data.
+
+1. Navigate to the Synthetic Data Section: the user can access to this functionality in two ways:
+ - Via the sidebar: Clicking on the "Synthetic Data" option.
+ - From the homepage: Clicking on the "Generate Synthetic Data" card.
+
+2. Select a Table from the Database: A dropdown menu will display the available tables in the database. The user must select the table for which they want to generate synthetic data.
+
+3. Specify the Number of Records: Enter the number of rows to be generated (e.g., 10). The system ensures the exact number of rows is created as requested.
+
+4. (Optional) Provide Additional Details: Users can input specific instructions on how they want the synthetic data to be generated.
+
+5. Generate the Data: Click the Generate Data button. The system will retrieve the schema of the selected table and create synthetic data that adheres to it (correct column names and data types). If the requested number of rows exceeds the batch limit, data will be generated in multiple iterations.
+
+6. Review and Add Data to the Database: The generated synthetic data is displayed in a table format. Click Add Data to ‘table_name’ to insert the generated data into the database for further analysis.
+
+Once the file is uploaded, the system will parse its contents and create a corresponding table in the database. After the process is complete, a confirmation message will appear.
+
