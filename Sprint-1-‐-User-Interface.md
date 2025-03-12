@@ -72,3 +72,8 @@ Once the file is uploaded, the system will parse its contents and create a corre
 ### Viewing as a Table:
 1. Click on the **Table** tab.
 2. The system presents the data in a structured table format with proper labels and values.
+
+## 5. Inventory Status Dashboard
+
+
+1. Accessing the Dashboard
