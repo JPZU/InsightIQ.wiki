@@ -201,4 +201,13 @@ In the team meeting, we discussed the new proposed structure for the project, wh
 - The team discussed best practices for integrating Vue.js with the restructured backend services.
 
 
+## Weekly 3 - Product Owner
+- **Date:** 03/03/2025
+- **Type:** Planning
+- **Evidence:**
+We presented the latest progress on the project and received valuable feedback. Here’s a summary of what was discussed:
+### Key Points
 
+#### 1. Key Advancements:
+- Synthetic Data Generation: Demonstrated advancements in generating synthetic data. The product owner recommended implementing a feature in a future sprint to allow the synthetic data to be added to the original CSV file used for its generation. This will help maintain data consistency and provide a more comprehensive dataset.
+- Graphing Functionality: Showcased progress on the graphing functionality, including visualizations and analytics based on the data.
