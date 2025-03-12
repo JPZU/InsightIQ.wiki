@@ -15,9 +15,9 @@ This prototype is designed with a user-centered approach, focusing on usability,
 2. Querying the Data: Once on the query page, users can input questions related to a predefined dataset. By default, the system uses the Titanic dataset, which is loaded as a table in the database.
 
 3. Processing the Question: The user enters a query in natural language, for example: "Show me the amount of women and men". Then, the system processes the query and translates it into an SQL statement. Finally, the query is executed on the database to extract relevant information.
-![image](https://github.com/user-attachments/assets/14f943b1-be84-4ec2-a0c3-3eb5d1c15e41)
 
 4. Displaying the Answer: The system returns a well-formatted response showing input, output and the query executed.
+![image](https://github.com/user-attachments/assets/14f943b1-be84-4ec2-a0c3-3eb5d1c15e41)
 
 ## 2. Database Management Interface
 
@@ -28,6 +28,8 @@ The Database Management Interface allows users to upload datasets (CSV or Excel 
 2. Select the File to Upload: Click the Upload button and choose a CSV or Excel file from your computer.
 
 3. Assign a Table Name: After selecting the file, user will be prompted to enter a name for the table in the database, this name will be used to reference the dataset in future queries.
+
+![image](https://github.com/user-attachments/assets/fe851fda-ba88-49a6-b1a8-11defbe664ba)
 
 Once the file is uploaded, the system will parse its contents and create a corresponding table in the database. After the process is complete, a confirmation message will appear.
 
@@ -41,6 +43,8 @@ The Synthetic Data Handling feature allows users to generate synthetic datasets 
 
 2. Select a Table from the Database: A dropdown menu will display the available tables in the database. The user must select the table for which they want to generate synthetic data.
 
+![image](https://github.com/user-attachments/assets/891f3dcf-9a7c-48e4-b0f9-94c25f67e20c)
+
 3. Specify the Number of Records: Enter the number of rows to be generated (e.g., 10). The system ensures the exact number of rows is created as requested.
 
 4. (Optional) Provide Additional Details: Users can input specific instructions on how they want the synthetic data to be generated.
@@ -48,6 +52,7 @@ The Synthetic Data Handling feature allows users to generate synthetic datasets 
 5. Generate the Data: Click the Generate Data button. The system will retrieve the schema of the selected table and create synthetic data that adheres to it (correct column names and data types). If the requested number of rows exceeds the batch limit, data will be generated in multiple iterations.
 
 6. Review and Add Data to the Database: The generated synthetic data is displayed in a table format for review. In a future sprint, functionality will be added to allow users to click "Add Data to ‘table_name’" to insert the generated data into the database for further analysis.
+![image](https://github.com/user-attachments/assets/6d06fb04-e53c-49d7-a3d8-18ea29e00917)
 
 Once the file is uploaded, the system will parse its contents and create a corresponding table in the database. After the process is complete, a confirmation message will appear.
 
