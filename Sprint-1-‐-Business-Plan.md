@@ -72,8 +72,6 @@ Our mission and vision reflect **InsightIQ’s** essence—**a platform that ena
 **Inspiration and long-term direction**  
 Our goal is to **positively impact the business ecosystem**, ensuring that **every company can make data-driven decisions quickly, accessibly, and effortlessly.**
 
----
-
 # **Company Values**
 
 Our values guide how we **design, develop, and implement** our solutions:
@@ -94,6 +92,8 @@ Our values guide how we **design, develop, and implement** our solutions:
 
 ## **"AI that feels like part of the team."**  
 This motto summarizes our vision: **an AI solution that seamlessly integrates into business operations, providing real decision-making support.**
+
+---
 
 # Market analysis
 
