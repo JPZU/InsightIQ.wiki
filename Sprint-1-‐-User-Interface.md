@@ -62,7 +62,7 @@ Once the file is uploaded, the system will parse its contents and create a corre
  - Via the sidebar: Clicking on the "Chat" option.
  - From the homepage: Clicking on the "Natural Language Queries" card.
 
-2. Send a Categorical Query: The user must submit a query involving categorical or comparative data. Example query: "Show me the amount of women and men?"
+2. Send a Categorical Query: The user must submit a query involving categorical or comparative data. Example query: "Show me the amount of women and men"
 
 3. View Response: The system processes the request and retrieves the relevant data. The response includes both textual information and an option for data visualization. The user is presented with two options:
  - Charts (default view)
@@ -74,11 +74,15 @@ Once the file is uploaded, the system will parse its contents and create a corre
 2. A dropdown menu appears, allowing the user to select a visualization type:  
    - **Bar Chart**  
    - **Pie Chart**  
+![image](https://github.com/user-attachments/assets/766d020f-0518-4c98-a55b-0694a4ae49dc)
+![image](https://github.com/user-attachments/assets/fc195258-196f-4218-bb16-ac8e15521bb6)
+
 3. The system generates the selected chart and displays it alongside the textual response.
 
 ### Viewing as a Table:
 1. Click on the **Table** tab.
 2. The system presents the data in a structured table format with proper labels and values.
+![image](https://github.com/user-attachments/assets/b79ea5f7-e8d3-4831-83a4-56c0eac3be96)
 
 ## 5. Inventory Status Dashboard
 
