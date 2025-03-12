@@ -25,19 +25,75 @@
 - Claridad y realismo de los objetivos establecidos
 - Coherencia entre los objetivos a corto y largo plazo
 
-# Descripción del negocio
+---
 
-## Historia y antecedentes
-- Relevancia de la historia para entender el negocio actual
-- ¿Se destacan los hitos importantes en el desarrollo del negocio?
+# **Business Description**
 
-## Misión y visión
-- Claridad y coherencia con la propuesta de valor
-- Inspiración y dirección para el negocio a largo plazo
+Our business focuses on offering **artificial intelligence solutions** for the management and analysis of tabular data, with a particular emphasis on **small and medium enterprises (SMEs)** that lack a dedicated data analytics team due to cost or resource constraints.
 
-## Valores
-- Coherencia entre los valores declarados y la operativa del negocio
-- ¿Se reglejan los valores en la cultura empresarial?
+Our solution, **InsightIQ**, is an **intelligent agent based on Large Language Models (LLMs)** that enables users to interact with databases using **natural language queries**, without requiring technical expertise. Additionally, it automates the generation of **reports and alerts**, optimizing strategic decision-making.
+
+## **Target Market**
+- **Small and Medium Enterprises (SMEs)** without data analytics teams.
+- **Companies that need accessible and automated solutions.**
+- **Organizations with manual processes seeking to improve efficiency.**
+
+Our purpose is to make **data intelligence accessible, intuitive, and effective**, eliminating technical barriers and optimizing business productivity.
+
+# **History and Background**
+
+The rapid growth of **data analytics, artificial intelligence, and automation** has highlighted the need for **accessible tools** that facilitate **data management** without requiring advanced technical knowledge.
+
+## **Market Context and Opportunity**
+- **60-73% of business data is not used for analytics** (Forrester Research, 2016).
+- **Organizations lose an average of $12.9 million annually due to poor data quality** (Gartner, 2021).
+- **40% of employees spend at least 25% of their workweek on manual tasks** (Smartsheet, 2017).
+
+This landscape demonstrated that **many businesses, especially SMEs, cannot fully utilize their data** due to a lack of **intuitive tools**. Thus, **InsightIQ** was conceived to **democratize access to data analytics** and enable **any user**, regardless of their technical expertise, to benefit from artificial intelligence in data management.
+
+## **Key Milestones in Business Development**
+- **Problem Identification:** Companies without analytics teams miss opportunities by failing to leverage their data.
+- **Conversational AI Development:** We created an **intelligent agent** capable of understanding **natural language queries**.
+- **Report and Alert Automation:** Key features were implemented to reduce manual tasks.
+- **MVP Development:** A **Minimum Viable Product (MVP)** of **InsightIQ** was created to test its viability in real-world environments and assess user experience before scaling.
+
+**InsightIQ evolved into an accessible alternative for businesses seeking to optimize data management without high costs or technical complexity.**
+# **Mission and Vision**
+
+## **Mission**
+To facilitate **access to artificial intelligence for data management and analysis**, enabling **small and medium enterprises** to optimize their **productivity and decision-making** without relying on dedicated analytics teams.
+
+## **Vision**
+To become the **leading solution in the market** for businesses that need **data analysis tools without technical or financial barriers**, transforming the way organizations interact with their information.
+
+**Clarity and alignment with our value proposition**  
+Our mission and vision reflect **InsightIQ’s** essence—**a platform that enables any business to benefit from data analytics without needing specialized personnel.**  
+
+**Inspiration and long-term direction**  
+Our goal is to **positively impact the business ecosystem**, ensuring that **every company can make data-driven decisions quickly, accessibly, and effortlessly.**
+
+---
+
+# **Company Values**
+
+Our values guide how we **design, develop, and implement** our solutions:
+
+**Accessibility** – We believe that **every business, regardless of size,** should have access to advanced **data analytics tools**.
+
+**Simplicity** – We remove **technical complexity**, making **InsightIQ** **easy to use** for any user.
+
+**Innovation** – We integrate **artificial intelligence and automation** to **transform how businesses manage their data**.
+
+**Efficiency** – We **automate manual processes**, reducing **time and operational costs** for our clients.
+
+## **How InsightIQ embodies these values:**
+**Accessibility** is reflected in its **intuitive interface**.  
+**Simplicity** is demonstrated through **natural language queries**.  
+**Innovation** is materialized in **integrated artificial intelligence**.  
+**Efficiency** is achieved by **automating reports and alerts**.  
+
+## **"AI that feels like part of the team."**  
+This motto summarizes our vision: **an AI solution that seamlessly integrates into business operations, providing real decision-making support.**
 
 # Market analysis
 
