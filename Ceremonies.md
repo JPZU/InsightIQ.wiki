@@ -200,12 +200,12 @@ In the team meeting, we discussed the new proposed structure for the project, wh
 - We reviewed how Vue.js works and its role in the project.
 - The team discussed best practices for integrating Vue.js with the restructured backend services.
 
-
 ## Weekly 3 - Product Owner
 - **Date:** 03/03/2025
 - **Type:** Planning
 - **Evidence:**
-![image](https://github.com/user-attachments/assets/bb36d294-73af-4944-af33-e57b13143b6e)
+![image](https://github.com/user-attachments/assets/7cb74932-484e-45fd-bc64-9fb5935d8b07)
+
 We presented the latest progress on the project and received valuable feedback. Here’s a summary of what was discussed:
 ### Key Points
 
