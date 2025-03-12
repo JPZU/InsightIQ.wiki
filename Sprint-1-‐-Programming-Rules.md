@@ -1,6 +1,85 @@
 # Static Code Analysis
 
-# Naming standards
+Static code analysis is a method of debugging by examining source code before a program is run. This technique ensures code quality, adherence to coding standards, and early detection of potential issues.
+
+## Backend Tools
+
+For our Python backend, we implemented the following tools:
+
+- **autoflake**: Removes unused imports and variables.
+- **autopep8**: Automatically formats Python code to conform to the PEP 8 style guide.
+- **flake8**: Checks the code for compliance with PEP 8 and identifies potential errors.
+- **isort**: Sorts and organizes import statements.
+
+Python follows the [PEP 8 style guide](https://peps.python.org/pep-0008/), which provides conventions for writing readable code. Our team was familiar with these tools, facilitating easy integration. We configured `flake8` with the following settings:
+
+```ini
+[flake8]
+ignore = E501, E722, W503
+exclude = venv, __pycache__, __init__.py
+```
+
+This configuration ignores specific warnings and excludes certain directories and files from analysis.
+
+## Frontend Tools
+
+For our TypeScript-based frontend, we utilized:
+
+- **Prettier**: An opinionated code formatter.
+- **ESLint**: Identifies and reports on patterns found in ECMAScript/JavaScript code.
+
+We disabled certain ESLint rules that were not applicable to our project's scope:
+
+```json
+{
+  "rules": {
+    "@typescript-eslint/no-explicit-any": "off",
+    "vue/multi-word-component-names": "off",
+    "@typescript-eslint/no-unused-vars-experimental": "off",
+    "@typescript-eslint/no-unused-vars": "off",
+    "no-unused-vars": "off",
+    "vue/block-lang": "off"
+  }
+}
+```
+
+This customization ensured that ESLint's checks aligned with our project's requirements.
+
+# Naming Standards
+
+Consistent naming conventions enhance code readability and maintainability.
+
+## Backend (Python)
+
+- **Variables, Methods, and Files**: Used `snake_case`.
+- **Classes and Modules**: Used `PascalCase`.
+
+These conventions align with Python's standard naming practices ([reference](https://en.wikipedia.org/wiki/Naming_convention_%28programming%29)).
+
+## Frontend (TypeScript)
+
+- **Variables**: Used `camelCase`.
+- **Files, Classes, Components, Views, and Interfaces**: Used `PascalCase`.
+
+These standards are consistent with common TypeScript naming conventions.
+
+# Testing
+
+To ensure code reliability, we implemented unit tests:
+
+- **Framework**: Utilized `pytest` for Python.
+- **Structure**: Tests are located in a separate `./backend/tests` directory, with files corresponding to specific applications or APIs. For example, tests for the `/api/chat` endpoint reside in `test_chat.py`, with functions named descriptively, such as `test_chat_efficient_time_response()`.
+
+This organization facilitates targeted testing and simplifies test management.
+
+# Automation with GitHub Actions
+
+To maintain code quality and streamline development, we automated linting and testing processes using GitHub Actions:
+
+- **Triggers**: Workflows run on every pull request or push to the `main` or `development` branches.
+- **Processes**: The workflows execute the configured linters and test suites, ensuring immediate feedback on code quality and functionality.
+
+This automation enforces coding standards and detects issues early in the development cycle, promoting a robust codebase.
 
 # Security and Vulnerability Analysis Tools
 According to the OWASP Top 10 vulnerabilities for Large Language Models (LLM), the five most critical security risks that could compromise data integrity in our project are:
