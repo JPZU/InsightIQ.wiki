@@ -12,4 +12,4 @@
 
 ### Projection in the first year of operation
 
-## Balance y punto de equilibrio
+## Balance and break-even point
