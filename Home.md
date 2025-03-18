@@ -18,3 +18,12 @@
 ## Sprint 0
 - [Product Definition](https://github.com/JPZU/SoftServeAnalytics/wiki/Sprint-0-%E2%80%90-Product-Definition)
 - [Architectural Design](https://github.com/JPZU/SoftServeAnalytics/wiki/Sprint-0-%E2%80%90-Architectural-Design)
+
+
+## Sprint 1
+- [Business Plan](https://github.com/JPZU/InsightIQ/wiki/Sprint-1-%E2%80%90-Business-Plan)
+- [Programming Rules](https://github.com/JPZU/InsightIQ/wiki/Sprint-1-%E2%80%90-Programming-Rules)
+- [User Interface](https://github.com/JPZU/InsightIQ/wiki/Sprint-1-%E2%80%90-User-Interface)
+
+## Sprint 2
+- Business Plan
