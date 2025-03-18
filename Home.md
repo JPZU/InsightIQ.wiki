@@ -27,3 +27,5 @@
 
 ## Sprint 2
 - Business Plan
+- Usability Testing Protocol
+- Automatic Software Testing
