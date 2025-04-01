@@ -240,3 +240,18 @@ In the latest meeting with the product owner, we presented progress and discusse
 - Testing Approach: Discussed how to orient tests to validate functionalities
  - Acceptance Tests: These can be manual or automated and focus on verifying that features meet requirements.
  - Unit Tests: Focused on the backend to ensure individual components work as expected.
+
+# Sprint 0
+## Weekly 2 - Product Owner
+- **Date:** 31/03/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/04084da2-ecca-4e3e-8dfb-6aa807714da1)
+![image](https://github.com/user-attachments/assets/ee58fa17-1831-486d-8c29-994c9e2221cc)
+### Key Points
+
+#### 1. Key Advancements:
+- Backlog Review & Task Prioritization: Demonstrated current backlog status. 
+- Table Export Functionality: Successfully implemented image download capability for tables. Ready for user acceptance testing.
+- Translation Feature: Implemented language translation interface. Resolved question about synthetic data prompt translation: Product Owner (Leon) confirmed: "Keep original English prompts for data generation". Rationale: Maintains consistency in data generation quality.
+- Conversation History Improvements: Enhanced interactivity in chat interface. New restriction: Users can only access their own conversation histories. Security measure to prevent cross-user data access
