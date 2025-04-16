@@ -1,5 +1,5 @@
 # Proyecto Integrador 2
-# Asunto: Protocolo Pruebas de Usabilidad
+# Protocolo Pruebas de Usabilidad
 # Nombre del proyecto
 
 ## Objetivo principal
