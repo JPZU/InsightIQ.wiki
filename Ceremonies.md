@@ -241,7 +241,7 @@ In the latest meeting with the product owner, we presented progress and discusse
  - Acceptance Tests: These can be manual or automated and focus on verifying that features meet requirements.
  - Unit Tests: Focused on the backend to ensure individual components work as expected.
 
-# Sprint 0
+# Sprint 2
 ## Weekly 2 - Product Owner
 - **Date:** 31/03/2025
 - **Type:** Planning
