@@ -1,25 +1,25 @@
 # Usability Testing Protocol
 # InsightIQ
 
-## Objetivo principal
-Evaluar la usabilidad de la aplicación web para garantizar una experiencia eficaz, eficiente y satisfactoria para los usuarios finales.
+## Main Objective
+Evaluate the usability of the web application to ensure an effective, efficient, and satisfactory experience for end users.
 
-## Logística de la prueba
-Descripción de la prueba a realizar.
-- Lugar: Lugar donde se realice la prueba.
-- Fecha: Fecha cuando se realiza la prueba.
-- Duración: Duración total de la prueba.
-- Personas: 
-    - Listado de personas que participan en la prueba (Rol respectivo).
+## Test Logistics
+This usability test will be conducted to evaluate the interaction of users with the core functionalities of the system. The test will be carried out in a controlled environment, either remotely via video call or in-person, depending on participant availability.
+
+Each participant will perform a series of tasks related to the main features of the platform, such as asking questions in natural language, generating synthetic data, reviewing the inventory dashboard, and managing custom alerts.
+The test session for each participant will last approximately 30 to 45 minutes, including an initial briefing, task execution, and a short interview or questionnaire at the end to collect qualitative feedback.
+
+The facilitator will observe and take notes on user behavior, difficulties, and comments. All user interactions will be recorded (with consent) for further analysis.
+A total of 5 to 8 participants will be involved, preferably with varying levels of technical expertise to reflect the platform’s target audience. The goal is to uncover usability issues, confirm our hypotheses, and gather insights for improving the user experience.
+
+- Location: Place where the test will be conducted.
+- Date: Date when the test is conducted.
+- Duration: Total duration of the test.
+- Participants: 
+    - List of people involved in the test (with their respective roles).
 - Equipos:
-    - Listado de equipos usados en la prueba.
-
-## Flujo de actividades de una sesión
-Una vez se encuentre el equipo evaluador se realizarán las siguientes actividades:
-1. Adecuación del equipo para la prueba.
-2. Contextualización del usuario de prueba.
-3. Ejecución de la sesión (Realización de tareas y preguntas).
-4. Agradecimiento al usuario por su participación en la investigación.
+    - List of equipment used during the test.
 
 ## Hypothesis, Task and Questions
 ### Hypothesis 1
