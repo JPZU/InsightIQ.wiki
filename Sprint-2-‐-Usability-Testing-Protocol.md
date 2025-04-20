@@ -7,7 +7,7 @@ Evaluate the usability of the web application to ensure an effective, efficient,
 ## Test Logistics
 This usability test will be conducted to evaluate the interaction of users with the core functionalities of the system. The test will be carried out in a controlled environment, either remotely via video call or in-person, depending on participant availability.
 
-Each participant will perform a series of tasks related to the main features of the platform, such as asking questions in natural language, generating synthetic data, reviewing the inventory dashboard, and managing custom alerts.
+Each participant will perform a series of tasks related to the main features of the platform, such as asking questions in natural language, generating synthetic data, reviewing the inventory dashboard, managing custom alerts and data visualization.
 The test session for each participant will last approximately 30 to 45 minutes, including an initial briefing, task execution, and a short interview or questionnaire at the end to collect qualitative feedback.
 
 The facilitator will observe and take notes on user behavior, difficulties, and comments. All user interactions will be recorded (with consent) for further analysis.
