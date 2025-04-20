@@ -46,3 +46,15 @@ We believe that users will understand the meaning of standard deviation values w
 Look at the standard deviation values and explain what they indicate about the data in a specific column.
 #### Question
 What does standard deviation mean to you in the context of data analysis?
+### Hypothesis 5
+We believe that admins will understand the way registered alerts are displayed (table, field, condition, description) and feel confident that their alert was saved correctly.
+#### Task
+After creating an alert, review it in the list of registered alarms and confirm if it matches your intention.
+#### Question
+Did the summary of your alert clearly reflect what you intended to create?
+### Hypothesis 6
+We believe that users will find it easy to edit an existing alert and update its condition or description.
+#### Task
+Locate an alert you’ve already created and update its threshold or wording.
+#### Question
+How intuitive was the process of editing an existing alert?
