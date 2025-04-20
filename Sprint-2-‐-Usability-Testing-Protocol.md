@@ -58,3 +58,15 @@ We believe that users will find it easy to edit an existing alert and update its
 Locate an alert you’ve already created and update its threshold or wording.
 #### Question
 How intuitive was the process of editing an existing alert?
+### Hypothesis 7
+We believe that users will be able to interpret the tabular data correctly without needing additional explanation.
+#### Task
+Ask a question that returns data in table format and explain what the data represents.
+#### Question
+Did you feel confident in understanding the meaning of the table and its contents?
+### Hypothesis 8
+We believe that users will find the automatically selected chart type (bar or pie) appropriate for the data being presented.
+#### Task
+Ask a question that returns a chart and evaluate whether the chart type fits the data.
+#### Question
+Do you think the chart type used (bar/pie) was the best choice to represent the data?
