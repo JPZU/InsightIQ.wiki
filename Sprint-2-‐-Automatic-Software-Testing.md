@@ -7,13 +7,34 @@
 | US3 - Exceptions in Database access | Unit Test | Validates that when performing queries with fields not defined in the database, an appropriate error-handling mechanism is triggered. |
 | US4 - Efficient Time Response | Performance Test | Ensures that a query involving all system components returns a result in less than 30 seconds. |
 
-# Ejecución de Pruebas en PR
-- Ejecutar las pruebas en cada propuesta de cambio que se realice al código.
-- Evitar fusionar código que no pase las pruebas.
+# Running Tests on Pull Requests
 
-# Coverage
-- Qué es y cuánto porcentaje vamos a cubrir
-- Dependencias, instalación
-- Correr
+Software development is an incremental process. To ensure that new changes do not negatively affect existing functionality, automated test pipelines are essential. In our project, we use GitHub Actions combined with Pytest to automatically trigger test runs on every pull request.
 
-# Análisis estático de código
+Every time a contributor opens a pull request to merge new code into the main branch, the pipeline will validate that all components continue to work correctly under the new version. If any test fails, the code cannot be merged.
+
+Branch protection rules are enabled to enforce test success as a prerequisite for merging changes, ensuring reliability and preventing regressions.
+
+
+# Code Coverage Policy
+**Code coverage** is a metric that indicates the percentage of your codebase that is executed when your test suite runs. It helps identify untested parts of your application and ensures that your most critical logic is protected against unexpected behavior.
+
+All new code contributions must be accompanied by relevant tests. We recommend the following guidelines:
+
+- Maintain at least **90% code coverage**.
+- Ensure that **all public methods** are tested.
+- Cover **critical branches and logic paths**, especially those with potential edge cases.
+
+## Measuring Code Coverage
+
+We use [`pytest-cov`](https://pypi.org/project/pytest-cov/) to measure and report code coverage.
+
+To install the package:
+```bash
+pip install pytest-cov
+```
+
+Run tests with coverage:
+```bash
+pytest --cov
+```
