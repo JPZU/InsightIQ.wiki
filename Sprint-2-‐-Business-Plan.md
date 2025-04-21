@@ -141,3 +141,5 @@ As observed in the table above, InsightIQ reaches **break-even** in **September 
 From this point onward, the platform begins to generate **monthly profits**, reflecting successful adoption and optimized resource allocation.
 
 ### Visual Representation: Revenue vs. Expenses Over Time
+
+![output](https://github.com/user-attachments/assets/93c6da24-7d6e-4bcf-b85b-7f2ed22f12fb)
