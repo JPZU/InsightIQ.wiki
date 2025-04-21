@@ -143,3 +143,8 @@ From this point onward, the platform begins to generate **monthly profits**, ref
 ### Visual Representation: Revenue vs. Expenses Over Time
 
 ![output](https://github.com/user-attachments/assets/93c6da24-7d6e-4bcf-b85b-7f2ed22f12fb)
+
+## References:
+1. González Patiño, J. S., & Llanes Valenzuela, M. C. (2024, February). A look at SMEs in Colombia (Una mirada a las mipymes en Colombia). Retrieved from https://www.bbvaresearch.com/wp-content/uploads/2024/02/202401_MiPymes_Colombia-1.pdf
+
+2. Microsoft Latin America News Center. (2025, March 31). Two out of three SMEs in Colombia already use artificial intelligence to improve productivity, ensure continuity, and enhance service, study reveals. Retrieved from https://news.microsoft.com/es-xl/2-de-cada-3-mipymes-en-colombia-ya-usan-inteligencia-artificial-para-ganar-productividad-asegurar-continuidad-y-mejorar-el-servicio-revela-estudio-de-microsoft/
