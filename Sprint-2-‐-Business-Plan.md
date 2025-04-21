@@ -85,8 +85,59 @@ These estimations ensure the platform remains profitable even under high usage w
 
 ## First year of operation
 
+This section presents a monthly projection for InsightIQ's first year of operations, estimating the number of clients the platform will serve and the associated revenues, costs, and net income. The projection spans 12 months, accounting for both market dynamics and the expected adoption curve of artificial intelligence (AI) technologies among small and medium enterprises (SMEs) in Colombia.
+
+### Market Basis and Assumptions
+
+According to the report “Una mirada a las mipymes en Colombia” (Feb. 2024), Colombia has approximately 1.735 million companies, of which:
+* 92% are microenterprises (excluded due to limited digital transformation readiness),
+* 0.5% are large enterprises (excluded due to demand for more complex solutions),
+* The remaining 130,000 companies are classified as small and medium enterprises (SMEs) — our target segment.
+
+A study by Microsoft (March 2025) titled "AI in Micro, Small, and Medium Enterprises: Trends, Challenges and Opportunities” reveals that:
+
+> - **66%** of SMEs in Colombia already use AI-based tools.
+> - **67%** have invested or plan to invest in AI solutions in the near future.
+
+Based on these figures and market readiness, we conservatively estimate that **0.1% of the total SME market** (130 enterprises) will actively explore lightweight AI tools for structured data analytics in the coming year. 
+
+Of these, assuming two-thirds will choose InsightIQ (driven by our affordable pricing, SME focus, and intuitive user experience), our projected client base for the first operational year is:
+
+> **87 clients** (130 × 2/3 ≈ 87, rounded up)
+
+The following monthly projection distributes these 87 expected clients **gradually**, reflecting realistic market penetration, marketing efforts, referrals, and word-of-mouth growth.
+
 ### Type of product or service to be offered and sales value per unit or customer
+
+InsightIQ operates under a **SaaS (Software as a Service)** model, offering **two monthly subscription plans** designed for SMEs with varying usage levels. These plans are affordable, scalable, and require no technical expertise from users.
+
+| **Product / Service**                         | **Unit Price per Client (COP)** |
+|-----------------------------------------------|----------------------------------|
+| Basic Monthly Subscription (50 queries/month) | $18,000                          |
+| Premium Monthly Subscription (100 queries/month) | $30,000                        |
+
+For the purpose of the **first-year financial projection**, we assume that **100% of clients will adopt the Basic Plan**. This conservative assumption allows us to model stable monthly income, while accounting for predictable variable costs (based on query volume and infrastructure usage).
 
 ### Projection in the first year of operation
 
+| **Month**      | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | 10 | 11 | 12 |
+|----------------|----|----|----|----|----|----|----|----|----|----|----|----|
+| **Estimated Clients** | 2  | 5  | 8  | 12 | 16 | 20 | 25 | 30 | 35 | 40 | 45 | 50 |
+| **Revenue (COP)**     | 36,000 | 90,000 | 144,000 | 216,000 | 288,000 | 360,000 | 450,000 | 540,000 | 630,000 | 720,000 | 810,000 | 900,000 |
+| **Expenses (COP)**    | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 | 570,000 |
+| **Net Income (COP)**  | -534,000 | -480,000 | -426,000 | -354,000 | -282,000 | -210,000 | -120,000 | -30,000 | 60,000 | 150,000 | 240,000 | 330,000 |
+
 ## Balance and break-even point
+The break-even point is defined as the **moment in time when monthly revenue equals or surpasses monthly expenses**, resulting in positive net income.
+
+In the InsightIQ first-year projection, **monthly fixed expenses** total **570,000 COP**, covering infrastructure (AWS, domains, SSL), support, licenses, and technical maintenance.
+
+As observed in the table above, InsightIQ reaches **break-even** in **September (Month 9)**, when:
+
+- **Revenue = 630,000 COP**
+- **Expenses = 570,000 COP**
+- **Net Income = 60,000 COP (positive)**
+
+From this point onward, the platform begins to generate **monthly profits**, reflecting successful adoption and optimized resource allocation.
+
+### Visual Representation: Revenue vs. Expenses Over Time
