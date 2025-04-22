@@ -6,7 +6,7 @@
 | US3 - Reply to missing-information questions | Unit Test | Simulates a scenario where the question and the database are unrelated to verify if the system returns the correct output. |
 | US3 - Exceptions in Database access | Unit Test | Validates that when performing queries with fields not defined in the database, an appropriate error-handling mechanism is triggered. |
 | US4 - Efficient Time Response | Performance Test | Ensures that a query involving all system components returns a result in less than 30 seconds. |
-| US12 - Downloading Tables | Performance Test | For the chart export feature, E2E testing is critical because it validates the full interactive experience that a real user would go through—submitting a query, rendering a chart, selecting an export format (PNG, JPG, or PDF), and successfully downloading the visual asset.  |
+| US12 - Downloading Tables | E2E Test | For the chart export feature, E2E testing is critical because it validates the full interactive experience that a real user would go through—submitting a query, rendering a chart, selecting an export format (PNG, JPG, or PDF), and successfully downloading the visual asset.  |
 | US23 - Downloading Tables | E2E Test | End-to-End (E2E) testing is the most appropriate approach for validating the table export functionality because it simulates the real user experience from start to finish. Furthermore, E2E testing confirms the integration between the frontend and backend, and that user feedback (such as success or error messages) is displayed as expected.  |
 
 # Running Tests on Pull Requests
