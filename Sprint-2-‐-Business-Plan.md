@@ -167,7 +167,7 @@ For the purpose of the **first-year financial projection**, we assume that **100
 ## Balance and break-even point
 The break-even point is defined as the **moment in time when monthly revenue equals or surpasses monthly expenses**, resulting in positive net income.
 
-In the InsightIQ first-year projection, **monthly fixed expenses** total **180,000 COP**, covering infrastructure (AWS, domains, SSL), support, licenses, and technical maintenance.
+In the InsightIQ first-year projection, **monthly fixed expenses** total **900,000 COP**, covering infrastructure (AWS, domains, SSL), support, licenses, and technical maintenance.
 
 As observed in the table above, InsightIQ reaches **break-even** in **September (Month 9)**, when:
 
