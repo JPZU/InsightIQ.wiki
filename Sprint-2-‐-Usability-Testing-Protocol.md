@@ -13,11 +13,14 @@ The test session for each participant will last approximately 30 to 45 minutes, 
 The facilitator will observe and take notes on user behavior, difficulties, and comments. All user interactions will be recorded (with consent) for further analysis.
 A total of 5 to 8 participants will be involved, preferably with varying levels of technical expertise to reflect the platform’s target audience. The goal is to uncover usability issues, confirm our hypotheses, and gather insights for improving the user experience.
 
-- Location: Place where the test will be conducted.
+- Location: EAFIT University.
 - Date: Date when the test is conducted.
-- Duration: Total duration of the test.
+- Duration: 1 hour.
 - Participants: 
-    - List of people involved in the test (with their respective roles).
+    - Manuel Villegas Michel (Admin)
+    - Miguel Vasquez Bojanini (User)
+    - Esteban Muriel Roldan (User)
+    - Emanuel Patiño Vera (User)
 - Equipos:
     - List of equipment used during the test.
 
