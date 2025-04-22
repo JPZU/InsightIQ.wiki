@@ -3,32 +3,32 @@
 InsightIQ is designed for small and medium-sized enterprises (SMEs) that lack dedicated data science teams but still need to make data-driven decisions. Our tool empowers business owners and managers to interact with their data through natural language—without needing to learn SQL or rely on technical support.
 
 **Key Value Propositions:**
-- Accessibility: No need for specialized knowledge—users can ask questions in plain language.
-- Speed & Efficiency: Rapid access to inventory information, performance reports, and alerts.
-- Customization & Insights: Graphical visualizations like pie charts, automatic synthetic data generation for testing, and intelligent business recommendations.
+- **Accessibility**: No need for specialized knowledge—users can ask questions in plain language.
+- **Speed & Efficiency**: Rapid access to inventory information, performance reports, and alerts.
+- **Customization & Insights**: Graphical visualizations like pie charts, automatic synthetic data generation for testing, and intelligent business recommendations.
 
 ## Marketing Strategy
 
 To reach our audience effectively, we will implement a multi-channel marketing strategy focused on digital presence and community engagement:
 
-- Social Media Marketing (Estimated Monthly Cost: COP 200,000)
+- **Social Media Marketing (Estimated Monthly Cost: COP 200,000)**
 We will run targeted ad campaigns on platforms like LinkedIn, Facebook, and Instagram to reach SME owners and managers, showcasing demo videos and customer testimonials.
 
-- Content Marketing & SEO (Estimated Monthly Cost: COP 100,000)
+- **Content Marketing & SEO (Estimated Monthly Cost: COP 100,000)**
 Regular blog posts and case studies will be published on our website, answering common business data questions and showcasing how InsightIQ solves them. These articles will be optimized for search engines to improve organic reach.
 
-- Email Campaigns (Free with development tools)
+- **Email Campaigns (Free with development tools)**
 We'll create segmented mailing lists based on industry and business size, sending newsletters with insights, product updates, and promotional offers.
 
-- Free Trials and Referral Program (Cost absorbed under operational expenses)
+- **Free Trials and Referral Program (Cost absorbed under operational expenses)**
 Offering a 14-day free trial and encouraging users to invite other businesses via a referral incentive program (e.g., 1 free month per referral).
 
 ## Sales Strategy
 Our pricing is structured to be transparent and scalable, appealing to businesses with different data needs:
 
-Basic Plan: Up to 50 queries/month — COP 18,000
+- Basic Plan: Up to 50 queries/month — COP 18,000
 
-Premium Plan: Up to 100 queries/month — COP 30,000
+- Premium Plan: Up to 100 queries/month — COP 30,000
 
 Clients can upgrade at any time.
 
