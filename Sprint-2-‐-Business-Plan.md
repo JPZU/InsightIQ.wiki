@@ -171,9 +171,9 @@ In the InsightIQ first-year projection, **monthly fixed expenses** total **570,0
 
 As observed in the table above, InsightIQ reaches **break-even** in **September (Month 9)**, when:
 
-- **Revenue = 630,000 COP**
-- **Expenses = 570,000 COP**
-- **Net Income = 60,000 COP (positive)**
+- **Revenue = 1,296,000 COP**
+- **Expenses = 900,000 COP**
+- **Net Income = 180,000 COP (positive)**
 
 From this point onward, the platform begins to generate **monthly profits**, reflecting successful adoption and optimized resource allocation.
 
