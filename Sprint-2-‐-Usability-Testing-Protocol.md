@@ -24,52 +24,15 @@ A total of 5 to 8 participants will be involved, preferably with varying levels 
 - Equipment:
     - Laptop computer
 
-## Hypothesis, Task and Questions
-### Hypothesis 1
-We believe that users will be able to ask questions in natural language and understand the system’s responses without requiring technical knowledge.
-#### Task
-Ask a question about the dataset using natural language (e.g., “How many products are there?”) and interpret the system's response.
-#### Question
-How confident do you feel about the accuracy and clarity of the system’s response?
-### Hypothesis 2
-We believe that users expect the system to present both the query results and a written explanation in natural language.
-#### Task
-Ask a question about the dataset using natural language (e.g., “How many products are there?”) and interpret the system's response.
-#### Question
-How confident do you feel about the accuracy and clarity of the system’s response?
-### Hypothesis 3
-We believe that users will perceive the dashboard as providing real-time and up-to-date information about the dataset.
-#### Task
-After uploading or updating data, check the dashboard to verify if the metrics and charts reflect the changes.
-#### Question
-Did the dashboard update as expected after the data was changed?
-### Hypothesis 4
-We believe that users will understand the meaning of standard deviation values when displayed in the dashboard.
-#### Task
-Look at the standard deviation values and explain what they indicate about the data in a specific column.
-#### Question
-What does standard deviation mean to you in the context of data analysis?
-### Hypothesis 5
-We believe that admins will understand the way registered alerts are displayed (table, field, condition, description) and feel confident that their alert was saved correctly.
-#### Task
-After creating an alert, review it in the list of registered alarms and confirm if it matches your intention.
-#### Question
-Did the summary of your alert clearly reflect what you intended to create?
-### Hypothesis 6
-We believe that users will find it easy to edit an existing alert and update its condition or description.
-#### Task
-Locate an alert you’ve already created and update its threshold or wording.
-#### Question
-How intuitive was the process of editing an existing alert?
-### Hypothesis 7
-We believe that users will be able to interpret the tabular data correctly without needing additional explanation.
-#### Task
-Ask a question that returns data in table format and explain what the data represents.
-#### Question
-Did you feel confident in understanding the meaning of the table and its contents?
-### Hypothesis 8
-We believe that users will find the automatically selected chart type (bar or pie) appropriate for the data being presented.
-#### Task
-Ask a question that returns a chart and evaluate whether the chart type fits the data.
-#### Question
-Do you think the chart type used (bar/pie) was the best choice to represent the data?
+## Hypotheses, Tasks, and Evaluation Questions
+
+| **Hypothesis** | **Task** | **Evaluation Question** |
+|----------------|----------|--------------------------|
+| **H1** – We believe that users will be able to ask questions in natural language and understand the system’s responses without requiring technical knowledge. | Ask a question about the dataset using natural language (e.g., “How many products are there?”) and interpret the system's response. | How confident do you feel about the accuracy and clarity of the system’s response? |
+| **H2** – We believe that users expect the system to present both the query results and a written explanation in natural language. | Ask a question about the dataset using natural language (e.g., “How many products are there?”) and interpret the system's response. | How confident do you feel about the accuracy and clarity of the system’s response? |
+| **H3** – We believe that users will perceive the dashboard as providing real-time and up-to-date information about the dataset. | After uploading or updating data, check the dashboard to verify if the metrics and charts reflect the changes. | Did the dashboard update as expected after the data was changed? |
+| **H4** – We believe that users will understand the meaning of standard deviation values when displayed in the dashboard. | Look at the standard deviation values and explain what they indicate about the data in a specific column. | What does standard deviation mean to you in the context of data analysis? |
+| **H5** – We believe that admins will understand the way registered alerts are displayed (table, field, condition, description) and feel confident that their alert was saved correctly. | After creating an alert, review it in the list of registered alarms and confirm if it matches your intention. | Did the summary of your alert clearly reflect what you intended to create? |
+| **H6** – We believe that users will find it easy to edit an existing alert and update its condition or description. | Locate an alert you’ve already created and update its threshold or wording. | How intuitive was the process of editing an existing alert? |
+| **H7** – We believe that users will be able to interpret the tabular data correctly without needing additional explanation. | Ask a question that returns data in table format and explain what the data represents. | Did you feel confident in understanding the meaning of the table and its contents? |
+| **H8** – We believe that users will find the automatically selected chart type (bar or pie) appropriate for the data being presented. | Ask a question that returns a chart and evaluate whether the chart type fits the data. | Do you think the chart type used (bar/pie) was the best choice to represent the data? |
