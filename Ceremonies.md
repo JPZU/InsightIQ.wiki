@@ -282,3 +282,18 @@ In the latest meeting with the product owner, we presented progress and discusse
 - Report Feature Review: Pablo presented the first version of the reports functionality. Product Owner (León) noted it resembled a dashboard more than traditional reports, but acknowledged significant improvements over previous versions.
 - Main Feedback: Need to adjust design to follow standard report format (less interactive, more document-style).
 - Resolution: Team will prioritize report layout redesign while maintaining all other approved functionalities.
+
+## Weekly 4 - Product Owner
+- **Date:** 21/04/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/26879cb6-9b5f-47df-8148-b6da6374ace4)
+
+### Key Points
+
+#### 1. Key Advancements:
+- Final Reports Version Demo: Presented the refined report format incorporating previous feedback (more document-like, less dashboard-style).
+  - Client Feedback: Acknowledged improvement but requested an embedded chat feature for dynamic report customization (e.g., modifying date 
+  ranges/metrics via prompts). Example: "Show last 6 months of accumulated sales instead of last month."
+  - Decision: Postponed to next sprint due to time constraints.
+- Alarms System Progress: Could not be reviewed due to time limitations (PO had to leave early).
