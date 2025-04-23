@@ -257,6 +257,20 @@ In the latest meeting with the product owner, we presented progress and discusse
   - Frontend: lang folder for UI localization (i18n).
 -  Guardrails Integration: Implemented for handling missing information and out-of-scope queries, improving response reliability.
 
+## Weekly 1 - Team
+- **Date:** 30/03/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/ee620443-c94c-423e-b524-6fd56924ec42)
+
+In the team meeting, we focused on reviewing progress and planning the integration of all components. Here’s a summary of the discussion:
+### Key Points
+
+#### 1. Key Advancements:
+- Bilingual Support (Manuela): Ready to demo implementation across multiple views (UI translations).
+- Chat History (Santiago): Enhanced features for conversation tracking/retrieval to showcase.
+- Chart Downloads (Stiven): Successfully implemented export functionality for visualizations.
+
 ## Weekly 2 - Product Owner
 - **Date:** 31/03/2025
 - **Type:** Planning
@@ -271,6 +285,19 @@ In the latest meeting with the product owner, we presented progress and discusse
 - Translation Feature: Implemented language translation interface. Resolved question about synthetic data prompt translation: Product Owner (Leon) confirmed: "Keep original English prompts for data generation". Rationale: Maintains consistency in data generation quality.
 - Conversation History Improvements: Enhanced interactivity in chat interface. New restriction: Users can only access their own conversation histories. Security measure to prevent cross-user data access
 
+## Weekly 2 - Team
+- **Date:** 06/04/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/4e20ac4d-f986-4317-b1ae-ea1106450fa8)
+
+In the team meeting, we focused on reviewing progress and planning the integration of all components. Here’s a summary of the discussion:
+### Key Points
+
+#### 1. Key Advancements:
+- Alerts Model Updates: Implemented changes to the alerts logic (specific improvements to be detailed in the demo).
+- Migrations Issues: Identified and documented problems in data migrations that require fixes.
+
 ## Weekly 3 - Product Owner
 - **Date:** 07/04/2025
 - **Type:** Planning
@@ -282,6 +309,22 @@ In the latest meeting with the product owner, we presented progress and discusse
 - Report Feature Review: Pablo presented the first version of the reports functionality. Product Owner (León) noted it resembled a dashboard more than traditional reports, but acknowledged significant improvements over previous versions.
 - Main Feedback: Need to adjust design to follow standard report format (less interactive, more document-style).
 - Resolution: Team will prioritize report layout redesign while maintaining all other approved functionalities.
+
+## Weekly 3 - Team
+- **Date:** 16/04/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/fbcd81a9-7119-42ca-88fd-385e22270848)
+
+In the team meeting, we focused on reviewing progress and planning the integration of all components. Here’s a summary of the discussion:
+### Key Points
+
+#### 1. Key Advancements:
+- Team Allocation: Clearly divided delivery items among team members (specific features/modules assigned).
+- Bilingual Support (Manuela): Urged completion of core functionalities ASAP to seamlessly integrate language switching.
+- Action Items:
+  - Finish pending features to unlock bilingual support rollout.
+  - Each member to write tests for their assigned modules.
 
 ## Weekly 4 - Product Owner
 - **Date:** 21/04/2025
