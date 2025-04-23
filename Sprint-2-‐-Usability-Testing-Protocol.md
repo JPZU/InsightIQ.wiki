@@ -14,15 +14,15 @@ The facilitator will observe and take notes on user behavior, difficulties, and 
 A total of 5 to 8 participants will be involved, preferably with varying levels of technical expertise to reflect the platform’s target audience. The goal is to uncover usability issues, confirm our hypotheses, and gather insights for improving the user experience.
 
 - Location: EAFIT University.
-- Date: Date when the test is conducted.
+- Date: May 7.
 - Duration: 1 hour.
 - Participants: 
     - Manuel Villegas Michel (Admin)
     - Miguel Vasquez Bojanini (User)
     - Esteban Muriel Roldan (User)
     - Emanuel Patiño Vera (User)
-- Equipos:
-    - List of equipment used during the test.
+- Equipment:
+    - Laptop computer
 
 ## Hypothesis, Task and Questions
 ### Hypothesis 1
