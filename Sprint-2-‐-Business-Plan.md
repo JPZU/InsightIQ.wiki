@@ -176,7 +176,7 @@ From this point onward, the platform begins to generate **monthly profits**, ref
 
 ### Visual Representation: Revenue vs. Expenses Over Time
 
-![image](https://github.com/user-attachments/assets/6bbfafd6-6fcd-4096-8c68-17fd845acc57)
+![image](https://github.com/user-attachments/assets/42157e82-fb5e-4e78-a970-32703fe97c23)
 
 ## References:
 1. González Patiño, J. S., & Llanes Valenzuela, M. C. (2024, February). A look at SMEs in Colombia (Una mirada a las mipymes en Colombia). Retrieved from https://www.bbvaresearch.com/wp-content/uploads/2024/02/202401_MiPymes_Colombia-1.pdf
