@@ -157,24 +157,21 @@ For the purpose of the **first-year financial projection**, we assume that **100
 
 ### Projection in the first year of operation
 
-| **Month**            | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | 10 | 11 | 12 |
-|----------------------|----|----|----|----|----|----|----|----|----|----|----|----|
-| **Estimated Clients**| 2  | 5  | 10 | 16 | 23 | 30 | 38 | 46 | 60 | 72 | 80 | 87 |
-| **Revenue (COP)**    | 36,000 | 90,000 | 180,000 | 288,000 | 414,000 | 540,000 | 684,000 | 828,000 | 1,080,000 | 1,296,000 | 1,440,000 | 1,566,000 |
-| **Expenses (COP)**   | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 | 900,000 |
-| **Net Income (COP)** | -864,000 | -810,000 | -720,000 | -612,000 | -486,000 | -360,000 | -216,000 | -72,000 | **+180,000** | +396,000 | +540,000 | +666,000 |
+| **Month**            | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 11       | 12       |
+|----------------------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| **Estimated Clients**| 2        | 5        | 10       | 16       | 23       | 30       | 38       | 46       | 60       | 72       | 80       | 87       |
+| **Revenue (COP)**    | 36,000   | 90,000   | 180,000  | 288,000  | 414,000  | 540,000  | 684,000  | 828,000  | 1,080,000| 1,296,000| 1,440,000| 1,566,000|
+| **Expenses (COP)**   | 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000|
+| **Net Income (COP)** | -1,754,000| -1,700,000| -1,610,000| -1,502,000| -1,376,000| -1,250,000| -1,106,000| -964,000 | -710,000 | -494,000 | -350,000 | -224,000 |
 
 ## Balance and break-even point
-The break-even point is defined as the **moment in time when monthly revenue equals or surpasses monthly expenses**, resulting in positive net income.
+The break-even point is defined as the moment in time when monthly revenue equals or surpasses monthly expenses, resulting in positive net income.
 
-In the InsightIQ first-year projection, **monthly fixed expenses** total **900,000 COP**, covering infrastructure (AWS, domains, SSL), support, licenses, and technical maintenance.
+In the InsightIQ first-year projection, monthly fixed expenses total 1,790,000 COP, covering infrastructure (AWS, domains, SSL), support, licenses, and technical maintenance.
 
-As observed in the table above, InsightIQ reaches **break-even** in **September (Month 9)**, when:
+As observed in the updated table, InsightIQ does not reach break-even in the first year, as the revenue consistently falls short of covering the expenses. Despite positive growth in revenue and clients over the months, the expenses remain higher than the income throughout the entire year, resulting in negative net income for all 12 months.
 
-- **Revenue = 1,296,000 COP**
-- **Expenses = 900,000 COP**
-- **Net Income = 180,000 COP (positive)**
-
+It is important to note that not reaching break-even in the first year is quite common for early-stage projects, especially those focused on market penetration and customer acquisition. Initial investments are often higher as businesses build their product, attract users, and optimize operations. Therefore, this outcome is a normal part of the growth phase, and profitability is expected to be reached in subsequent years as the customer base expands and operational efficiencies improve.
 From this point onward, the platform begins to generate **monthly profits**, reflecting successful adoption and optimized resource allocation.
 
 ### Visual Representation: Revenue vs. Expenses Over Time
