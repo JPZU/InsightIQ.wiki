@@ -179,6 +179,10 @@ From this point onward, the platform begins to generate **monthly profits**, ref
 ![image](https://github.com/user-attachments/assets/42157e82-fb5e-4e78-a970-32703fe97c23)
 
 ## References:
-1. González Patiño, J. S., & Llanes Valenzuela, M. C. (2024, February). A look at SMEs in Colombia (Una mirada a las mipymes en Colombia). Retrieved from https://www.bbvaresearch.com/wp-content/uploads/2024/02/202401_MiPymes_Colombia-1.pdf
-
-2. Microsoft Latin America News Center. (2025, March 31). Two out of three SMEs in Colombia already use artificial intelligence to improve productivity, ensure continuity, and enhance service, study reveals. Retrieved from https://news.microsoft.com/es-xl/2-de-cada-3-mipymes-en-colombia-ya-usan-inteligencia-artificial-para-ganar-productividad-asegurar-continuidad-y-mejorar-el-servicio-revela-estudio-de-microsoft/
+1. González Patiño, J. S., & Llanes Valenzuela, M. C. (2024, February). A look at SMEs in Colombia (Una mirada a las mipymes en Colombia). Retrieved April 26, 2025, from https://www.bbvaresearch.com/wp-content/uploads/2024/02/202401_MiPymes_Colombia-1.pdf
+2. Microsoft Latin America News Center. (2025, March 31). Two out of three SMEs in Colombia already use artificial intelligence to improve productivity, ensure continuity, and enhance service, study reveals. Retrieved April 26, 2025, from https://news.microsoft.com/es-xl/2-de-cada-3-mipymes-en-colombia-ya-usan-inteligencia-artificial-para-ganar-productividad-asegurar-continuidad-y-mejorar-el-servicio-revela-estudio-de-microsoft/
+3. CAFAM. (2025). Salario mínimo 2025. Retrieved April 26, 2025, from https://www.cafam.com.co/noticias/salario-minimo-2025
+4. OpenAI. (n.d.). API pricing. Retrieved April 26, 2025, from https://openai.com/api/pricing/
+5. Canva. (n.d.). Pricing. Retrieved April 26, 2025, from https://www.canva.com/en/pricing/
+6. WebFX. (n.d.). How much does it cost to advertise on Google AdWords?. Retrieved April 26, 2025, from https://www.webfx.com/blog/ppc/much-cost-advertise-google-adwords/
+7. AMST. (n.d.). What’s the cost of Instagram ads?. Retrieved April 26, 2025, from https://www.amst.com/resources/whats-the-cost-of-instagram-ads-48288
