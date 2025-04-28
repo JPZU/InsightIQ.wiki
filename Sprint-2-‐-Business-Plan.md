@@ -71,7 +71,7 @@ Once the product is launched, ongoing infrastructure and services must be mainta
 | Advertising                    | $1,090,000               |
 | Content Creation (SEO, blog)                | $100,000                |
 | Graphic Design & Visual Assets              | $30,000                 |
-| **TOTAL FIXED COSTS**                       | **$1,150,000**            |
+| **TOTAL FIXED COSTS**                       | **$1,790,000**            |
 
 ---
 
