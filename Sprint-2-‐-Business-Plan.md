@@ -42,7 +42,7 @@ This budget outlines the resources required to develop the **InsightIQ MVP**, fr
 
 | **CATEGORY**                                   | **SOURCE**                              | **TOTAL (COP)** |
 |------------------------------------------------|------------------------------------------|------------------|
-| PERSONNEL (Developers, UX, AI)                 | Own (team contribution)                  | $0               |
+| PERSONNEL (Developers, UX, AI)                 | Own (team contribution)                  | $7117500          |
 | EQUIPMENT (Laptops, accessories)               | Own                                       | $7,000,000       |
 | SOFTWARE (Licenses, APIs, tools)               | OpenAI API credits, Own                  | $100,000         |
 | MATERIALS (Notebooks, stationery, etc.)        | Own                                       | $200,000         |
@@ -51,7 +51,7 @@ This budget outlines the resources required to develop the **InsightIQ MVP**, fr
 | PUBLICATIONS, PATENTS, SOFTWARE REGISTRATION   | Not applicable at this stage             | $0               |
 | TECHNICAL SERVICES                              | Not applicable                            | $0               |
 | TRAVEL (Meetings outside campus)               | Own                                       | $0         |
-| **TOTAL**                                       |                                           | **$7,300,000**   |
+| **TOTAL**                                       |                                           | **$14,417,500**   |
 
 ---
 
