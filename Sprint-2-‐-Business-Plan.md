@@ -11,7 +11,7 @@ InsightIQ is designed for small and medium-sized enterprises (SMEs) that lack de
 
 To reach our audience effectively, we will implement a multi-channel marketing strategy focused on digital presence and community engagement:
 
-- **Social Media Marketing (Estimated Monthly Cost: COP 200,000)**
+- **Social Media Marketing (Estimated Monthly Cost: COP 450,000)**
 We will run targeted ad campaigns on platforms like LinkedIn, Facebook, and Instagram to reach SME owners and managers, showcasing demo videos and customer testimonials.
 
 - **Content Marketing & SEO (Estimated Monthly Cost: COP 100,000)**
@@ -68,10 +68,10 @@ Once the product is launched, ongoing infrastructure and services must be mainta
 | Development Tool Licenses                   | $50,000                 |
 | Technical Maintenance (basic support)       | $200,000                |
 | Subdomains and automated backups            | $40,000                 |
-| Social Media Advertising                    | $200,000                |
+| Social Media Advertising                    | $450,000               |
 | Content Creation (SEO, blog)                | $100,000                |
 | Graphic Design & Visual Assets              | $30,000                 |
-| **TOTAL FIXED COSTS**                       | **$900,000**            |
+| **TOTAL FIXED COSTS**                       | **$1.150,000**            |
 
 ---
 
