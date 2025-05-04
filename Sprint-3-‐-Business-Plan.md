@@ -1,12 +1,188 @@
+Here we present the updated and final version of the Business Plan.
+
+# Marketing and Sales Strategy
+
+InsightIQ is designed for small and medium-sized enterprises (SMEs) that lack dedicated data science teams but still need to make data-driven decisions. Our tool empowers business owners and managers to interact with their data through natural language—without needing to learn SQL or rely on technical support.
+
+**Key Value Propositions:**
+- **Accessibility**: No need for specialized knowledge—users can ask questions in plain language.
+- **Speed & Efficiency**: Rapid access to inventory information, performance reports, and alerts.
+- **Customization & Insights**: Graphical visualizations like pie charts, automatic synthetic data generation for testing, and intelligent business recommendations.
+
+## Marketing Strategy
+
+To reach our audience effectively, we will implement a multi-channel marketing strategy focused on digital presence and community engagement:
+
+- **Social Media Marketing (Estimated Monthly Cost: COP 640,000)**
+We will run targeted ad campaigns on platforms like LinkedIn, Facebook, and Instagram to reach SME owners and managers, showcasing demo videos and customer testimonials.
+
+- **Content Marketing & SEO (Estimated Monthly Cost: COP 450,000)**
+Regular blog posts and case studies will be published on our website, answering common business data questions and showcasing how InsightIQ solves them. These articles will be optimized for search engines to improve organic reach.
+
+- **Email Campaigns (Free with development tools)**
+We'll create segmented mailing lists based on industry and business size, sending newsletters with insights, product updates, and promotional offers.
+
+- **Free Trials and Referral Program (Cost absorbed under operational expenses)**
+Offering a 14-day free trial and encouraging users to invite other businesses via a referral incentive program (e.g., 1 free month per referral).
+
+## Sales Strategy
+Our pricing is structured to be transparent and scalable, appealing to businesses with different data needs:
+
+- Basic Plan: Up to 50 queries/month — COP 18,000
+
+- Premium Plan: Up to 100 queries/month — COP 30,000
+
+Clients can upgrade at any time.
+
+We will also offer personalized attention for new clients, walking them through uploading their database, asking their first queries, and using data visualization features.
+
+## Finances
+
+### Pre-Operational Budget
+
+This budget outlines the resources required to develop the **InsightIQ MVP**, from planning through the completion of Sprint 3.
+
+| **CATEGORY**                                   | **SOURCE**                              | **TOTAL (COP)** |
+|------------------------------------------------|------------------------------------------|------------------|
+| PERSONNEL (Developers, UX, AI)                 | Own (team contribution)                  | $7,117,500          |
+| EQUIPMENT (Laptops, accessories)               | Own                                       | $7,000,000       |
+| SOFTWARE (Licenses, APIs, tools)               | OpenAI API credits, Own                  | $100,000         |
+| MATERIALS (Notebooks, stationery, etc.)        | Own                                       | $200,000         |
+| FIELD VISITS (Interviews, validation)          | Own                                       | $0        |
+| BIBLIOGRAPHIC MATERIAL                          | Own (academic repositories)              | $0               |
+| PUBLICATIONS, PATENTS, SOFTWARE REGISTRATION   | Not applicable at this stage             | $0               |
+| TECHNICAL SERVICES                              | Not applicable                            | $0               |
+| TRAVEL (Meetings outside campus)               | Own                                       | $0         |
+| **TOTAL**                                       |                                           | **$14,417,500**   |
+
+---
+
+### Operational Budget
+
+Once the product is launched, ongoing infrastructure and services must be maintained. Below are the expected monthly fixed and variable costs:
+
+#### **Fixed Costs (monthly)**
+
+| **Category**                                 | **Monthly Cost (COP)** |
+|---------------------------------------------|-------------------------|
+| AWS Hosting (EC2 + RDS)                     | $250,000                |
+| Domain and SSL Certificates                 | $30,000                 |
+| Development Tool Licenses                   | $50,000                 |
+| Technical Maintenance (basic support)       | $200,000                |
+| Subdomains and automated backups            | $40,000                 |
+| Advertising                    | $1,090,000               |
+| Content Creation (SEO, blog)                | $100,000                |
+| Graphic Design & Visual Assets              | $30,000                 |
+| **TOTAL FIXED COSTS**                       | **$1,790,000**            |
+
+---
+
+### Variable Cost Plans per Client
+
+To account for different usage levels, we define **two pricing tiers** based on the number of monthly queries each client can make:
+
+| **Plan**       | **Monthly Queries** | **Estimated Cost per Client (COP)** |
+|----------------|---------------------|-------------------------------------|
+| Basic Plan     | 50                  | $18,000                             |
+| Premium Plan   | 100                 | $30,000                             |
+
+#### How the estimates were calculated
+
+Each query to the LLM (e.g., GPT-3.5-turbo) consumes tokens depending on the size of the prompt and the response. On average, we assume:
+
+- **1 query ≈ 1,000 tokens**
+- **OpenAI pricing: $0.0015 USD per 1,000 tokens**
+
+##### **Basic Plan (50 queries/month)**
+
+- 50 queries × 1,000 tokens = **50,000 tokens**
+- 50,000 tokens × $0.0015 USD = **$0.075 USD**
+- $0.075 USD × ~4,000 COP/USD ≈ **300 COP**
+
+To ensure system sustainability, we **multiply this base by a factor of 60x** to account for:
+- Longer or more complex responses (e.g., with tables or charts)
+- Retry attempts due to failed requests
+- Infrastructure, file storage, backups
+- Overhead (monitoring, alerting, platform logs)
+
+- **Final estimated cost: ~18,000 COP per client/month**
+
+##### **Premium Plan (100 queries/month)**
+
+- 100 queries × 1,000 tokens = **100,000 tokens**
+- 100,000 tokens × $0.0015 USD = **$0.15 USD**
+- $0.15 USD × ~4,000 COP/USD ≈ **600 COP**
+
+Applying the same 50x margin for usage and operations:
+
+- **Final estimated cost: ~30,000 COP per client/month**
+
+---
+
+These estimations ensure the platform remains profitable even under high usage while remaining affordable for SMEs.
+
+
+## First year of operation
+
+This section presents a monthly projection for InsightIQ's first year of operations, estimating the number of clients the platform will serve and the associated revenues, costs, and net income. The projection spans 12 months, accounting for both market dynamics and the expected adoption curve of artificial intelligence (AI) technologies among small and medium enterprises (SMEs) in Colombia.
+
+### Market Basis and Assumptions
+
+According to the report “Una mirada a las mipymes en Colombia” (Feb. 2024), Colombia has approximately 1.735 million companies, of which:
+* 92% are microenterprises (excluded due to limited digital transformation readiness),
+* 0.5% are large enterprises (excluded due to demand for more complex solutions),
+* The remaining 130,000 companies are classified as small and medium enterprises (SMEs) — our target segment.
+
+A study by Microsoft (March 2025) titled "AI in Micro, Small, and Medium Enterprises: Trends, Challenges and Opportunities” reveals that:
+
+> - **66%** of SMEs in Colombia already use AI-based tools.
+> - **67%** have invested or plan to invest in AI solutions in the near future.
+
+Based on these figures and market readiness, we conservatively estimate that **0.1% of the total SME market** (130 enterprises) will actively explore lightweight AI tools for structured data analytics in the coming year. 
+
+Of these, assuming two-thirds will choose InsightIQ (driven by our affordable pricing, SME focus, and intuitive user experience), our projected client base for the first operational year is:
+
+> **87 clients** (130 × 2/3 ≈ 87, rounded up)
+
+The following monthly projection distributes these 87 expected clients **gradually**, reflecting realistic market penetration, marketing efforts, referrals, and word-of-mouth growth.
+
+### Type of product or service to be offered and sales value per unit or customer
+
+InsightIQ operates under a **SaaS (Software as a Service)** model, offering **two monthly subscription plans** designed for SMEs with varying usage levels. These plans are affordable, scalable, and require no technical expertise from users.
+
+| **Product / Service**                         | **Unit Price per Client (COP)** |
+|-----------------------------------------------|----------------------------------|
+| Basic Monthly Subscription (50 queries/month) | $18,000                          |
+| Premium Monthly Subscription (100 queries/month) | $30,000                        |
+
+For the purpose of the **first-year financial projection**, we assume that **100% of clients will adopt the Basic Plan**. This conservative assumption allows us to model stable monthly income, while accounting for predictable variable costs (based on query volume and infrastructure usage).
+
+### Projection in the first year of operation
+
+| **Month**            | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 11       | 12       |
+|----------------------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| **Estimated Clients**| 2        | 5        | 10       | 16       | 23       | 30       | 38       | 46       | 60       | 72       | 80       | 87       |
+| **Revenue (COP)**    | 36,000   | 90,000   | 180,000  | 288,000  | 414,000  | 540,000  | 684,000  | 828,000  | 1,080,000| 1,296,000| 1,440,000| 1,566,000|
+| **Expenses (COP)**   | 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000|
+| **Net Income (COP)** | -1,754,000| -1,700,000| -1,610,000| -1,502,000| -1,376,000| -1,250,000| -1,106,000| -964,000 | -710,000 | -494,000 | -350,000 | -224,000 |
+
+## Balance and break-even point
+The break-even point is defined as the moment in time when monthly revenue equals or surpasses monthly expenses, resulting in positive net income.
+
+In the InsightIQ first-year projection, monthly fixed expenses total 1,790,000 COP, covering infrastructure (AWS, domains, SSL), support, licenses, and technical maintenance.
+
+As observed in the updated table, InsightIQ does not reach break-even in the first year, as the revenue consistently falls short of covering the expenses. Despite positive growth in revenue and clients over the months, the expenses remain higher than the income throughout the entire year, resulting in negative net income for all 12 months.
+
+It is important to note that not reaching break-even in the first year is quite common for early-stage projects, especially those focused on market penetration and customer acquisition. Initial investments are often higher as businesses build their product, attract users, and optimize operations. Therefore, this outcome is a normal part of the growth phase, and profitability is expected to be reached in subsequent years as the customer base expands and operational efficiencies improve.
+From this point onward, the platform begins to generate **monthly profits**, reflecting successful adoption and optimized resource allocation.
+
+### Visual Representation: Revenue vs. Expenses Over Time
+
+![image](https://github.com/user-attachments/assets/42157e82-fb5e-4e78-a970-32703fe97c23)
 
 
 
-
-
-
-
-
-# 7. Implementation
+# Implementation
 
 _- *Cronograma:*_
 _<< Elabore un cronograma pensando en “la realidad”, es decir, proyectando la construcción y puesta en marcha del proyecto de emprendimiento independiente de los tiempos académicos >>_
@@ -16,10 +192,19 @@ _<< Mencione momentos que resulten decisivos y que deben procurar cumplirse en e
  
 _- *Recursos Necesarios:*_
  
-# 8. Risks and Contingencies
+# Risks and Contingencies
 
 ____- *Análisis de Riesgos:*____
 ____- *Estrategias de Contingencia:*____
  
-# 9. Conclusions
+# Conclusions
 << En esta sección indicar si el proyecto, tal y como ha sido planteado, es viable o no, justificando la respuesta. Si el punto de equilibrio y los valores de mercado son cercanos a la realidad y no están exagerados, puede considerarse que el proyecto es viable; así mismo, si resulta inviable pero pueden haber medidas para reducir costos o la proyección para alcanzar el punto de equilibrio, la conclusión es que es plausible o viable con modificaciones. Pero si se requiere mayor conocimiento, desarrollo, inversión inicial o atacar un mercado poco realista, puede concluirse que es inviable y que deben proyectarse más cambios para hacerlo “real”. >>
+
+## References
+1. González Patiño, J. S., & Llanes Valenzuela, M. C. (2024, February). A look at SMEs in Colombia (Una mirada a las mipymes en Colombia). Retrieved April 26, 2025, from https://www.bbvaresearch.com/wp-content/uploads/2024/02/202401_MiPymes_Colombia-1.pdf
+2. Microsoft Latin America News Center. (2025, March 31). Two out of three SMEs in Colombia already use artificial intelligence to improve productivity, ensure continuity, and enhance service, study reveals. Retrieved April 26, 2025, from https://news.microsoft.com/es-xl/2-de-cada-3-mipymes-en-colombia-ya-usan-inteligencia-artificial-para-ganar-productividad-asegurar-continuidad-y-mejorar-el-servicio-revela-estudio-de-microsoft/
+3. CAFAM. (2025). Salario mínimo 2025. Retrieved April 26, 2025, from https://www.cafam.com.co/noticias/salario-minimo-2025
+4. OpenAI. (n.d.). API pricing. Retrieved April 26, 2025, from https://openai.com/api/pricing/
+5. Canva. (n.d.). Pricing. Retrieved April 26, 2025, from https://www.canva.com/en/pricing/
+6. WebFX. (n.d.). How much does it cost to advertise on Google AdWords?. Retrieved April 26, 2025, from https://www.webfx.com/blog/ppc/much-cost-advertise-google-adwords/
+7. AMST. (n.d.). What’s the cost of Instagram ads?. Retrieved April 26, 2025, from https://www.amst.com/resources/whats-the-cost-of-instagram-ads-48288
