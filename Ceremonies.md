@@ -340,3 +340,30 @@ In the team meeting, we focused on reviewing progress and planning the integrati
   ranges/metrics via prompts). Example: "Show last 6 months of accumulated sales instead of last month."
   - Decision: Postponed to next sprint due to time constraints.
 - Alarms System Progress: Could not be reviewed due to time limitations (PO had to leave early).
+
+# Sprint 3
+## Weekly 1 - Team
+- **Date:** 02/05/2025
+- **Type:** Planning
+- **Evidence:**
+![image](https://github.com/user-attachments/assets/59f59f0f-4e6c-45d0-ad70-afdd2fc0c2b1)
+
+### Key Points
+#### 1. Key Advancements:
+- User Story Assignments: Each member was assigned specific user stories from the backlog, aligning with their expertise.
+- Wiki Documentation Tasks: Assigned sections of the wiki documentation to complement code deliverables.
+- Immediate Next Steps: Begin work on assigned user stories, daily/weekly standup updates on progress/blockers.
+
+## Weekly 1 - Product Owner
+- **Date:** 05/05/2025
+- **Type:** Planning
+- **Evidence:**
+
+![image](https://github.com/user-attachments/assets/22cfd170-262d-411f-a4b2-edc32a4c353f)
+
+### Key Points
+#### 1. Key Advancements:
+- Business Plan Functionality: We will incorporate a feature to define prompt limits for users as part of the business plan. The application should be able to track and regulate user access when those limits are reached.
+- Product Robustness: The team must ensure a solid and seamless user experience across all functionalities, maintaining the ability to query data regardless of the specific use case.
+- Feature Exploration: We will explore similar applications to identify appealing features or design elements that could be adapted and implemented in our product.
+- User Guidance: It’s important to provide clear instructions to users on how to effectively use the application.
