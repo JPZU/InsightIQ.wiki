@@ -30,7 +30,7 @@
 - [Automatic Software Testing](https://github.com/JPZU/InsightIQ/wiki/Sprint-2-%E2%80%90-Automatic-Software-Testing)
 
 ## Sprint 3
-- Business Plan
-- Usability Testing Protocol Results
-- User Manual
-- Deployment
+- [Business Plan](https://github.com/JPZU/InsightIQ/wiki/Sprint-3-%E2%80%90-Business-Plan)
+- [Usability Tests Results](https://github.com/JPZU/InsightIQ/wiki/Sprint-3-%E2%80%90-Usability-Tests-Results)
+- [User Manual](https://github.com/JPZU/InsightIQ/wiki/Sprint-3-%E2%80%90-User-Manual)
+- [Deployment](https://github.com/JPZU/InsightIQ/wiki/Sprint-3-%E2%80%90--Deployment)
