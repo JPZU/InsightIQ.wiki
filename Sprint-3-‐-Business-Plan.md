@@ -180,17 +180,45 @@ From this point onward, the platform begins to generate **monthly profits**, ref
 
 ![image](https://github.com/user-attachments/assets/42157e82-fb5e-4e78-a970-32703fe97c23)
 
-
-
 # Implementation
 
-_- *Cronograma:*_
-_<< Elabore un cronograma pensando en “la realidad”, es decir, proyectando la construcción y puesta en marcha del proyecto de emprendimiento independiente de los tiempos académicos >>_
+## Timeline
+The project timeline will outline the necessary stages of development and implementation for InsightIQ, accounting for realistic milestones that align with business needs rather than academic deadlines. Here's a breakdown of the project's phases:
+
+| Phase | Duration | Description |
+|----------|----------|----------|
+| Phase 1: Initial Planning & Market Research | 2 Months | Conduct market research, identify target audience, and finalize the product roadmap. |
+| Phase 2: MVP Development | 4 Months | Develop the MVP (Minimum Viable Product) with essential features such as natural language processing and basic data visualization. |
+| Phase 3: Beta Testing & Refinement | 2 Months | Begin testing with a select group of SMEs to identify issues, gather feedback, and make necessary adjustments. |
+| Phase 4: Launch | 1 Month | Officially launch the product to a broader market. |
+| Phase 5: Post-Launch Support & Scaling | indefinite | Provide customer support, analyze user feedback, and scale operations based on demand. |
  
-_- *Hitos Clave:*_
-_<< Mencione momentos que resulten decisivos y que deben procurar cumplirse en el instante planeado para garantizar el éxito del proyecto >>_
- 
-_- *Recursos Necesarios:*_
+## Key Milestones
+1. MVP Completion:
+Successfully building the MVP with essential functionalities, including natural language queries, data storage, and basic charting. This will mark the first stage of the product that can be tested by a small group of users.
+2. Beta Launch:
+Launch the product to a controlled group of SMEs for beta testing. This stage is essential for refining the product based on real-world feedback, ensuring that all core features work as intended.
+3. Full Product Launch:
+The official release to a broader customer base. This will include an initial marketing push through ads, content marketing, and referral programs to drive adoption.
+4. Break-even Point: The point where the company begins to cover its monthly expenses. Although not immediately profitable, reaching the break-even point indicates that the platform is starting to generate sustainable income.
+5. Profitability: At the second year, the project should begin turning a profit, ensuring financial viability and demonstrating that the product is meeting market needs.
+
+## Required Resources
+To ensure the successful implementation of InsightIQ, the following resources will be essential:
+1. Human Resources
+* Development Team: Skilled developers proficient in web technologies, AI, and database management.
+* UX/UI Designers: To create an intuitive and user-friendly platform that SMEs can easily interact with.
+* Marketing Team: Professionals skilled in social media marketing, content creation, and SEO to effectively market the product.
+2. Technological Resources
+* Development Tools: Access to tools and software for coding (e.g., IDEs), APIs (such as OpenAI), and cloud infrastructure (e.g., AWS).
+* Database and Hosting: Servers and database management tools for storing and processing client data. AWS will be used for hosting and maintaining the platform’s operations.
+* Security Infrastructure: SSL certificates, secure payment systems, and data protection tools to ensure the safety of client data and secure transactions.
+3. Financial Resources
+* Capital for Development: Funding for the initial MVP development and for covering expenses like hosting, licenses, and employee salaries during the early stages.
+* Marketing Budget: Dedicated funds for running ad campaigns, creating content, and running promotional offers (e.g., referral programs).
+4. External Partnerships
+* AI and Data Analytics Providers: Collaborating with AI providers like OpenAI for implementing language models and other machine learning tools that enhance the product’s capability.
+* Advisory Board or Mentors: Access to experienced professionals in the startup space to guide strategic decisions, product development, and marketing efforts.
  
 # Risks and Contingencies
 
