@@ -1,3 +1,21 @@
+### 1. Test Objectives
+The objective of the usability test was to evaluate the ease of use, clarity, and effectiveness of InsightIQ in various tasks related to querying datasets, generating synthetic data, using the dashboard, managing custom alerts, and interpreting visualizations.
+
+### 2. Methodology
+#### 2.1 Test Setup
+- Participants were introduced to the system and provided with a brief explanation of the tasks to be performed.
+- Each session lasted between 30 to 45 minutes.
+- Facilitator observed and took notes of user behavior, difficulties, and comments. All interactions were recorded for analysis.
+
+#### 2.2 Tasks Performed
+Each participant completed the tasks outlined in the hypothesis table, including:
+- Asking questions in natural language
+- Verifying updates on the dashboard
+- Creating, reviewing, and editing alerts
+- Interpreting tabular data and chart visualizations
+
+### 3. Test Results
+
 | **Hypothesis**                                                                                  | **Task**                                                                                     | **Evaluation Question**                                                            | **Results**               | **Participant Feedback**                                                    | **Suggestions for Improvement**                           |
 | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------- |
 | **H1** – Users can ask questions in natural language and understand the system’s responses.     | Ask a question about the dataset using natural language and interpret the system's response. | How confident do you feel about the accuracy and clarity of the system’s response? | \[Quantitative score] / 5 | "It was clear and easy to understand."                                      | Ensure more complex queries are handled better.           |
