@@ -23,3 +23,30 @@ Admins can generate synthetic datasets based on uploaded files to simulate real-
 5. Generate Data: Click Generate Data to create the synthetic dataset.
 ![image](https://github.com/user-attachments/assets/b9688d38-3772-4299-bbcb-f63c08920860)
 
+### 3. Creating Alarms with Natural Language
+
+Create custom alarms using natural language or specific time settings. Follow these steps:
+
+1. Access Alarm Section: Navigate to the Create Alarm interface in your dashboard.
+2. Describe Your Alarm: Enter a natural language request (any language). Examples:
+   - "Alert me when product stock falls below 10 units."
+   - "Notify if warehouse temperature exceeds 30°C."
+   - "Warn when expiration dates are within 7 days."
+3. System Processing: The AI will:
+   - Identify the relevant database table (e.g., inventario).
+   - Extract fields (stock, temperature), conditions (<, >), and thresholds.
+4. Automatic Activation: The alarm is saved to the database and activated immediately.
+
+#### Current limitations
+
+- Supported Conditions: Only less than, greater than, and equal to.
+- Field Types: Works with numeric thresholds (text values require exact matches).
+- No Recurrence: Alarms trigger only when data meets the condition (no time-based repeats).
+- Single Table: Each alarm monitors one table at a time.
+
+![image](https://github.com/user-attachments/assets/5b3a4582-5420-4bd8-8539-1e3507913178)
+
+### 4. Editing Alarms
+
+Admins can modify existing alarms to adjust monitoring conditions. Follow these steps:
+
