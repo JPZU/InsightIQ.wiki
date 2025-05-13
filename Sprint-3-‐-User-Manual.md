@@ -49,4 +49,22 @@ Create custom alarms using natural language or specific time settings. Follow th
 ### 4. Editing Alarms
 
 Admins can modify existing alarms to adjust monitoring conditions. Follow these steps:
+1. Access Alarm List
+   - Navigate to the Alarm Manager Section.
+   - Search for the alarm (e.g., filter by table name like Inventario).
+2. Select Alarm to Edit
+   - Click the alarm entry (e.g., *"Inventario - Stock actual less than 4"*).
+   - The Edit Alarm screen will open with current settings.
+3. Edit Alarm Fields: Update any of the following parameters:
+   - Table Name: Dropdown to select a different table (e.g., Inventario).
+   - Field: Column to monitor (e.g., "Stock actual").
+   - Condition: less than / greater than / equal to.
+   - Threshold: New numeric value (e.g., change from 4 to 5).
+   - Description: *Human-readable alert purpose (e.g., "Notify when stock < 5 units").*
+4. Save Changes
+   - Click Update Alarm to confirm.
+   - The system will: validate the new logic (e.g., check if the field/threshold exists), apply changes to the database and reactivate the alarm if it was paused.
+
+
+![image](https://github.com/user-attachments/assets/38a51726-f199-42e9-ab18-2b5b786801f7)
 
