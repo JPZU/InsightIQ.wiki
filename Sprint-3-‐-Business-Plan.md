@@ -140,7 +140,7 @@ A study by Microsoft (March 2025) titled "AI in Micro, Small, and Medium Enterpr
 
 Based on these figures and market readiness, we conservatively estimate that **0.1% of the total SME market** (130 enterprises) will actively explore lightweight AI tools for structured data analytics in the coming year. 
 
-Of these, assuming two-thirds will choose InsightIQ (driven by our affordable pricing, SME focus, and intuitive user experience), our projected client base for the first operational year is:
+Of these, assuming one-sixth will choose InsightIQ (driven by our affordable pricing, SME focus, and intuitive user experience), our projected client base for the first operational year is:
 
 > **22 clients** (130 × 1/6 ≈ 21,6 rounded up)
 
