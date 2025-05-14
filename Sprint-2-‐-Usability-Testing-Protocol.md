@@ -21,6 +21,21 @@ A total of 5 to 8 participants will be involved, preferably with varying levels 
 - Equipment:
     - Laptop computer
 
+## Analysis of Results
+
+The results of the usability test will be analyzed using both quantitative and qualitative methods:
+
+1. Quantitative Analysis
+   - For tasks with a score out of 5, the average score across all participants will be calculated. A score of 4 or higher will be considered an indicator of good usability and user satisfaction.
+   - For Yes/No responses, the percentage of positive responses will be used to validate or refute the corresponding hypothesis.
+   - For fields marked as “Understanding level”, responses will be categorized as low, medium, or high, and frequencies will be tallied to assess overall user comprehension.
+
+2. Qualitative Analysis
+
+   - Observational notes and think-aloud commentary will be reviewed to identify usability issues, misunderstandings, and emotional responses.
+   - Open-ended feedback collected after each task and at the end of the session will be analyzed thematically to uncover patterns in user experience and expectations.
+   - Special attention will be given to any discrepancies between what users say they understand and what their actions demonstrate.
+
 ## Hypotheses, Tasks, and Evaluation Questions
 
 | **Hypothesis** | **Task** | **Evaluation Question** |
