@@ -1,5 +1,5 @@
 ### 1. Test Objectives
-The objective of the usability test was to evaluate the ease of use, clarity, and effectiveness of InsightIQ in various tasks related to querying datasets, generating synthetic data, using the dashboard, managing custom alerts, and interpreting visualizations.
+The objective of this usability test was to assess the ease of use, clarity, and effectiveness of InsightIQ across key functionalities, including querying datasets using natural language, generating synthetic data, using the dashboard, managing custom alerts, and interpreting visualizations. The focus was on identifying pain points, gathering user feedback, and observing user behavior to inform future improvements.
 
 ### 2. Methodology
 #### 2.1 Test Setup
