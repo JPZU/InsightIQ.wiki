@@ -166,15 +166,15 @@ For the purpose of the **first-year financial projection**, we assume that **100
 | **Expenses (COP)**    | 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 |
 | **Net Income (COP)**  | -1,610,000| -1,430,000| -1,250,000| -890,000| -530,000 | -170,000 | 370,000   | 730,000   | 1,090,000 | 1,450,000 | 1,810,000 | 2,170,000 |
 
-## Balance and break-even point
-The break-even point is defined as the moment in time when monthly revenue equals or surpasses monthly expenses, resulting in positive net income.
+## Balance and Break-even Analysis
 
-In the InsightIQ first-year projection, monthly fixed expenses total 1,790,000 COP, covering infrastructure (AWS, domains, SSL), support, licenses, and technical maintenance.
+The break-even point marks the moment when monthly revenue equals or exceeds fixed monthly expenses, resulting in a positive net income. In the case of **InsightIQ**, monthly fixed expenses amount to **1,790,000 COP**, covering cloud infrastructure (AWS), support services, software licenses, domain and SSL maintenance, and other operational costs.
 
-As observed in the updated table, InsightIQ does not reach break-even in the first year, as the revenue consistently falls short of covering the expenses. Despite positive growth in revenue and clients over the months, the expenses remain higher than the income throughout the entire year, resulting in negative net income for all 12 months.
+Based on the updated projection for InsightIQ’s first year of operation — which reflects a gradual and realistic market adoption among small and medium enterprises (SMEs) in Colombia — the platform begins with 1 client and steadily grows to 22 clients by the end of the year. Each client is assumed to subscribe to the **Basic Plan** at **180,000 COP/month**, allowing a clear, conservative estimate of recurring revenue.
 
-It is important to note that not reaching break-even in the first year is quite common for early-stage projects, especially those focused on market penetration and customer acquisition. Initial investments are often higher as businesses build their product, attract users, and optimize operations. Therefore, this outcome is a normal part of the growth phase, and profitability is expected to be reached in subsequent years as the customer base expands and operational efficiencies improve.
-From this point onward, the platform begins to generate **monthly profits**, reflecting successful adoption and optimized resource allocation.
+Despite this progressive growth, InsightIQ does **not reach break-even in the early months**, as monthly revenue remains below fixed expenses until **month 7**. From **month 7 onwards**, as the customer base reaches 12 and continues to expand, the platform begins generating **positive net income**, indicating an inflection point in operational sustainability.
+
+This pattern is expected for early-stage SaaS ventures, particularly those focused on market penetration and building trust in emerging technologies like AI for business analytics. Initial losses are a normal part of the scaling process, as the company invests in acquiring customers, refining its platform, and building brand awareness. Given the growing AI adoption among Colombian SMEs — with over 66% already using or planning to use AI tools — InsightIQ is well-positioned to continue expanding and achieve **consistent monthly profitability** moving forward.
 
 ### Visual Representation: Revenue, Net Income vs. Expenses Over Time
 
