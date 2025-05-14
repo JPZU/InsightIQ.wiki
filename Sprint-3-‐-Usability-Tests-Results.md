@@ -3,12 +3,22 @@ The objective of this usability test was to assess the ease of use, clarity, and
 
 ### 2. Methodology
 #### 2.1 Test Setup
-- Participants were introduced to the system and provided with a brief explanation of the tasks to be performed.
-- Each session lasted between 30 to 45 minutes.
-- Facilitator observed and took notes of user behavior, difficulties, and comments. All interactions were recorded for analysis.
+Before starting the test session, each participant was guided through a brief preparation process:
+1. A short introduction was given about InsightIQ and its key features.
+2. The purpose of the usability test was explained, emphasizing which functionalities would be evaluated.
+3. Participants were assigned a role (Admin or Standard User) based on the test plan:
+   - Administrator: can upload datasets, create/edit alerts, and generate synthetic data.
+   - Standard User: can ask questions in natural language, view reports and dashboards, and receive alerts.
+   The context of each role was clearly explained to help participants understand their actions. For example:
+     - "Imagine you are a data analyst who needs to query inventory data using the chat."
+     - "You are acting as an administrator responsible for uploading a dataset and setting up alerts."
+4. Participants were asked to think aloud during the test to provide insights into their decision-making process.
+5. Data collection methods were clarified: a facilitator took observational notes on user behavior, difficulties, and comments.
+
+Each session lasted 10 to 15 minutes, including the briefing, task execution, and follow-up questions or a brief interview.
 
 #### 2.2 Tasks Performed
-Each participant completed the tasks outlined in the hypothesis table, including:
+Participants completed tasks based on the hypotheses defined in the usability testing protocol. These included:
 - Asking questions in natural language
 - Verifying updates on the dashboard
 - Creating, reviewing, and editing alerts
