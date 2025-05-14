@@ -17,10 +17,7 @@ A total of 5 to 8 participants will be involved, preferably with varying levels 
 - Date: May 7.
 - Duration: 1 hour.
 - Participants: 
-    - Manuel Villegas Michel (Admin)
-    - Miguel Vasquez Bojanini (User)
-    - Esteban Muriel Roldan (User)
-    - Emanuel Patiño Vera (User)
+    - A group of students from EAFIT University participate in the usability test, assuming either the role of Administrator or Standard User, depending on the assigned scenario.
 - Equipment:
     - Laptop computer
 
