@@ -222,10 +222,10 @@ To ensure the successful implementation of InsightIQ, the following resources wi
  
 # Risks and Contingencies
 
-**Risk Analysis**
+## Risk Analysis
 Although the business reaches the break-even point in the first year, the first few months are in losses, which could stop the team’s ability to continue funding fixed costs such as cloud infrastructure, advertising, and technical support. Also, market adoption becomes another significant risk. While estimates are based on a growing trend of AI adoption among SMEs in Colombia, there's no guarantee that the predicted number of clients will convert within the first 12 months. Other risks include dependency on third-party APIs like OpenAI, which could change pricing, access terms, or service availability, impacting product functionality and profits for the business. Additionally, low engagement with the free trial or referral program may interfere with growth and delay customer acquisition.
 
-**Contingency Strategies**
+## Contingency Strategies
 To mitigate these risks, InsightIQ will implement several contingency strategies. First, the team will maintain an emergency fund using team-contributed resources to cover potential funding gaps during the first year. Simultaneously, a more efficient operational model will be enforced, prioritizing only essential costs while exploring other cheaper alternatives for services (e.g., transitioning to open-source LLMs if API prices increase). To boost the amount of customers, the free trial period will be actively monitored and optimized based on user behavior, ensuring onboarding materials and guidance are highly effective. If this doesn't work, InsightIQ will focus marketing resources towards other media channels for better visibility. Lastly, diversifying pricing plans and adding professional onboarding services could attract higher-value clients, accelerating revenue growth and bringing the business closer to more profit.
 
  
