@@ -28,9 +28,9 @@ Offering a 14-day free trial and encouraging users to invite other businesses vi
 ## Sales Strategy
 Our pricing is structured to be transparent and scalable, appealing to businesses with different data needs:
 
-- Basic Plan: Up to 50 queries/month — COP 18,000
+- Basic Plan: Up to 500 queries/month — COP 180.000
 
-- Premium Plan: Up to 100 queries/month — COP 30,000
+- Premium Plan: Up to 1000 queries/month — COP 300.000
 
 Clients can upgrade at any time.
 
@@ -83,39 +83,39 @@ To account for different usage levels, we define **two pricing tiers** based on 
 
 | **Plan**       | **Monthly Queries** | **Estimated Cost per Client (COP)** |
 |----------------|---------------------|-------------------------------------|
-| Basic Plan     | 50                  | $18,000                             |
-| Premium Plan   | 100                 | $30,000                             |
+| Basic Plan     | 500                  | $180.000                             |
+| Premium Plan   | 1000                 | $300.000                             |
 
 #### How the estimates were calculated
 
 Each query to the LLM (e.g., GPT-3.5-turbo) consumes tokens depending on the size of the prompt and the response. On average, we assume:
 
-- **1 query ≈ 1,000 tokens**
-- **OpenAI pricing: $0.0015 USD per 1,000 tokens**
+- **1 query (*include input and output*) ≈ 1,000 tokens**
+- **OpenAI pricing: $0.0030 USD per 1,000 tokens**
 
-##### **Basic Plan (50 queries/month)**
+##### **Basic Plan (500 queries/month)**
 
-- 50 queries × 1,000 tokens = **50,000 tokens**
-- 50,000 tokens × $0.0015 USD = **$0.075 USD**
-- $0.075 USD × ~4,000 COP/USD ≈ **300 COP**
+- 500 queries × 1,000 tokens = **500,000 tokens**
+- 500,000 tokens × $0.0000030 USD = **$1.5 USD**
+- $1.5 USD × ~4,000 COP/USD ≈ **6.000 COP**
 
-To ensure system sustainability, we **multiply this base by a factor of 60x** to account for:
+To ensure system sustainability, we **multiply this base by a factor of 10x** to account for:
 - Longer or more complex responses (e.g., with tables or charts)
 - Retry attempts due to failed requests
 - Infrastructure, file storage, backups
 - Overhead (monitoring, alerting, platform logs)
 
-- **Final estimated cost: ~18,000 COP per client/month**
+- **Final estimated cost: ~180.000 COP per client/month**
 
-##### **Premium Plan (100 queries/month)**
+##### **Premium Plan (1.000 queries/month)**
 
-- 100 queries × 1,000 tokens = **100,000 tokens**
-- 100,000 tokens × $0.0015 USD = **$0.15 USD**
-- $0.15 USD × ~4,000 COP/USD ≈ **600 COP**
+- 1000 queries × 1,000 tokens = **1.000.000 tokens**
+- 1.000.000 tokens × $0,0000030 USD = **$3 USD**
+- $3 USD × ~4,000 COP/USD ≈ **12.000 COP**
 
-Applying the same 50x margin for usage and operations:
+Applying the same 8x margin for usage and operations:
 
-- **Final estimated cost: ~30,000 COP per client/month**
+- **Final estimated cost: ~300.000 COP per client/month**
 
 ---
 
@@ -142,9 +142,9 @@ Based on these figures and market readiness, we conservatively estimate that **0
 
 Of these, assuming two-thirds will choose InsightIQ (driven by our affordable pricing, SME focus, and intuitive user experience), our projected client base for the first operational year is:
 
-> **87 clients** (130 × 2/3 ≈ 87, rounded up)
+> **22 clients** (130 × 1/6 ≈ 21,6 rounded up)
 
-The following monthly projection distributes these 87 expected clients **gradually**, reflecting realistic market penetration, marketing efforts, referrals, and word-of-mouth growth.
+The following monthly projection distributes these 22 expected clients **gradually**, reflecting realistic market penetration, marketing efforts, referrals, and word-of-mouth growth.
 
 ### Type of product or service to be offered and sales value per unit or customer
 
@@ -152,19 +152,19 @@ InsightIQ operates under a **SaaS (Software as a Service)** model, offering **tw
 
 | **Product / Service**                         | **Unit Price per Client (COP)** |
 |-----------------------------------------------|----------------------------------|
-| Basic Monthly Subscription (50 queries/month) | $18,000                          |
-| Premium Monthly Subscription (100 queries/month) | $30,000                        |
+| Basic Monthly Subscription (50 queries/month) | $180.000                          |
+| Premium Monthly Subscription (100 queries/month) | $300.000                        |
 
 For the purpose of the **first-year financial projection**, we assume that **100% of clients will adopt the Basic Plan**. This conservative assumption allows us to model stable monthly income, while accounting for predictable variable costs (based on query volume and infrastructure usage).
 
 ### Projection in the first year of operation
 
-| **Month**            | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 11       | 12       |
-|----------------------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| **Estimated Clients**| 2        | 5        | 10       | 16       | 23       | 30       | 38       | 46       | 60       | 72       | 80       | 87       |
-| **Revenue (COP)**    | 36,000   | 90,000   | 180,000  | 288,000  | 414,000  | 540,000  | 684,000  | 828,000  | 1,080,000| 1,296,000| 1,440,000| 1,566,000|
-| **Expenses (COP)**   | 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000|
-| **Net Income (COP)** | -1,754,000| -1,700,000| -1,610,000| -1,502,000| -1,376,000| -1,250,000| -1,106,000| -964,000 | -710,000 | -494,000 | -350,000 | -224,000 |
+| **Month**             | 1        | 2        | 3        | 4        | 5         | 6         | 7         | 8         | 9         | 10        | 11        | 12        |
+|-----------------------|----------|----------|----------|----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| **Estimated Clients** | 1        | 2        | 3        | 5        | 7         | 9         | 12        | 14        | 16        | 18        | 20        | 22        |
+| **Revenue (COP)**     | 180,000  | 360,000  | 540,000  | 900,000  | 1,260,000 | 1,620,000 | 2,160,000 | 2,520,000 | 2,880,000 | 3,240,000 | 3,600,000 | 3,960,000 |
+| **Expenses (COP)**    | 1,790,000| 1,790,000| 1,790,000| 1,790,000| 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 | 1,790,000 |
+| **Net Income (COP)**  | -1,610,000| -1,430,000| -1,250,000| -890,000| -530,000 | -170,000 | 370,000   | 730,000   | 1,090,000 | 1,450,000 | 1,810,000 | 2,170,000 |
 
 ## Balance and break-even point
 The break-even point is defined as the moment in time when monthly revenue equals or surpasses monthly expenses, resulting in positive net income.
