@@ -176,9 +176,9 @@ As observed in the updated table, InsightIQ does not reach break-even in the fir
 It is important to note that not reaching break-even in the first year is quite common for early-stage projects, especially those focused on market penetration and customer acquisition. Initial investments are often higher as businesses build their product, attract users, and optimize operations. Therefore, this outcome is a normal part of the growth phase, and profitability is expected to be reached in subsequent years as the customer base expands and operational efficiencies improve.
 From this point onward, the platform begins to generate **monthly profits**, reflecting successful adoption and optimized resource allocation.
 
-### Visual Representation: Revenue vs. Expenses Over Time
+### Visual Representation: Revenue, Net Income vs. Expenses Over Time
 
-![image](https://github.com/user-attachments/assets/42157e82-fb5e-4e78-a970-32703fe97c23)
+![output (3)](https://github.com/user-attachments/assets/4cad1be9-3b1d-43d1-84e0-de9eaa3ff8fc)
 
 # Implementation
 
