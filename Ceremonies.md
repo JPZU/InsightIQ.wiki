@@ -368,7 +368,6 @@ In the team meeting, we focused on reviewing progress and planning the integrati
 - Feature Exploration: We will explore similar applications to identify appealing features or design elements that could be adapted and implemented in our product.
 - User Guidance: It’s important to provide clear instructions to users on how to effectively use the application.
 
-# Sprint 3
 ## Weekly 2 - Product Owner
 - **Date:** 16/05/2025
 - **Type:** Planning
