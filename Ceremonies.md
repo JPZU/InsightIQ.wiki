@@ -367,3 +367,23 @@ In the team meeting, we focused on reviewing progress and planning the integrati
 - Product Robustness: The team must ensure a solid and seamless user experience across all functionalities, maintaining the ability to query data regardless of the specific use case.
 - Feature Exploration: We will explore similar applications to identify appealing features or design elements that could be adapted and implemented in our product.
 - User Guidance: It’s important to provide clear instructions to users on how to effectively use the application.
+
+# Sprint 3
+## Weekly 2 - Product Owner
+- **Date:** 16/05/2025
+- **Type:** Planning
+- **Evidence:**
+
+![image](https://github.com/user-attachments/assets/02787ba0-cf3c-423e-a311-c898c0b49bec)
+
+### Key Points:
+- Project Presentation at SoftServe: 
+   - Prepared to showcase the project’s progress and deliverables.
+   - Highlighted key features, challenges, and lessons learned.
+
+- Team Feedback on the Project:
+   - Satisfaction Level: Shared whether the team enjoyed working on the project.
+   - Difficulty Assessment: Discussed if the project was easy/challenging and why.
+
+- Next Steps:
+   - Incorporate feedback for future improvements.
